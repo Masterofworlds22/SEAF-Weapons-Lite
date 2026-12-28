@@ -1,5 +1,5 @@
 {
-  "version": "0.14.0-rc2",
+  "version": "0.14.0-rc3",
   "modVersion": "0.14.0",
   "packageId": "seaf.helldivers2.lite",
   "game": "1.7.5041 rev1065",
@@ -12,11 +12,11 @@
     "0Harmony.dll": "14f05294c3d35ea3e45b15e73de5ada2e5ffe61c6a867dcefd07dadcea517981",
     "CombatExtended.dll": "7c2b02aaadba7b26ff6020a0ae2eee6e3d12d58dc8815625f91ccce8f4f2eb46"
   },
-  "playerSha256": "12d93f0287f5f5781f052318f5fc9f03c0bee2e65bbe017a51354f0bf88d1efc",
+  "playerSha256": "97d7ac9228ab0c19e1174d9f34a48ec0163d44bb30d08b15334dccc413077cec",
   "assemblies": {
-    "CE/Assemblies/SEAFHD2.CE.dll": "19a1b26f6434a4e21d498e4a1d3262ac20004e25bee80b6d2d100a2724c22331",
+    "CE/Assemblies/SEAFHD2.CE.dll": "c08e552404d7cd7e98ea400d7cb3dd474e7a3ae13285eef1a4f0bff69f6a9e03",
     "Common/Assemblies/SEAFHD2.Core.dll": "a37cde9a4791ca6b6b993a09c08a7afe7ddf124e2808f64a874d37d2deb53519",
-    "Vanilla/Assemblies/SEAFHD2.CE.dll": "9af47a78a16225585b50eb2d68a83f8d72db056ea03ded4d953de47d59daa0e5"
+    "Vanilla/Assemblies/SEAFHD2.CE.dll": "4d56e955af7b90ae6fcbd6ad3f7c94ff5ef753ca4904c5e84cefcb560d0566f7"
   },
   "files": {
     "Mod/About/About.xml": "64c9ff573daa6fc136c9eb48f0ef2a239552d2c7bba816ca4845316e58b3e1f5",
@@ -200,10 +200,10 @@
     "Source/Waylith0130/Both/SpentTube.cs": "8e83dcb20831624bd1f7f6704e854445e2579eefe16415fd6497bf9f46af79ae",
     "Source/Waylith0130/Both/SupportFlight.cs": "5ad726d97e4c789a21fcd1ac7c04309a35852f39eb43531ba91f674498598fe1",
     "Source/Waylith0130/Both/ThrowArt.cs": "650117cd2f60830a5d0fa54604378f944bf4f9cc49d30602f0adbf5f292145d4",
-    "Source/Waylith0130/Both/VentedBarrel.cs": "9f2da251616df7dfbe52b2818d7f9fc275b1852b72ab9f2801ffaa4e3ca7b203",
     "Source/Waylith0130/CE/LaserRecoil.cs": "3a0939675ece127610e6dbe37771bc95c1c94f7afca4e3d5e1fb07c835a7b606",
     "Source/Waylith0130/CE/ShotgunShadow.cs": "d9487a7c0034517cd33d915adf6120e2754135a2d3dbef22a32a63698a60f32c",
     "Source/Waylith0130Save/ControlRecords.cs": "1d81b50dabf425ed54788e93c7b2ce72de85333b7784cfa3ab95779af8b65bab",
+    "Source/Waylith0140/Both/VentedBarrel.cs": "084f7c5208279a9878951346653b39299dc73ce18a9894536221502dd8d68d56",
     "Source/Waylith0140/ContinuousCE.cs": "87c4f4b6bb6cb01204ef828bad600c58825c408db2155aa2e54b025f28d21052",
     "Source/Waylith0140/ContinuousMode.cs": "52292752077a7a43ceb77bd453e68304e9d15c5635b7e1f00a22b239f128f659",
     "Source/Waylith0140/ContinuousOrder.cs": "6035d0ca511b4693d8693a2efdd33848ee3912d48475d847e19176f3fb1336c3",
@@ -259,6 +259,7 @@
       "Source/Generated/VanillaCoolingOnly.cs",
       "Source/Generated/VanillaLaserWeapons.cs",
       "Source/Generated/VanillaSicklePresentation.cs",
+      "Source/Waylith0140/Both/VentedBarrel.cs",
       "Source/Waylith0140/Vanilla/LegacyTrigger.cs",
       "Source/Versions/Adapter.cs",
       "Source/SEAFHD2.Vanilla/BallisticSealed.cs",
@@ -298,7 +299,6 @@
       "Source/Waylith0130/Both/SpentTube.cs",
       "Source/Waylith0130/Both/SupportFlight.cs",
       "Source/Waylith0130/Both/ThrowArt.cs",
-      "Source/Waylith0130/Both/VentedBarrel.cs",
       "Source/Waylith0130Save/ControlRecords.cs",
       "Source/Waylith052/Vanilla/FlagMelee.cs",
       "Source/Waylith052/Vanilla/FlagSwingAudio.cs",
@@ -328,6 +328,7 @@
       "Source/Generated/ThermalHeatBarDrawing.cs",
       "Source/Generated/ThermalStatePresentation.cs",
       "Source/Generated/TridentFlash.cs",
+      "Source/Waylith0140/Both/VentedBarrel.cs",
       "Source/Waylith0140/ContinuousCE.cs",
       "Source/Waylith0140/ContinuousMode.cs",
       "Source/Waylith0140/ContinuousOrder.cs",
@@ -385,7 +386,6 @@
       "Source/Waylith0130/Both/SpentTube.cs",
       "Source/Waylith0130/Both/SupportFlight.cs",
       "Source/Waylith0130/Both/ThrowArt.cs",
-      "Source/Waylith0130/Both/VentedBarrel.cs",
       "Source/Waylith0130/CE/LaserRecoil.cs",
       "Source/Waylith0130/CE/ShotgunShadow.cs",
       "Source/Waylith0130Save/ControlRecords.cs",

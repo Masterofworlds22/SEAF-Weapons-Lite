@@ -1,10 +1,12 @@
 # SEAF Weapons Lite
 
-**RimWorld 1.7 · 0.14.0 RC2 · Vanilla and Combat Extended**
+**RimWorld 1.7 · 0.14.0 RC3 · Vanilla and Combat Extended**
 
 [SEAF Weapons Lite](https://github.com/Masterofworlds22/SEAF-Weapons-Lite) by **Masterofworlds22** brings Helldivers equipment to RimWorld. Research and manufacture infantry weapons, manage laser heat, guide a Commando salvo or plant the One True Flag. The same mod selects a combat backend at load time.
 
 **Source checkout only.** This repository builds the shared library and both combat adapters. The textures and sound recordings needed to play are excluded. Keep this checkout and its build output outside the active Mods folder.
+
+RC3 updates all 46 weapon textures. The [barrel renderer](Source/Waylith0140/Both/VentedBarrel.cs) fits the MG-43, M-105 and MG-206 heat overlays to the new artwork on both backends. The source checkout includes the renderer. The player package supplies the matching artwork.
 
 ## Equipment
 
@@ -16,7 +18,7 @@ Both backends define **39 firearms, six grenades, the CQC-1 One True Flag and tw
 | SEAF advanced field armaments | Liberator Penetrator, Breaker, Dominator, incendiary and stun grenades, experimental infusion stims |
 | SEAF thermal systems | Scythe, Scorcher, Sickle, Dagger and Trident |
 
-With **vanilla combat**, conventional guns use normal RimWorld ammunition rules. Lasers cool between attacks. Sealed launchers retain limited uses. **Combat Extended** adds its ammunition, inventory and reload systems. In RC2, thirteen eligible weapons offer an optional Continuous mode under CE. Draft a pawn, enable Continuous and use Fire on a hostile target. Right-click the toggle to select a sector. Redirect changes targets and Cease fire ends the order.
+With **vanilla combat**, conventional guns use normal RimWorld ammunition rules. Lasers cool between attacks. Sealed launchers retain limited uses. **Combat Extended** adds its ammunition, inventory and reload systems. Thirteen eligible weapons offer an optional Continuous mode under CE. Draft a pawn, enable Continuous and use Fire on a hostile target. Right-click the toggle to select a sector. Redirect changes targets and Cease fire ends the order.
 
 ## Dependencies and saves
 

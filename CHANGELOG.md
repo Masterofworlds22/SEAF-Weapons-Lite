@@ -1,5 +1,12 @@
 # SEAF Weapons Lite changelog
 
+## 0.14.0 RC3 · RimWorld 1.7
+
+- Reillustrated the 39 firearms, six grenades and the CQC-1 One True Flag. The flag uses the larger, straight-edged navy cloth and the revised staff. Equipment scale and pivots stay the same.
+- Updated the front and rear heat layers on the MG-43, M-105 and MG-206 for both Vanilla and Combat Extended. The Stalwart shroud and HMG fittings stay cool. The MG-43 and MG-206 glow centers now sit farther inside the muzzle.
+- Kept the RC2 gameplay code, XML, Core and audio intact. Continuous fire remains optional and exclusive to CE. This candidate keeps the in-game version at 0.14.0.
+- Package media remains outside Git. The portable build manifest identifies the matching player archive and assemblies.
+
 ## 0.14.0 RC2 · RimWorld 1.7
 
 This source snapshot matches the second 0.14.0 test candidate. The in-game version is 0.14.0.
