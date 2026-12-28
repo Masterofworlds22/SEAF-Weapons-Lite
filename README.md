@@ -1,12 +1,12 @@
 # SEAF Weapons Lite
 
-**RimWorld 1.7 · 0.14.0 RC3 · Vanilla and Combat Extended**
+**RimWorld 1.7 · 0.14.0 RC4 · Vanilla and Combat Extended**
 
 [SEAF Weapons Lite](https://github.com/Masterofworlds22/SEAF-Weapons-Lite) by **Masterofworlds22** brings Helldivers equipment to RimWorld. Research and manufacture infantry weapons, manage laser heat, guide a Commando salvo or plant the One True Flag. The same mod selects a combat backend at load time.
 
 **Source checkout only.** This repository builds the shared library and both combat adapters. The textures and sound recordings needed to play are excluded. Keep this checkout and its build output outside the active Mods folder.
 
-RC3 updates all 46 weapon textures. The [barrel renderer](Source/Waylith0140/Both/VentedBarrel.cs) fits the MG-43, M-105 and MG-206 heat overlays to the new artwork on both backends. The source checkout includes the renderer. The player package supplies the matching artwork.
+RC4 adds the LAS-13 Trident’s trigger to the 46 weapon textures introduced in RC3. The [barrel renderer](Source/Waylith0140/Both/VentedBarrel.cs) fits the MG-43, M-105 and MG-206 heat overlays to the artwork on both backends. The player package supplies the matching artwork.
 
 ## Equipment
 

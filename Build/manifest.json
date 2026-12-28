@@ -1,5 +1,5 @@
 {
-  "version": "0.14.0-rc3",
+  "version": "0.14.0-rc4",
   "modVersion": "0.14.0",
   "packageId": "seaf.helldivers2.lite",
   "game": "1.7.5041 rev1065",
@@ -12,7 +12,7 @@
     "0Harmony.dll": "14f05294c3d35ea3e45b15e73de5ada2e5ffe61c6a867dcefd07dadcea517981",
     "CombatExtended.dll": "7c2b02aaadba7b26ff6020a0ae2eee6e3d12d58dc8815625f91ccce8f4f2eb46"
   },
-  "playerSha256": "97d7ac9228ab0c19e1174d9f34a48ec0163d44bb30d08b15334dccc413077cec",
+  "playerSha256": "6e5ad13df3e73170e500947b714a65a65b28025b7e8dec6fe777a4fdedb8c163",
   "assemblies": {
     "CE/Assemblies/SEAFHD2.CE.dll": "c08e552404d7cd7e98ea400d7cb3dd474e7a3ae13285eef1a4f0bff69f6a9e03",
     "Common/Assemblies/SEAFHD2.Core.dll": "a37cde9a4791ca6b6b993a09c08a7afe7ddf124e2808f64a874d37d2deb53519",

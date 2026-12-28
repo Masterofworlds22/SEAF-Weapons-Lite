@@ -1,5 +1,11 @@
 # SEAF Weapons Lite changelog
 
+## 0.14.0 RC4 · RimWorld 1.7
+
+- Added a curved metal trigger inside the LAS-13 Trident’s existing lever guard. The SG-225 Breaker, every other texture, all XML, sounds and assemblies remain byte-identical to RC3.
+- Verified the Trident in separate Vanilla and Combat Extended firing sessions. The heat bar and six beam origins stayed aligned.
+- Updated the player ZIP hash in the build manifest. This artwork-only candidate keeps the in-game version at 0.14.0.
+
 ## 0.14.0 RC3 · RimWorld 1.7
 
 - Reillustrated the 39 firearms, six grenades and the CQC-1 One True Flag. The flag uses the larger, straight-edged navy cloth and the revised staff. Equipment scale and pivots stay the same.
