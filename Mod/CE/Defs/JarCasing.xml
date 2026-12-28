@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FleckDef ParentName="FleckBase">
+    <defName>SEAFHD2_JarCasing</defName>
+    <fleckSystemClass>SEAFHD2.CE.JarCaseSystem</fleckSystemClass>
+    <graphicData>
+      <texPath>Things/Flecks/SEAFHD2_JarCasing</texPath>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <solidTime>3</solidTime>
+    <fadeOutTime>0.2</fadeOutTime>
+    <collide>true</collide>
+    <landSound>C_Impact_BulletCasing</landSound>
+  </FleckDef>
+</Defs>

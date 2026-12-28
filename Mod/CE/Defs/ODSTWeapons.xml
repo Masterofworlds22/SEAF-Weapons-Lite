@@ -1,0 +1,361 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_MA5C_Gun</defName>
+    <label>MA5C Assault Rifle</label>
+    <description>SEAF specialty weapon. An ODST assault rifle that fires six-round bursts.</description>
+    <uiIconScale>0.8</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/MA5C</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25, 1.25)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>48000</WorkToMake>
+      <Mass>3.8</Mass>
+      <Bulk>11</Bulk>
+      <RangedWeapon_Cooldown>0.44</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.95</SightsEfficiency>
+      <ShotSpread>0.1</ShotSpread>
+      <SwayFactor>1.4</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>70</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_8x60_FMJ</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>48</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <recoilAmount>2.2</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <defaultCooldownTime>0.44</defaultCooldownTime>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <soundCast>SEAFHD2_Shot_MA5C</soundCast>
+        <soundCastTail IsNull="True" />
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>32</magazineSize>
+        <reloadTime>3.15</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_8x60</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>true</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+        <noSingleShot>false</noSingleShot>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_InitialAmmo">
+        <ammo>SEAFHD2_Ammo_8x60_FMJ</ammo>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_M6C_SOCOM_Gun</defName>
+    <label>M6C/SOCOM Pistol</label>
+    <description>SEAF specialty weapon. A suppressed ODST sidearm with a compact frame.</description>
+    <uiIconScale>1.25</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/M6C_SOCOM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.8, 0.8)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>24000</WorkToMake>
+      <Mass>1.3</Mass>
+      <Bulk>4</Bulk>
+      <RangedWeapon_Cooldown>0.3</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.85</SightsEfficiency>
+      <ShotSpread>0.12</ShotSpread>
+      <SwayFactor>1</SwayFactor>
+      <OneHandedness>1</OneHandedness>
+    </statBases>
+    <costList>
+      <Steel>30</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_12x25_FMJ</defaultProjectile>
+        <warmupTime>0.55</warmupTime>
+        <range>22</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>1.5</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <defaultCooldownTime>0.3</defaultCooldownTime>
+        <muzzleFlashScale>1</muzzleFlashScale>
+        <soundCast>SEAFHD2_Shot_M6C_SOCOM</soundCast>
+        <soundCastTail IsNull="True" />
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>12</magazineSize>
+        <reloadTime>2.2</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_12x25</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+        <noSingleShot>false</noSingleShot>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_InitialAmmo">
+        <ammo>SEAFHD2_Ammo_12x25_FMJ</ammo>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <soundInteract>SEAFHD2_ReceiverReload_M6C_SOCOM</soundInteract>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_M90A_Gun</defName>
+    <label>M90A Shotgun</label>
+    <description>SEAF specialty weapon. A heavy ODST pump shotgun.</description>
+    <uiIconScale>0.7692</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/M90A</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3, 1.3)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>36000</WorkToMake>
+      <Mass>5.8</Mass>
+      <Bulk>15</Bulk>
+      <RangedWeapon_Cooldown>0.85</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.85</SightsEfficiency>
+      <ShotSpread>0.12</ShotSpread>
+      <SwayFactor>1.3</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_8Gauge_Buck</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>28</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>3.7</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <defaultCooldownTime>0.85</defaultCooldownTime>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <soundCast>SEAFHD2_Shot_M90A</soundCast>
+        <soundCastTail IsNull="True" />
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>6</magazineSize>
+        <reloadTime>1.0</reloadTime>
+        <reloadOneAtATime>true</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_8gauge</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+        <noSingleShot>false</noSingleShot>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_InitialAmmo">
+        <ammo>Ammo_8Gauge_Buck</ammo>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <soundInteract>SEAFHD2_ReceiverReload_M90A</soundInteract>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_M7S_Gun</defName>
+    <label>M7S SMG</label>
+    <description>SEAF specialty weapon. A suppressed ODST submachine gun that fires six-round bursts.</description>
+    <uiIconScale>0.9524</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/M7S</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.05, 1.05)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>38000</WorkToMake>
+      <Mass>2.8</Mass>
+      <Bulk>7</Bulk>
+      <RangedWeapon_Cooldown>0.32</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.9</SightsEfficiency>
+      <ShotSpread>0.09</ShotSpread>
+      <SwayFactor>1.1</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_9x30_caseless_FMJ</defaultProjectile>
+        <warmupTime>0.7</warmupTime>
+        <range>36</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <recoilAmount>0.95</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <defaultCooldownTime>0.32</defaultCooldownTime>
+        <muzzleFlashScale>1</muzzleFlashScale>
+        <ejectsCasings>false</ejectsCasings>
+        <soundCast>SEAFHD2_Shot_M7S</soundCast>
+        <soundCastTail IsNull="True" />
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>60</magazineSize>
+        <reloadTime>2.7</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_9x30_caseless</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>true</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+        <noSingleShot>false</noSingleShot>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_InitialAmmo">
+        <ammo>SEAFHD2_Ammo_9x30_caseless_FMJ</ammo>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <soundInteract>SEAFHD2_ReceiverReload_M7S</soundInteract>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+</Defs>

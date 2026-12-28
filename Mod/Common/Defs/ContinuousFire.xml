@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>SEAFHD2_ContinuousFire</defName>
+    <driverClass>SEAFHD2.CE.JobDriver_ContinuousFire</driverClass>
+    <reportString>firing continuously at TargetA.</reportString>
+    <playerInterruptible>true</playerInterruptible>
+    <suspendable>false</suspendable>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+    <neverFleeFromEnemies>true</neverFleeFromEnemies>
+  </JobDef>
+</Defs>

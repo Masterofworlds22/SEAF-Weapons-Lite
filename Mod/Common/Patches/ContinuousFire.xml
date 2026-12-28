@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Both exclusive backends use these same definitions. Require an existing
+       component list and leave the original verb class, load IDs and fire modes alone. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="SEAFHD2_Weapon_MG_206_Gun" or
+        defName="SEAFHD2_Weapon_MG_43_Gun" or
+        defName="SEAFHD2_Weapon_M_105_Gun" or
+        defName="SEAFHD2_Weapon_AR_23_Gun" or
+        defName="SEAFHD2_Weapon_AR_23P_Gun" or
+        defName="SEAFHD2_Weapon_AR_23C_Gun" or
+        defName="SEAFHD2_Weapon_SMG_37_Gun" or
+        defName="SEAFHD2_Weapon_MA5C_Gun" or
+        defName="SEAFHD2_Weapon_M7S_Gun" or
+        defName="SEAFHD2_Weapon_P_19_Gun" or
+        defName="SEAFHD2_Weapon_SG_225_Gun" or
+        defName="SEAFHD2_Weapon_SG_225SP_Gun" or
+        defName="SEAFHD2_Weapon_LAS_16_Gun"]/comps</xpath>
+    <value>
+      <li Class="SEAFHD2.CE.CompProperties_ContinuousFire" />
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Keep the handheld artwork on the equipment. Core's forward-facing
+       projectile graphic follows the rotation already supplied by Verse. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="SEAFHD2_Projectile_EAT_17_HEAT" or defName="SEAFHD2_Projectile_MLS_4X_HEAT" or defName="SEAFHD2_Projectile_85mm_recoilless_HEAT"]/graphicData</xpath>
+    <value>
+      <graphicData>
+        <texPath>Things/Projectile/Rocket_Big</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <drawSize>(0.5,0.5)</drawSize>
+        <shaderType>TransparentPostLight</shaderType>
+      </graphicData>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_13x40</defName>
+    <label>13x40 SEAF chamber</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_13x40_FMJ>SEAFHD2_Projectile_13x40_FMJ</SEAFHD2_Ammo_13x40_FMJ>
+      <SEAFHD2_Ammo_13x40_AP>SEAFHD2_Projectile_13x40_AP</SEAFHD2_Ammo_13x40_AP>
+      <SEAFHD2_Ammo_13x40_HP>SEAFHD2_Projectile_13x40_HP</SEAFHD2_Ammo_13x40_HP>
+      <SEAFHD2_Ammo_13x40_FMJI>SEAFHD2_Projectile_13x40_FMJI</SEAFHD2_Ammo_13x40_FMJI>
+      <SEAFHD2_Ammo_13x40_API>SEAFHD2_Projectile_13x40_API</SEAFHD2_Ammo_13x40_API>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="500SWMagnumBase">
+    <graphicData>
+      <texPath>Things/Ammo/Revolver/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_13x40_FMJ</defName>
+    <label>SEAF 13×40 mm FMJ</label>
+    <description>SEAF 13×40 mm FMJ ammunition for the P-4 Senator.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <statBases>
+      <Mass>0.035</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_13x40_FMJ</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_13x40_FMJ</defName>
+    <label>SEAF 13×40 mm FMJ projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>21.0</damageAmountBase>
+      <armorPenetrationSharp>7.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>53.82</armorPenetrationBlunt>
+      <speed>104.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="500SWMagnumBase">
+    <graphicData>
+      <texPath>Things/Ammo/Revolver/AP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_13x40_AP</defName>
+    <label>SEAF 13×40 mm AP</label>
+    <description>SEAF 13×40 mm AP ammunition for the P-4 Senator.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>ArmorPiercing</ammoClass>
+    <statBases>
+      <Mass>0.035</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_13x40_AP</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_13x40_AP</defName>
+    <label>SEAF 13×40 mm AP projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>13.0</damageAmountBase>
+      <armorPenetrationSharp>14.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>53.82</armorPenetrationBlunt>
+      <speed>104.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="500SWMagnumBase">
+    <graphicData>
+      <texPath>Things/Ammo/Revolver/HP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_13x40_HP</defName>
+    <label>SEAF 13×40 mm HP</label>
+    <description>SEAF 13×40 mm HP ammunition for the P-4 Senator.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>HollowPoint</ammoClass>
+    <statBases>
+      <Mass>0.035</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_13x40_HP</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_13x40_HP</defName>
+    <label>SEAF 13×40 mm HP projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>27.0</damageAmountBase>
+      <armorPenetrationSharp>3.5</armorPenetrationSharp>
+      <armorPenetrationBlunt>53.82</armorPenetrationBlunt>
+      <speed>104.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="500SWMagnumBase">
+    <graphicData>
+      <texPath>Things/Ammo/Revolver/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_13x40_FMJI</defName>
+    <label>SEAF 13×40 mm FMJ-I</label>
+    <description>SEAF 13×40 mm FMJ-I ammunition for the P-4 Senator.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <statBases>
+      <Mass>0.035</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_13x40_FMJI</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_13x40_FMJI</defName>
+    <label>SEAF 13×40 mm FMJ-I projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>20.0</damageAmountBase>
+      <armorPenetrationSharp>7.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>53.82</armorPenetrationBlunt>
+      <speed>104.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <secondaryDamage Inherit="False">
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>5</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="500SWMagnumBase">
+    <graphicData>
+      <texPath>Things/Ammo/Revolver/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_13x40_API</defName>
+    <label>SEAF 13×40 mm AP-I</label>
+    <description>SEAF 13×40 mm AP-I ammunition for the P-4 Senator.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <statBases>
+      <Mass>0.035</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_13x40_API</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_13x40_API</defName>
+    <label>SEAF 13×40 mm AP-I projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>13.0</damageAmountBase>
+      <armorPenetrationSharp>14.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>53.82</armorPenetrationBlunt>
+      <speed>104.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <secondaryDamage Inherit="False">
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>5</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+</Defs>

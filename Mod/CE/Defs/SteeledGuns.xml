@@ -1,0 +1,327 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_P_4_Gun</defName>
+    <label>P-4 Senator</label>
+    <description>A heavy six-shot SEAF revolver. It uses 13×40 mm ammunition and reloads one round at a time.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>1.4705882352941175</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/P_4</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.68, 0.68)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>26700</WorkToMake>
+      <Mass>1.8</Mass>
+      <Bulk>3.2</Bulk>
+      <RangedWeapon_Cooldown>0.45</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.1</SightsEfficiency>
+      <ShotSpread>0.09</ShotSpread>
+      <SwayFactor>1.1</SwayFactor>
+      <OneHandedness>1</OneHandedness>
+    </statBases>
+    <costList>
+      <Steel>38</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_13x40_FMJ</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>24</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>2.8</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_P_4</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.45</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>6</magazineSize>
+        <reloadTime>0.65</reloadTime>
+        <reloadOneAtATime>true</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_13x40</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="CombatExtended.GunDrawExtension">
+        <DropCasingWhenReload>true</DropCasingWhenReload>
+      </li>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>AimedShot</aimMode>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_Converted_AR_23C_Shot</defName>
+    <label>Liberator concussive round</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>SEAFHD2_ConcussiveInjury</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationSharp>4.5</armorPenetrationSharp>
+      <armorPenetrationBlunt>42</armorPenetrationBlunt>
+      <speed>160</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+    </projectile>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_Conversion_AR_23C</defName>
+    <label>AR-23C Liberator Concussive base ammunition only</label>
+    <ammoTypes>
+      <SEAFHD2_Ammo_55x50_FMJ>SEAFHD2_Projectile_Converted_AR_23C_Shot</SEAFHD2_Ammo_55x50_FMJ>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_AR_23C_Gun</defName>
+    <label>AR-23C Liberator Concussive</label>
+    <description>SEAF specialty weapon. A Liberator variant that fires short bursts of concussive rounds. Wounding hits can stagger a target. It converts standard SEAF 5.5×50 mm FMJ ammunition as it fires.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>0.8333333333333334</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/AR_23C</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.2, 1.2)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>40350</WorkToMake>
+      <Mass>3.9</Mass>
+      <Bulk>11</Bulk>
+      <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.0</SightsEfficiency>
+      <ShotSpread>0.09</ShotSpread>
+      <SwayFactor>1.5</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>59</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_Converted_AR_23C_Shot</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>48</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <recoilAmount>2.1</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_Liberator</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.5</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>60</magazineSize>
+        <reloadTime>3.2</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_Conversion_AR_23C</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>true</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>AimedShot</aimMode>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_Converted_SG_225IE_Shot</defName>
+    <label>incendiary Breaker blast</label>
+    <graphicData>
+      <texPath>Things/Projectile/Shotgun_Pellet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>8.0</damageAmountBase>
+      <armorPenetrationSharp>4.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>4.52</armorPenetrationBlunt>
+      <speed>83.0</speed>
+      <pelletCount>9</pelletCount>
+      <spreadMult>8.9</spreadMult>
+      <secondaryDamage>
+        <li>
+          <def>Burn</def>
+          <amount>2</amount>
+          <chance>1</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_Conversion_SG_225IE</defName>
+    <label>SG-225IE Breaker Incendiary base ammunition only</label>
+    <ammoTypes>
+      <Ammo_12Gauge_Buck>SEAFHD2_Projectile_Converted_SG_225IE_Shot</Ammo_12Gauge_Buck>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_SG_225IE_Gun</defName>
+    <label>SG-225IE Breaker Incendiary</label>
+    <description>SEAF specialty weapon. A Breaker variant whose shots inflict burns as well as pellet injuries. It converts standard 12-gauge buckshot as it fires.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>0.8695652173913044</uiIconScale>
+    <soundInteract>SEAFHD2_ReceiverClose_Breaker</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/SG_225IE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.15, 1.15)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>42300</WorkToMake>
+      <Mass>4.2</Mass>
+      <Bulk>10.5</Bulk>
+      <RangedWeapon_Cooldown>0.45</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.9</SightsEfficiency>
+      <ShotSpread>0.23</ShotSpread>
+      <SwayFactor>1.25</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>62</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_Converted_SG_225IE_Shot</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>22</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <recoilAmount>2.2</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_SG_225</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.45</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>25</magazineSize>
+        <reloadTime>2.8</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_Conversion_SG_225IE</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>true</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+</Defs>

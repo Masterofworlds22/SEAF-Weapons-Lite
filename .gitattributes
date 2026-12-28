@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Keep the mixed source line endings in the verified package byte-for-byte.
+*.cs -text whitespace=cr-at-eol
+*.xml -text whitespace=cr-at-eol
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf

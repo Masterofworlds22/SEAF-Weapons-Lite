@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseFilth">
+    <defName>SEAFHD2_Filth_SpentEAT</defName>
+    <label>spent EAT-17 tube</label>
+    <description>The discarded tube of an expendable anti-tank launcher. A cleaner can remove it.</description>
+    <graphicData>
+      <texPath>Things/Weapons/EAT_17</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.04,1.04)</drawSize>
+      <onGroundRandomRotateAngle>46</onGroundRandomRotateAngle>
+      <color>(177,172,160,255)</color>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+    <filth>
+      <placementMask>
+        <li>Unnatural</li>
+      </placementMask>
+      <maxThickness>1</maxThickness>
+      <canFilthAttach>false</canFilthAttach>
+      <rainWashes>false</rainWashes>
+      <ignoreFilthMultiplierStat>true</ignoreFilthMultiplierStat>
+      <cleaningSound>Interact_CleanFilth_Scattered</cleaningSound>
+      <cleaningWorkToReduceThickness>25</cleaningWorkToReduceThickness>
+      <disappearsInDays>5~5</disappearsInDays>
+    </filth>
+  </ThingDef>
+  <ThingDef ParentName="BaseFilth">
+    <defName>SEAFHD2_Filth_SpentMLS</defName>
+    <label>spent Commando launcher</label>
+    <description>A spent Commando launcher with four empty tubes. A cleaner can remove it.</description>
+    <graphicData>
+      <texPath>Things/Weapons/MLS_4X</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.04,1.04)</drawSize>
+      <onGroundRandomRotateAngle>46</onGroundRandomRotateAngle>
+      <color>(177,172,160,255)</color>
+    </graphicData>
+    <statBases>
+      <Beauty>0</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+    <filth>
+      <placementMask>
+        <li>Unnatural</li>
+      </placementMask>
+      <maxThickness>1</maxThickness>
+      <canFilthAttach>false</canFilthAttach>
+      <rainWashes>false</rainWashes>
+      <ignoreFilthMultiplierStat>true</ignoreFilthMultiplierStat>
+      <cleaningSound>Interact_CleanFilth_Scattered</cleaningSound>
+      <cleaningWorkToReduceThickness>25</cleaningWorkToReduceThickness>
+      <disappearsInDays>5~5</disappearsInDays>
+    </filth>
+  </ThingDef>
+</Defs>

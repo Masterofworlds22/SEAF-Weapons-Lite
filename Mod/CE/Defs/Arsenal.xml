@@ -1,0 +1,3640 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_20mm_autocannon</defName>
+    <label>SEAF 20 mm autocannon</label>
+    <parent>AmmoHighCaliber</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_40mm_heat</defName>
+    <label>40mm heat SEAF ammunition</label>
+    <parent>AmmoGrenades</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_55x50</defName>
+    <label>SEAF 5.5x50 mm</label>
+    <parent>AmmoRifles</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_8x60</defName>
+    <label>SEAF 8x60 mm</label>
+    <parent>AmmoRifles</parent>
+  </ThingCategoryDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_12_5x100</defName>
+    <label>12 5x100 SEAF chamber</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_12_5x100_FMJ>SEAFHD2_Projectile_12_5x100_FMJ</SEAFHD2_Ammo_12_5x100_FMJ>
+      <SEAFHD2_Ammo_12_5x100_AP>SEAFHD2_Projectile_12_5x100_AP</SEAFHD2_Ammo_12_5x100_AP>
+      <SEAFHD2_Ammo_12_5x100_HP>SEAFHD2_Projectile_12_5x100_HP</SEAFHD2_Ammo_12_5x100_HP>
+      <SEAFHD2_Ammo_12_5x100_FMJI>SEAFHD2_Projectile_12_5x100_FMJI</SEAFHD2_Ammo_12_5x100_FMJI>
+      <SEAFHD2_Ammo_12_5x100_API>SEAFHD2_Projectile_12_5x100_API</SEAFHD2_Ammo_12_5x100_API>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_20mm_autocannon</defName>
+    <label>SEAF 20 mm autocannon</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_20mm_autocannon_AP_HE>SEAFHD2_Projectile_20mm_autocannon_AP_HE</SEAFHD2_Ammo_20mm_autocannon_AP_HE>
+      <SEAFHD2_Ammo_20mm_autocannon_AP>SEAFHD2_Projectile_20mm_autocannon_AP</SEAFHD2_Ammo_20mm_autocannon_AP>
+      <SEAFHD2_Ammo_20mm_autocannon_AP_I>SEAFHD2_Projectile_20mm_autocannon_AP_I</SEAFHD2_Ammo_20mm_autocannon_AP_I>
+      <SEAFHD2_Ammo_20mm_autocannon_Sabot>SEAFHD2_Projectile_20mm_autocannon_Sabot</SEAFHD2_Ammo_20mm_autocannon_Sabot>
+      <SEAFHD2_Ammo_20mm_autocannon_Flak>SEAFHD2_Projectile_20mm_autocannon_Flak</SEAFHD2_Ammo_20mm_autocannon_Flak>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_40mm_heat</defName>
+    <label>40mm heat SEAF chamber</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_40mm_heat_HE>SEAFHD2_Projectile_40mm_heat_HE</SEAFHD2_Ammo_40mm_heat_HE>
+      <SEAFHD2_Ammo_40mm_heat_TFuzed>SEAFHD2_Projectile_40mm_heat_TFuzed</SEAFHD2_Ammo_40mm_heat_TFuzed>
+      <SEAFHD2_Ammo_40mm_HEAT>SEAFHD2_Projectile_40mm_HEAT</SEAFHD2_Ammo_40mm_HEAT>
+      <SEAFHD2_Ammo_40mm_heat_EMP>SEAFHD2_Projectile_40mm_heat_EMP</SEAFHD2_Ammo_40mm_heat_EMP>
+      <SEAFHD2_Ammo_40mm_heat_Smoke>SEAFHD2_Projectile_40mm_heat_Smoke</SEAFHD2_Ammo_40mm_heat_Smoke>
+      <SEAFHD2_Ammo_40mm_heat_Arc>SEAFHD2_Projectile_40mm_heat_Arc</SEAFHD2_Ammo_40mm_heat_Arc>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_55x50</defName>
+    <label>SEAF 5.5x50 mm</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_55x50_FMJ>SEAFHD2_Projectile_55x50_FMJ</SEAFHD2_Ammo_55x50_FMJ>
+      <SEAFHD2_Ammo_55x50_AP>SEAFHD2_Projectile_55x50_AP</SEAFHD2_Ammo_55x50_AP>
+      <SEAFHD2_Ammo_55x50_HP>SEAFHD2_Projectile_55x50_HP</SEAFHD2_Ammo_55x50_HP>
+      <SEAFHD2_Ammo_55x50_FMJI>SEAFHD2_Projectile_55x50_FMJI</SEAFHD2_Ammo_55x50_FMJI>
+      <SEAFHD2_Ammo_55x50_API>SEAFHD2_Projectile_55x50_API</SEAFHD2_Ammo_55x50_API>
+      <SEAFHD2_Ammo_55x50_Subsonic>SEAFHD2_Projectile_55x50_Subsonic</SEAFHD2_Ammo_55x50_Subsonic>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_85mm_recoilless</defName>
+    <label>85mm recoilless SEAF chamber</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_85mm_recoilless_HEAT>SEAFHD2_Projectile_85mm_recoilless_HEAT</SEAFHD2_Ammo_85mm_recoilless_HEAT>
+      <SEAFHD2_Ammo_85mm_recoilless_Thermobaric>SEAFHD2_Projectile_85mm_recoilless_Thermobaric</SEAFHD2_Ammo_85mm_recoilless_Thermobaric>
+      <SEAFHD2_Ammo_85mm_recoilless_HE>SEAFHD2_Projectile_85mm_recoilless_HE</SEAFHD2_Ammo_85mm_recoilless_HE>
+      <SEAFHD2_Ammo_85mm_recoilless_TFuzed>SEAFHD2_Projectile_85mm_recoilless_TFuzed</SEAFHD2_Ammo_85mm_recoilless_TFuzed>
+      <SEAFHD2_Ammo_85mm_recoilless_HEDP>SEAFHD2_Projectile_85mm_recoilless_HEDP</SEAFHD2_Ammo_85mm_recoilless_HEDP>
+      <SEAFHD2_Ammo_85mm_recoilless_Frag>SEAFHD2_Projectile_85mm_recoilless_Frag</SEAFHD2_Ammo_85mm_recoilless_Frag>
+      <SEAFHD2_Ammo_85mm_recoilless_CAN>SEAFHD2_Projectile_85mm_recoilless_CAN</SEAFHD2_Ammo_85mm_recoilless_CAN>
+      <SEAFHD2_Ammo_85mm_recoilless_Incendiary>SEAFHD2_Projectile_85mm_recoilless_Incendiary</SEAFHD2_Ammo_85mm_recoilless_Incendiary>
+      <SEAFHD2_Ammo_85mm_recoilless_EMP>SEAFHD2_Projectile_85mm_recoilless_EMP</SEAFHD2_Ammo_85mm_recoilless_EMP>
+      <SEAFHD2_Ammo_85mm_recoilless_Smoke>SEAFHD2_Projectile_85mm_recoilless_Smoke</SEAFHD2_Ammo_85mm_recoilless_Smoke>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_8x60</defName>
+    <label>SEAF 8x60 mm</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_8x60_FMJ>SEAFHD2_Projectile_8x60_FMJ</SEAFHD2_Ammo_8x60_FMJ>
+      <SEAFHD2_Ammo_8x60_AP>SEAFHD2_Projectile_8x60_AP</SEAFHD2_Ammo_8x60_AP>
+      <SEAFHD2_Ammo_8x60_HP>SEAFHD2_Projectile_8x60_HP</SEAFHD2_Ammo_8x60_HP>
+      <SEAFHD2_Ammo_8x60_FMJI>SEAFHD2_Projectile_8x60_FMJI</SEAFHD2_Ammo_8x60_FMJI>
+      <SEAFHD2_Ammo_8x60_API>SEAFHD2_Projectile_8x60_API</SEAFHD2_Ammo_8x60_API>
+      <SEAFHD2_Ammo_8x60_HVFMJ>SEAFHD2_Projectile_8x60_HVFMJ</SEAFHD2_Ammo_8x60_HVFMJ>
+      <SEAFHD2_Ammo_8x60_Subsonic>SEAFHD2_Projectile_8x60_Subsonic</SEAFHD2_Ammo_8x60_Subsonic>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_flam40_fuel</defName>
+    <label>FLAM-40 fuel quantum</label>
+    <ammoTypes>
+      <SEAFHD2_Ammo_FLAM_40_Fuel>SEAFHD2_Projectile_FLAM_40_Fuel</SEAFHD2_Ammo_FLAM_40_Fuel>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo50BMGBase">
+    <graphicData>
+      <texPath>Things/Ammo/HighCaliber/AP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12_5x100_AP</defName>
+    <label>SEAF 12.5×100 mm AP</label>
+    <description>SEAF 12.5×100 mm AP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>ArmorPiercing</ammoClass>
+    <statBases>
+      <Mass>0.118</Mass>
+      <Bulk>0.14</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12_5x100_AP</cookOffProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo50BMGBase">
+    <graphicData>
+      <texPath>Things/Ammo/HighCaliber/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12_5x100_API</defName>
+    <label>SEAF 12.5×100 mm AP-I</label>
+    <description>SEAF 12.5×100 mm AP-I. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <statBases>
+      <Mass>0.118</Mass>
+      <Bulk>0.14</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12_5x100_API</cookOffProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo50BMGBase">
+    <graphicData>
+      <texPath>Things/Ammo/HighCaliber/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12_5x100_FMJ</defName>
+    <label>SEAF 12.5×100 mm FMJ</label>
+    <description>SEAF 12.5×100 mm FMJ. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <statBases>
+      <Mass>0.118</Mass>
+      <Bulk>0.14</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12_5x100_FMJ</cookOffProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo50BMGBase">
+    <graphicData>
+      <texPath>Things/Ammo/HighCaliber/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12_5x100_FMJI</defName>
+    <label>SEAF 12.5×100 mm FMJ-I</label>
+    <description>SEAF 12.5×100 mm FMJ-I. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <statBases>
+      <Mass>0.118</Mass>
+      <Bulk>0.14</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12_5x100_FMJI</cookOffProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo50BMGBase">
+    <graphicData>
+      <texPath>Things/Ammo/HighCaliber/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12_5x100_HP</defName>
+    <label>SEAF 12.5×100 mm HP</label>
+    <description>SEAF 12.5×100 mm HP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>HollowPoint</ammoClass>
+    <statBases>
+      <Mass>0.118</Mass>
+      <Bulk>0.14</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12_5x100_HP</cookOffProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="MediumAmmoBase">
+    <statBases>
+      <Mass>0.254</Mass>
+      <Bulk>0.34</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_20mm_autocannon_AP</defName>
+    <label>SEAF 20 mm autocannon (AP)</label>
+    <description>A complete SEAF 20 mm autocannon (AP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/HighCaliber/AP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>ArmorPiercing</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_20mm_autocannon_AP</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_20mm_autocannon</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="MediumAmmoBase">
+    <statBases>
+      <Mass>0.254</Mass>
+      <Bulk>0.34</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_20mm_autocannon_AP_HE</defName>
+    <label>SEAF 20 mm autocannon (AP-HE)</label>
+    <description>A complete SEAF 20 mm autocannon (AP-HE) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/HighCaliber/HE</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>ExplosiveAP</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_20mm_autocannon_AP_HE</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_20mm_autocannon</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="MediumAmmoBase">
+    <statBases>
+      <Mass>0.254</Mass>
+      <Bulk>0.34</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_20mm_autocannon_AP_I</defName>
+    <label>SEAF 20 mm autocannon (AP-I)</label>
+    <description>A complete SEAF 20 mm autocannon (AP-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/HighCaliber/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_20mm_autocannon_AP_I</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_20mm_autocannon</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="20x42mmGrenadeBase">
+    <graphicData>
+      <texPath>Things/Ammo/GrenadeLauncher/HE</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_20mm_autocannon_Flak</defName>
+    <label>SEAF 20 mm autocannon Flak</label>
+    <description>SEAF 20 mm autocannon Flak. Qualified SEAF supply; physically distinct from its balance analogue.</description>
+    <ammoClass>GrenadeHE</ammoClass>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_20mm_autocannon</li>
+    </thingCategories>
+    <statBases>
+      <Mass>0.254</Mass>
+      <Bulk>0.34</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_20mm_autocannon_Flak</cookOffProjectile>
+    <detonateProjectile>SEAFHD2_Projectile_20mm_autocannon_Flak</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="MediumAmmoBase">
+    <statBases>
+      <Mass>0.213</Mass>
+      <Bulk>0.34</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_20mm_autocannon_Sabot</defName>
+    <label>SEAF 20 mm autocannon (Sabot)</label>
+    <description>A complete SEAF 20 mm autocannon (Sabot) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/HighCaliber/Sabot</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>Sabot</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_20mm_autocannon_Sabot</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_20mm_autocannon</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="40x46mmGrenadeBase">
+    <graphicData>
+      <texPath>Things/Ammo/GrenadeLauncher/DP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>GrenadeHEDP</ammoClass>
+    <defName>SEAFHD2_Ammo_40mm_HEAT</defName>
+    <label>SEAF 40 mm launcher grenade HEDP</label>
+    <description>SEAF 40 mm launcher grenade HEDP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <statBases>
+      <Mass>0.239</Mass>
+      <Bulk>0.4</Bulk>
+    </statBases>
+    <detonateProjectile>SEAFHD2_Projectile_40mm_HEAT</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="40x46mmGrenadeBase">
+    <graphicData>
+      <texPath>Things/Ammo/GrenadeLauncher/EMP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_40mm_heat_Arc</defName>
+    <label>40mm heat Arc</label>
+    <description>40mm heat Arc. Qualified SEAF supply; physically distinct from its balance analogue.</description>
+    <ammoClass>GrenadeEMP</ammoClass>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_40mm_heat</li>
+    </thingCategories>
+    <statBases>
+      <Mass>0.239</Mass>
+      <Bulk>0.4</Bulk>
+    </statBases>
+    <cookOffProjectile IsNull="True" />
+    <detonateProjectile IsNull="True" />
+    <comps Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="40x46mmGrenadeBase">
+    <graphicData>
+      <texPath>Things/Ammo/GrenadeLauncher/EMP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>GrenadeEMP</ammoClass>
+    <defName>SEAFHD2_Ammo_40mm_heat_EMP</defName>
+    <label>SEAF 40 mm launcher grenade EMP</label>
+    <description>SEAF 40 mm launcher grenade EMP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <statBases>
+      <Mass>0.239</Mass>
+      <Bulk>0.4</Bulk>
+    </statBases>
+    <detonateProjectile>SEAFHD2_Projectile_40mm_heat_EMP</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="40x46mmGrenadeBase">
+    <graphicData>
+      <texPath>Things/Ammo/GrenadeLauncher/HE</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>GrenadeHE</ammoClass>
+    <defName>SEAFHD2_Ammo_40mm_heat_HE</defName>
+    <label>SEAF 40 mm launcher grenade HE</label>
+    <description>SEAF 40 mm launcher grenade HE. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <statBases>
+      <Mass>0.239</Mass>
+      <Bulk>0.4</Bulk>
+    </statBases>
+    <detonateProjectile>SEAFHD2_Projectile_40mm_heat_HE</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="40x46mmGrenadeBase">
+    <graphicData>
+      <texPath>Things/Ammo/GrenadeLauncher/SMK</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>Smoke</ammoClass>
+    <defName>SEAFHD2_Ammo_40mm_heat_Smoke</defName>
+    <label>SEAF 40 mm launcher grenade Smoke</label>
+    <description>SEAF 40 mm launcher grenade Smoke. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <statBases>
+      <Mass>0.239</Mass>
+      <Bulk>0.4</Bulk>
+    </statBases>
+    <detonateProjectile>SEAFHD2_Projectile_40mm_heat_Smoke</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="40x46mmGrenadeBase">
+    <graphicData>
+      <texPath>Things/Ammo/GrenadeLauncher/AIR</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>GrenadeHETF</ammoClass>
+    <defName>SEAFHD2_Ammo_40mm_heat_TFuzed</defName>
+    <label>SEAF 40 mm launcher grenade TFuzed</label>
+    <description>SEAF 40 mm launcher grenade TFuzed. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <statBases>
+      <Mass>0.239</Mass>
+      <Bulk>0.4</Bulk>
+    </statBases>
+    <detonateProjectile>SEAFHD2_Projectile_40mm_heat_TFuzed</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.013</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_55x50_AP</defName>
+    <label>SEAF 5.5x50 mm (AP)</label>
+    <description>A complete SEAF 5.5x50 mm (AP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/AP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>ArmorPiercing</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_55x50_AP</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_55x50</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.013</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_55x50_API</defName>
+    <label>SEAF 5.5x50 mm (AP-I)</label>
+    <description>A complete SEAF 5.5x50 mm (AP-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_55x50_API</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_55x50</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.013</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_55x50_FMJ</defName>
+    <label>SEAF 5.5x50 mm (FMJ)</label>
+    <description>A complete SEAF 5.5x50 mm (FMJ) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_55x50_FMJ</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_55x50</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.013</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_55x50_FMJI</defName>
+    <label>SEAF 5.5x50 mm (FMJ-I)</label>
+    <description>A complete SEAF 5.5x50 mm (FMJ-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_55x50_FMJI</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_55x50</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.013</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_55x50_HP</defName>
+    <label>SEAF 5.5x50 mm (HP)</label>
+    <description>A complete SEAF 5.5x50 mm (HP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/HP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>HollowPoint</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_55x50_HP</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_55x50</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.013</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_55x50_Subsonic</defName>
+    <label>SEAF 5.5x50 mm (Subsonic)</label>
+    <description>A complete SEAF 5.5x50 mm (Subsonic) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_55x50_Subsonic</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_55x50</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/CANISTER</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>1.9</Mass>
+      <Bulk>7.31</Bulk>
+    </statBases>
+    <ammoClass>BuckShot</ammoClass>
+    <comps>
+      <li Class="CompProperties_Explosive">
+        <damageAmountBase>20</damageAmountBase>
+        <explosiveRadius>1.0</explosiveRadius>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveExpandPerStackcount>1.0</explosiveExpandPerStackcount>
+        <startWickOnDamageTaken>
+          <li>Bomb</li>
+        </startWickOnDamageTaken>
+        <startWickHitPointsPercent>0.5</startWickHitPointsPercent>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+        <explodeOnKilled>True</explodeOnKilled>
+        <wickTicks>90~120</wickTicks>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_CAN</defName>
+    <label>SEAF 85 mm recoilless CAN</label>
+    <description>SEAF 85 mm recoilless CAN. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/EMP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>3.1</Mass>
+      <Bulk>7.26</Bulk>
+    </statBases>
+    <ammoClass>GrenadeEMP</ammoClass>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_EMP</defName>
+    <label>SEAF 85 mm recoilless EMP</label>
+    <description>SEAF 85 mm recoilless EMP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_EMP</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/FRAG</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>3.2</Mass>
+      <Bulk>7.18</Bulk>
+    </statBases>
+    <ammoClass>RocketFrag</ammoClass>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_Frag</defName>
+    <label>SEAF 85 mm recoilless Frag</label>
+    <description>SEAF 85 mm recoilless Frag. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_Frag</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/HE</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>4.3</Mass>
+      <Bulk>7.26</Bulk>
+    </statBases>
+    <ammoClass>GrenadeHE</ammoClass>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_HE</defName>
+    <label>SEAF 85 mm recoilless HE</label>
+    <description>SEAF 85 mm recoilless HE. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_HE</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/HEAT</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>3.5</Mass>
+      <Bulk>10.41</Bulk>
+    </statBases>
+    <ammoClass>RocketHEAT</ammoClass>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_HEAT</defName>
+    <label>SEAF 85 mm recoilless HEAT</label>
+    <description>SEAF 85 mm recoilless HEAT. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_HEAT</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/HEDP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>3.3</Mass>
+      <Bulk>8.35</Bulk>
+    </statBases>
+    <ammoClass>GrenadeHEDP</ammoClass>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_HEDP</defName>
+    <label>SEAF 85 mm recoilless HEDP</label>
+    <description>SEAF 85 mm recoilless HEDP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_HEDP</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/INC</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>3.02</Mass>
+      <Bulk>7.64</Bulk>
+    </statBases>
+    <ammoClass>GrenadeIncendiary</ammoClass>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_Incendiary</defName>
+    <label>SEAF 85 mm recoilless Incendiary</label>
+    <description>SEAF 85 mm recoilless Incendiary. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_Incendiary</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/SMK</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>3.3</Mass>
+      <Bulk>8.35</Bulk>
+    </statBases>
+    <ammoClass>Smoke</ammoClass>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_Smoke</defName>
+    <label>SEAF 85 mm recoilless Smoke</label>
+    <description>SEAF 85 mm recoilless Smoke. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_Smoke</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/HE-AB</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>4.3</Mass>
+      <Bulk>7.26</Bulk>
+    </statBases>
+    <ammoClass>GrenadeHETF</ammoClass>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_TFuzed</defName>
+    <label>SEAF 85 mm recoilless TFuzed</label>
+    <description>SEAF 85 mm recoilless TFuzed. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_TFuzed</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="84x246mmRBase">
+    <graphicData>
+      <texPath>Things/Ammo/Recoilless/THERMO</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>4.2</Mass>
+      <Bulk>10.25</Bulk>
+    </statBases>
+    <ammoClass>RocketThermobaric</ammoClass>
+    <defName>SEAFHD2_Ammo_85mm_recoilless_Thermobaric</defName>
+    <label>SEAF 85 mm recoilless Thermobaric</label>
+    <description>SEAF 85 mm recoilless Thermobaric. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_Thermobaric</detonateProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.025</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_8x60_AP</defName>
+    <label>SEAF 8x60 mm (AP)</label>
+    <description>A complete SEAF 8x60 mm (AP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/AP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>ArmorPiercing</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_8x60_AP</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_8x60</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.025</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_8x60_API</defName>
+    <label>SEAF 8x60 mm (AP-I)</label>
+    <description>A complete SEAF 8x60 mm (AP-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_8x60_API</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_8x60</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.025</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_8x60_FMJ</defName>
+    <label>SEAF 8x60 mm (FMJ)</label>
+    <description>A complete SEAF 8x60 mm (FMJ) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_8x60_FMJ</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_8x60</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.025</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_8x60_FMJI</defName>
+    <label>SEAF 8x60 mm (FMJ-I)</label>
+    <description>A complete SEAF 8x60 mm (FMJ-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_8x60_FMJI</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_8x60</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.025</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_8x60_HP</defName>
+    <label>SEAF 8x60 mm (HP)</label>
+    <description>A complete SEAF 8x60 mm (HP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/HP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>HollowPoint</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_8x60_HP</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_8x60</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="762x51mmNATOBase">
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/Battlerifle/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_8x60_HVFMJ</defName>
+    <label>SEAF 8x60 mm HV-FMJ</label>
+    <description>SEAF 8x60 mm HV-FMJ. Qualified SEAF supply; physically distinct from its balance analogue.</description>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_8x60</li>
+    </thingCategories>
+    <statBases>
+      <Mass>0.025</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_8x60_HVFMJ</cookOffProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="762x51mmNATOBase">
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/Battlerifle/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_8x60_Subsonic</defName>
+    <label>SEAF 8x60 mm Subsonic-FMJ</label>
+    <description>SEAF 8x60 mm Subsonic-FMJ. Qualified SEAF supply; physically distinct from its balance analogue.</description>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_8x60</li>
+    </thingCategories>
+    <statBases>
+      <Mass>0.03</Mass>
+      <Bulk>0.03</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_8x60_Subsonic</cookOffProjectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="MediumAmmoBase">
+    <defName>SEAFHD2_Ammo_FLAM_40_Fuel</defName>
+    <label>FLAM-40 fuel quantum</label>
+    <description>FLAM-40 fuel quantum. A complete, physically distinct SEAF supply item; no native real-world caliber alias.</description>
+    <graphicData>
+      <texPath>Things/Ammo/FuelTank/Prometheum/Prometheum_a</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.5,0.5)</drawSize>
+    </graphicData>
+    <statBases>
+      <Mass>0.025</Mass>
+      <Bulk>0.04</Bulk>
+    </statBases>
+    <ammoClass>IncendiaryFuel</ammoClass>
+    <detonateProjectile>SEAFHD2_Projectile_FLAM_40_Fuel</detonateProjectile>
+    <thingCategories Inherit="False">
+      <li>AmmoGrenades</li>
+    </thingCategories>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ToolCapacityDef>
+    <defName>SEAFHD2_Capacity_CQC_1</defName>
+    <label>stab</label>
+    <modExtensions>
+      <li Class="CombatExtended.ModExtensionMeleeToolPenetration">
+        <canHitInternal>true</canHitInternal>
+      </li>
+    </modExtensions>
+  </ToolCapacityDef>
+  <DamageDef ParentName="Bullet">
+    <defName>SEAFHD2_EnergySharp</defName>
+    <label>SEAF energy injury</label>
+    <armorCategory>Sharp</armorCategory>
+    <defaultArmorPenetration>0</defaultArmorPenetration>
+    <workerClass>SEAFHD2.CE.DamageWorker_EnergySharp</workerClass>
+  </DamageDef>
+  <ManeuverDef>
+    <defName>SEAFHD2_Maneuver_CQC_1</defName>
+    <requiredCapacity>SEAFHD2_Capacity_CQC_1</requiredCapacity>
+    <verb Class="CombatExtended.VerbPropertiesCE">
+      <verbClass>SEAFHD2.CE.Verb_FullMeleeCE</verbClass>
+      <meleeDamageDef>Stab</meleeDamageDef>
+      <range>2.1</range>
+      <hasStandardCommand>false</hasStandardCommand>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Stab_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Stab_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Stab_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Stab_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+  <JobDef>
+    <defName>SEAFHD2_MeleePlantFlag</defName>
+    <driverClass>SEAFHD2.CE.JobDriver_FullFlagWork</driverClass>
+    <reportString>planting the One True Flag.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  <JobDef>
+    <defName>SEAFHD2_MeleeReachAttack</defName>
+    <driverClass>SEAFHD2.CE.JobDriver_FullReachMelee</driverClass>
+    <reportString>attacking TargetA with a reach weapon.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  <JobDef>
+    <defName>SEAFHD2_MeleeRecoverFlag</defName>
+    <driverClass>SEAFHD2.CE.JobDriver_FullFlagWork</driverClass>
+    <reportString>recovering the One True Flag.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>SEAFHD2_Melee_CQC_1_Def</defName>
+    <label>CQC-1 One True Flag</label>
+    <description>A nearly indestructible battle standard of Super Earth. Plant it to inspire nearby allies and ease their pain.</description>
+    <techLevel>Industrial</techLevel>
+    <generateCommonality>0</generateCommonality>
+    <stackLimit>1</stackLimit>
+    <uiIconScale>0.6061</uiIconScale>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <graphicData>
+      <texPath>Things/Melee/CQC_1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.65, 1.65)</drawSize>
+    </graphicData>
+    <statBases>
+      <Mass>4</Mass>
+      <Bulk>10</Bulk>
+      <WorkToMake>24000</WorkToMake>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Cloth>20</Cloth>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <tools Inherit="False">
+      <li Class="CombatExtended.ToolCE">
+        <label>point</label>
+        <power>24</power>
+        <cooldownTime>2.4</cooldownTime>
+        <armorPenetrationSharp>4.5</armorPenetrationSharp>
+        <armorPenetrationBlunt>8</armorPenetrationBlunt>
+        <capacities>
+          <li>SEAFHD2_Capacity_CQC_1</li>
+        </capacities>
+      </li>
+    </tools>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_FullMelee">
+        <reachCells>2.1</reachCells>
+        <powered>false</powered>
+        <style>CQC_1</style>
+        <buildingDamageMultiplier>1</buildingDamageMultiplier>
+        <treeWorkMultiplier>1</treeWorkMultiplier>
+        <canCutPlants>false</canCutPlants>
+        <canDig>false</canDig>
+        <earthworkMultiplier>1</earthworkMultiplier>
+        <canPlantFlag>true</canPlantFlag>
+        <breachingHammer>false</breachingHammer>
+        <controlBuildup>0</controlBuildup>
+        <controlKind>Sharp</controlKind>
+        <holsterSound>SEAFHD2_Holster_CQC_1</holsterSound>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_OneTrueFlagProtection" />
+      <li Class="SEAFHD2.CE.CompProperties_FlagSwingAudio">
+        <swingSound>SEAFHD2_Swing_CQC_1</swingSound>
+      </li>
+    </comps>
+    <soundInteract>SEAFHD2_Draw_CQC_1</soundInteract>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+    <modExtensions>
+      <li Class="CombatExtended.GunDrawExtension">
+        <DrawSize>(2.475,2.475)</DrawSize>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <HediffDef>
+    <defName>SEAFHD2_OneTrueFlagAura</defName>
+    <label>One True Flag inspiration</label>
+    <description>A nearby planted flag of this pawn's faction or an allied faction reduces Suppressability by 100%, preventing new suppression buildup, and reduces perceived pain by 30%. Multiple flags grant one effect. The effect clears shortly after leaving the 12-cell radius.</description>
+    <hediffClass>Hediff</hediffClass>
+    <isBad>false</isBad>
+    <initialSeverity>1</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <painFactor>0.7</painFactor>
+        <statFactors>
+          <Suppressability>0</Suppressability>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>SEAFHD2_PlantedOneTrueFlag</defName>
+    <label>planted One True Flag</label>
+    <description>The planted One True Flag inspires nearby friendly pawns within 12 cells, reducing Combat Extended Suppressability by 100% and perceived pain by 30%. Recovering returns the original flag with its quality and condition. It resists ordinary harm; mountain cave-ins and Hellpod impacts can destroy it and the held original.</description>
+    <thingClass>SEAFHD2.CE.Building_FullPlantedFlag</thingClass>
+    <category>Building</category>
+    <altitudeLayer>Building</altitudeLayer>
+    <useHitPoints>true</useHitPoints>
+    <fillPercent>0.15</fillPercent>
+    <pathCost>0</pathCost>
+    <passability>Standable</passability>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Melee/CQC_1</texPath>
+      <graphicClass>SEAFHD2.CE.Graphic_OneTrueFlagPlanted</graphicClass>
+      <drawSize>(2.5,2.5)</drawSize>
+      <drawOffset>(0.4541015625,0,1.1279296875)</drawOffset>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>2</Beauty>
+    </statBases>
+    <building>
+      <isInert>true</isInert>
+      <deconstructible>false</deconstructible>
+      <claimable>false</claimable>
+      <expandHomeArea>false</expandHomeArea>
+    </building>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_OneTrueFlagProtection" />
+      <li Class="SEAFHD2.CE.CompProperties_OneTrueFlagAura" />
+    </comps>
+  </ThingDef>
+  <DamageDef ParentName="Bullet">
+    <defName>SEAFHD2_PlasmaRadialSharp</defName>
+    <label>SEAF energy injury</label>
+    <armorCategory>Sharp</armorCategory>
+    <defaultArmorPenetration>0</defaultArmorPenetration>
+  </DamageDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12_5x100_AP</defName>
+    <label>SEAF 12.5×100 mm AP projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>26.0</damageAmountBase>
+      <armorPenetrationSharp>28.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>360.34</armorPenetrationBlunt>
+      <speed>163.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12_5x100_API</defName>
+    <label>SEAF 12.5×100 mm AP-I projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>26.0</damageAmountBase>
+      <armorPenetrationSharp>28.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>360.34</armorPenetrationBlunt>
+      <speed>163.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <secondaryDamage Inherit="False">
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>14.0</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12_5x100_FMJ</defName>
+    <label>SEAF 12.5×100 mm FMJ projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>42.0</damageAmountBase>
+      <armorPenetrationSharp>14.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>360.34</armorPenetrationBlunt>
+      <speed>163.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12_5x100_FMJI</defName>
+    <label>SEAF 12.5×100 mm FMJ-I projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>37</damageAmountBase>
+      <armorPenetrationSharp>14.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>360.34</armorPenetrationBlunt>
+      <speed>163.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <secondaryDamage Inherit="False">
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>14</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12_5x100_HP</defName>
+    <label>SEAF 12.5×100 mm HP projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>53</damageAmountBase>
+      <armorPenetrationSharp>7.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>360.34</armorPenetrationBlunt>
+      <speed>163.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_20mm_autocannon_AP</defName>
+    <label>SEAF 20 mm autocannon (AP) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>44.0</damageAmountBase>
+      <armorPenetrationSharp>30.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>1029.08</armorPenetrationBlunt>
+      <speed>182.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_20mm_autocannon_AP_HE</defName>
+    <label>SEAF 20 mm autocannon (AP-HE) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>70.0</damageAmountBase>
+      <armorPenetrationSharp>15.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>1029.08</armorPenetrationBlunt>
+      <speed>182.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>31</damageAmountBase>
+        <explosiveRadius>1.2</explosiveRadius>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <damageFalloff>true</damageFalloff>
+        <applyDamageToExplosionCellsNeighbors>false</applyDamageToExplosionCellsNeighbors>
+        <chanceToStartFire>0</chanceToStartFire>
+      </li>
+    </comps>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_20mm_autocannon_AP_I</defName>
+    <label>SEAF 20 mm autocannon (AP-I) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>44.0</damageAmountBase>
+      <armorPenetrationSharp>30.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>1029.08</armorPenetrationBlunt>
+      <speed>182.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+      <secondaryDamage>
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>22.0</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_20mm_autocannon_Flak</defName>
+    <label>SEAF 20 mm autocannon Flak projectile</label>
+    <thingClass>SEAFHD2.CE.Projectile_ProximityFlakCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>182</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <comps Inherit="False">
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>18</damageAmountBase>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveRadius>1</explosiveRadius>
+        <damageFalloff>true</damageFalloff>
+        <applyDamageToExplosionCellsNeighbors>false</applyDamageToExplosionCellsNeighbors>
+        <chanceToStartFire>0</chanceToStartFire>
+      </li>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Small>12</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.FullOrdnanceProperties">
+        <armingDistance>6</armingDistance>
+        <lifetimeTicks>180</lifetimeTicks>
+        <maximumPathCells>95</maximumPathCells>
+        <maximumHorizontalRange>75</maximumHorizontalRange>
+        <proximityRadius>1.25</proximityRadius>
+        <scanIntervalTicks>1</scanIntervalTicks>
+        <scanLimit>16</scanLimit>
+        <hostileTriggerOnly>false</hostileTriggerOnly>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_20mm_autocannon_Sabot</defName>
+    <label>SEAF 20 mm autocannon (Sabot) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>37.0</damageAmountBase>
+      <armorPenetrationSharp>53.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>1320.02</armorPenetrationBlunt>
+      <speed>247.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base40x46mmGrenadeBullet">
+    <thingClass>SEAFHD2.CE.Projectile_LauncherHEAT</thingClass>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>35.0</damageAmountBase>
+      <armorPenetrationSharp>63.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>5.543</armorPenetrationBlunt>
+      <speed>27.0</speed>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>18</damageAmountBase>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveRadius>0.5</explosiveRadius>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      </li>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Small>7</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Projectile_40mm_HEAT</defName>
+    <label>SEAF 40 mm launcher grenade HEDP projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_40mm_heat_Arc</defName>
+    <label>40mm heat Arc projectile</label>
+    <thingClass>SEAFHD2.CE.Projectile_SharedArcShellCE</thingClass>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <drawSize>(.5,.5)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>27</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <casingMoteDefname>Fleck_GrenadeLauncherAmmoCasings</casingMoteDefname>
+      <casingFilthDefname>Filth_GrenadeLauncherAmmoCasings</casingFilthDefname>
+    </projectile>
+    <comps Inherit="False" />
+    <modExtensions>
+      <li Class="SEAFHD2.CE.FullOrdnanceProperties">
+        <armingDistance>2</armingDistance>
+        <lifetimeTicks>300</lifetimeTicks>
+        <maximumPathCells>1000</maximumPathCells>
+        <maximumHorizontalRange>1000</maximumHorizontalRange>
+        <directImpact>false</directImpact>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base40x46mmGrenadeBullet">
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>EMP</damageDef>
+      <damageAmountBase>22</damageAmountBase>
+      <explosionRadius>1.5</explosionRadius>
+      <speed>27.0</speed>
+    </projectile>
+    <defName>SEAFHD2_Projectile_40mm_heat_EMP</defName>
+    <thingClass>SEAFHD2.CE.Projectile_LauncherShell</thingClass>
+    <label>SEAF 40 mm launcher grenade EMP projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base40x46mmGrenadeBullet">
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>22</damageAmountBase>
+      <explosionRadius>1.0</explosionRadius>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <speed>27.0</speed>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Small>20</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Projectile_40mm_heat_HE</defName>
+    <thingClass>SEAFHD2.CE.Projectile_LauncherShell</thingClass>
+    <label>SEAF 40 mm launcher grenade HE projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base40x46mmGrenadeBullet">
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Smoke</damageDef>
+      <explosionRadius>2</explosionRadius>
+      <suppressionFactor>0.0</suppressionFactor>
+      <dangerFactor>0.0</dangerFactor>
+      <postExplosionGasType>BlindSmoke</postExplosionGasType>
+      <preExplosionSpawnChance>1</preExplosionSpawnChance>
+      <speed>27.0</speed>
+    </projectile>
+    <defName>SEAFHD2_Projectile_40mm_heat_Smoke</defName>
+    <thingClass>SEAFHD2.CE.Projectile_LauncherShell</thingClass>
+    <label>SEAF 40 mm launcher grenade Smoke projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base40x46mmGrenadeBullet">
+    <thingClass>SEAFHD2.CE.Projectile_LauncherBurst</thingClass>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>22</damageAmountBase>
+      <explosionRadius>1.0</explosionRadius>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <aimHeightOffset>1.4</aimHeightOffset>
+      <armingDelay>2</armingDelay>
+      <airburstDistanceOffset>-3</airburstDistanceOffset>
+      <speed>27.0</speed>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Small>20</Fragment_Small>
+        </fragments>
+        <fragAngleRange>-60~-2</fragAngleRange>
+        <fragXZAngleRange>-45~45</fragXZAngleRange>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Projectile_40mm_heat_TFuzed</defName>
+    <label>SEAF 40 mm launcher grenade TFuzed projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_55x50_AP</defName>
+    <label>SEAF 5.5x50 mm (AP) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>9.0</damageAmountBase>
+      <armorPenetrationSharp>12.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+      <speed>168.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_55x50_API</defName>
+    <label>SEAF 5.5x50 mm (AP-I) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>9.0</damageAmountBase>
+      <armorPenetrationSharp>12.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+      <speed>168.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+      <secondaryDamage>
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>3.0</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_55x50_FMJ</defName>
+    <label>SEAF 5.5x50 mm (FMJ) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>14.0</damageAmountBase>
+      <armorPenetrationSharp>6.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+      <speed>168.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_55x50_FMJI</defName>
+    <label>SEAF 5.5x50 mm (FMJ-I) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>13.0</damageAmountBase>
+      <armorPenetrationSharp>6.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+      <speed>168.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+      <secondaryDamage>
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>3.0</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_55x50_HP</defName>
+    <label>SEAF 5.5x50 mm (HP) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>18.0</damageAmountBase>
+      <armorPenetrationSharp>3.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+      <speed>168.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_55x50_Subsonic</defName>
+    <label>SEAF 5.5x50 mm (Subsonic) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>13</damageAmountBase>
+      <armorPenetrationSharp>5.5</armorPenetrationSharp>
+      <armorPenetrationBlunt>31</armorPenetrationBlunt>
+      <speed>66</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <pelletCount>50</pelletCount>
+      <spreadMult>17.8</spreadMult>
+      <shieldDamageMultiplier>0.25</shieldDamageMultiplier>
+      <damageAmountBase>28.0</damageAmountBase>
+      <armorPenetrationSharp>5.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>18.0</armorPenetrationBlunt>
+      <speed>73.0</speed>
+    </projectile>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_CAN</defName>
+    <label>SEAF 85 mm recoilless CAN projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base84x246mmR">
+    <graphicData>
+      <texPath>Things/Projectile/Recoilless/EMP</texPath>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>EMP</damageDef>
+      <damageAmountBase>151</damageAmountBase>
+      <explosionRadius>5.0</explosionRadius>
+      <speed>61.0</speed>
+    </projectile>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_EMP</defName>
+    <label>SEAF 85 mm recoilless EMP projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base84x246mmR">
+    <graphicData>
+      <texPath>Things/Projectile/Recoilless/FRAG</texPath>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>111</damageAmountBase>
+      <explosionRadius>2.0</explosionRadius>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <speed>61.0</speed>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Small>80</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_Frag</defName>
+    <label>SEAF 85 mm recoilless Frag projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base84x246mmR">
+    <graphicData>
+      <texPath>Things/Projectile/Recoilless/HE</texPath>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>151</damageAmountBase>
+      <explosionRadius>2.5</explosionRadius>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      <speed>51.0</speed>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Large>10</Fragment_Large>
+          <Fragment_Small>24</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_HE</defName>
+    <label>SEAF 85 mm recoilless HE projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base84x246mmR">
+    <graphicData>
+      <texPath>Things/Projectile/Recoilless/HEAT</texPath>
+    </graphicData>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>248.0</damageAmountBase>
+      <armorPenetrationSharp>400.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>33.03</armorPenetrationBlunt>
+      <speed>64.0</speed>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>110</damageAmountBase>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveRadius>1</explosiveRadius>
+        <explosionSound>MortarBomb_Explode</explosionSound>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      </li>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Large>4</Fragment_Large>
+          <Fragment_Small>7</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_HEAT</defName>
+    <label>SEAF 85 mm recoilless HEAT projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base84x246mmR">
+    <graphicData>
+      <texPath>Things/Projectile/Recoilless/HEDP</texPath>
+    </graphicData>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>189.0</damageAmountBase>
+      <armorPenetrationSharp>150.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>33.371</armorPenetrationBlunt>
+      <speed>59.0</speed>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>111</damageAmountBase>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveRadius>1.0</explosiveRadius>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      </li>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Small>80</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_HEDP</defName>
+    <label>SEAF 85 mm recoilless HEDP projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base84x246mmR">
+    <graphicData>
+      <texPath>Things/Projectile/Recoilless/INC</texPath>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>PrometheumFlame</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <explosionRadius>8.0</explosionRadius>
+      <preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.5</preExplosionSpawnChance>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      <speed>65.0</speed>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>113</damageAmountBase>
+        <explosiveDamageType>Thermobaric</explosiveDamageType>
+        <explosiveRadius>2.5</explosiveRadius>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_Incendiary</defName>
+    <label>SEAF 85 mm recoilless Incendiary projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base84x246mmR">
+    <graphicData>
+      <texPath>Things/Projectile/Recoilless/SMK</texPath>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Smoke</damageDef>
+      <suppressionFactor>0.0</suppressionFactor>
+      <dangerFactor>0.0</dangerFactor>
+      <explosionRadius>5.5</explosionRadius>
+      <soundExplode>Explosion_EMP</soundExplode>
+      <postExplosionGasType>BlindSmoke</postExplosionGasType>
+      <preExplosionSpawnChance>1</preExplosionSpawnChance>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <explosionEffect>ExtinguisherExplosion</explosionEffect>
+      <speed>61.0</speed>
+    </projectile>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_Smoke</defName>
+    <label>SEAF 85 mm recoilless Smoke projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base84x246mmR">
+    <graphicData>
+      <texPath>Things/Projectile/Recoilless/HE-AB</texPath>
+    </graphicData>
+    <thingClass>CombatExtended.ProjectileCE_Bursting</thingClass>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>151</damageAmountBase>
+      <explosionRadius>2.5</explosionRadius>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <aimHeightOffset>2</aimHeightOffset>
+      <armingDelay>2</armingDelay>
+      <airburstDistanceOffset>-3</airburstDistanceOffset>
+      <speed>51.0</speed>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Large>10</Fragment_Large>
+          <Fragment_Small>24</Fragment_Small>
+        </fragments>
+        <fragAngleRange>-60~-2</fragAngleRange>
+        <fragXZAngleRange>-45~45</fragXZAngleRange>
+      </li>
+    </comps>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_TFuzed</defName>
+    <label>SEAF 85 mm recoilless TFuzed projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="Base84x246mmR">
+    <graphicData>
+      <texPath>Things/Projectile/Recoilless/THERMO</texPath>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Thermobaric</damageDef>
+      <damageAmountBase>160</damageAmountBase>
+      <explosionRadius>3.5</explosionRadius>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      <speed>48.0</speed>
+    </projectile>
+    <defName>SEAFHD2_Projectile_85mm_recoilless_Thermobaric</defName>
+    <label>SEAF 85 mm recoilless Thermobaric projectile</label>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_8x60_AP</defName>
+    <label>SEAF 8x60 mm (AP) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12.0</damageAmountBase>
+      <armorPenetrationSharp>14.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>66.72</armorPenetrationBlunt>
+      <speed>156.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_8x60_API</defName>
+    <label>SEAF 8x60 mm (AP-I) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12.0</damageAmountBase>
+      <armorPenetrationSharp>14.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>66.72</armorPenetrationBlunt>
+      <speed>156.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+      <secondaryDamage>
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>6.0</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_8x60_FMJ</defName>
+    <label>SEAF 8x60 mm (FMJ) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>20.0</damageAmountBase>
+      <armorPenetrationSharp>7.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>66.72</armorPenetrationBlunt>
+      <speed>156.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_8x60_FMJI</defName>
+    <label>SEAF 8x60 mm (FMJ-I) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>19.0</damageAmountBase>
+      <armorPenetrationSharp>7.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>66.72</armorPenetrationBlunt>
+      <speed>156.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+      <secondaryDamage>
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>6.0</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_8x60_HP</defName>
+    <label>SEAF 8x60 mm (HP) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>25.0</damageAmountBase>
+      <armorPenetrationSharp>4.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>66.72</armorPenetrationBlunt>
+      <speed>156.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_8x60_HVFMJ</defName>
+    <label>SEAF 8x60 mm HV-FMJ projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>21</damageAmountBase>
+      <armorPenetrationSharp>8.5</armorPenetrationSharp>
+      <armorPenetrationBlunt>80</armorPenetrationBlunt>
+      <speed>184</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <comps Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_8x60_Subsonic</defName>
+    <label>SEAF 8x60 mm Subsonic-FMJ projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>18</damageAmountBase>
+      <armorPenetrationSharp>5.5</armorPenetrationSharp>
+      <armorPenetrationBlunt>24</armorPenetrationBlunt>
+      <speed>66</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <comps Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseLaserBulletTextured" Class="CombatExtended.Lasers.LaserBeamDefCE">
+    <lifetime>8</lifetime>
+    <beamWidth>0.15</beamWidth>
+    <causefireChance>0</causefireChance>
+    <graphicData>
+      <color>(130,190,255)</color>
+    </graphicData>
+    <defName>SEAFHD2_Projectile_ARC_3_Base_Beam</defName>
+    <label>ARC-3 Arc Thrower base emission</label>
+    <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
+    <LightningBeam>true</LightningBeam>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>24</damageAmountBase>
+      <armorPenetrationSharp>20</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>150</speed>
+      <pelletCount>1</pelletCount>
+      <isInstant>true</isInstant>
+      <damageFalloff>false</damageFalloff>
+      <explosionRadius>0</explosionRadius>
+      <dropsCasings>false</dropsCasings>
+    </projectile>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.ArcBeamExtension">
+        <arc>true</arc>
+        <buildup>0.5</buildup>
+        <buildupDecayPerSecond>0.1</buildupDecayPerSecond>
+        <buildupDelayTicks>30</buildupDelayTicks>
+        <stunTicks>30</stunTicks>
+        <refractoryTicks>120</refractoryTicks>
+        <chainTargets>2</chainTargets>
+        <chainRange>6</chainRange>
+        <chainDamageFactor>0.75</chainDamageFactor>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_EAT_17_HEAT</defName>
+    <label>EAT-17 sealed HEAT rocket</label>
+    <thingClass>SEAFHD2.CE.Projectile_PilotRocket</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Rocket/M72LAW</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.5,0.5)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>248</damageAmountBase>
+      <armorPenetrationSharp>400</armorPenetrationSharp>
+      <armorPenetrationBlunt>33.03</armorPenetrationBlunt>
+      <speed>64</speed>
+      <explosionRadius>0</explosionRadius>
+      <soundAmbient>RocketPropelledLoop_Small</soundAmbient>
+      <gravityFactor>1</gravityFactor>
+      <ballisticCoefficient>5~5</ballisticCoefficient>
+      <mass>1500~1500</mass>
+      <diameter>85~85</diameter>
+      <speedGain>0</speedGain>
+      <fuelTicks>0</fuelTicks>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>110</damageAmountBase>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveRadius>1</explosiveRadius>
+        <explosionSound>MortarBomb_Explode</explosionSound>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+        <damageFalloff>true</damageFalloff>
+      </li>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Large>4</Fragment_Large>
+          <Fragment_Small>7</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_FLAM_40_Fuel</defName>
+    <label>FLAM-40 burning fuel</label>
+    <thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Flame_CE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.35,0.35)</drawSize>
+      <color>(0,0,0,0)</color>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>PrometheumFlame</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <speed>24</speed>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <explosionRadius>0.7</explosionRadius>
+      <explosionDelay>0</explosionDelay>
+      <explosionChanceToStartFire>1</explosionChanceToStartFire>
+      <explosionDamageFalloff>true</explosionDamageFalloff>
+      <applyDamageToExplosionCellsNeighbors>false</applyDamageToExplosionCellsNeighbors>
+      <castShadow>false</castShadow>
+      <dangerFactor>1</dangerFactor>
+      <suppressionFactor>0.5</suppressionFactor>
+      <preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.5</preExplosionSpawnChance>
+      <soundExplode>SEAFHD2_FlamePreview_SilentImpact</soundExplode>
+      <screenShakeFactor>0</screenShakeFactor>
+    </projectile>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_FlamePlumePresentation">
+        <trailTicks>10</trailTicks>
+        <nozzleWidth>0.12</nozzleWidth>
+        <nozzleLength>2.0</nozzleLength>
+        <endWidth>2.0</endWidth>
+        <widthRampDistance>12</widthRampDistance>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_FlamePathIgnition">
+        <safeDistance>2</safeDistance>
+        <fuelDefName>FilthPrometheum</fuelDefName>
+        <fireSize>0.2</fireSize>
+        <refreshTicks>30</refreshTicks>
+        <maxRange>14</maxRange>
+      </li>
+    </comps>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseLaserBulletTextured" Class="CombatExtended.Lasers.LaserBeamDefCE">
+    <lifetime>8</lifetime>
+    <beamWidth>0.15</beamWidth>
+    <causefireChance>0</causefireChance>
+    <graphicData>
+      <color>(255,239,85)</color>
+    </graphicData>
+    <defName>SEAFHD2_Projectile_LAS_98_Base_Beam</defName>
+    <label>LAS-98 Laser Cannon base emission</label>
+    <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationSharp>30</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>150</speed>
+      <pelletCount>1</pelletCount>
+      <isInstant>true</isInstant>
+      <damageFalloff>false</damageFalloff>
+      <explosionRadius>0</explosionRadius>
+      <dropsCasings>false</dropsCasings>
+    </projectile>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.ArcBeamExtension">
+        <ignitionDwellSeconds>0.5</ignitionDwellSeconds>
+        <ignitionChancePerSecond>0.2</ignitionChancePerSecond>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_LAS_99_Mode0_Def</defName>
+    <label>LAS-99 Quasar Cannon Mode0 emission</label>
+    <thingClass>SEAFHD2.CE.Projectile_FullEnergyCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0, 0, 0, 0)</color>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>120</damageAmountBase>
+      <armorPenetrationSharp>80</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>120</speed>
+      <pelletCount>1</pelletCount>
+      <gravityFactor>0</gravityFactor>
+      <isInstant>false</isInstant>
+      <damageFalloff>false</damageFalloff>
+      <dropsCasings>false</dropsCasings>
+      <castShadow>false</castShadow>
+      <explosionRadius>0</explosionRadius>
+      <trajectoryWorker>SEAFHD2.CE.FullEnergyTrajectoryWorker</trajectoryWorker>
+    </projectile>
+    <comps Inherit="False">
+      <li Class="SEAFHD2.CE.CompProperties_QuasarProjectilePresentation" />
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.FullEnergyFlightExtension">
+        <maxTravelCells>70</maxTravelCells>
+        <lifetimeTicks>60</lifetimeTicks>
+        <bodyDiameter>0.65</bodyDiameter>
+        <hotShot>false</hotShot>
+        <impactSound>SEAFHD2_Impact_LAS_99</impactSound>
+      </li>
+      <li Class="SEAFHD2.CE.PlasmaRadialExtension">
+        <damageDef>SEAFHD2_PlasmaRadialSharp</damageDef>
+        <damage>20</damage>
+        <innerRadius>0.4</innerRadius>
+        <outerRadius>1.5</outerRadius>
+        <innerAP>16</innerAP>
+        <outerAP>8</outerAP>
+        <edgeFraction>0.5</edgeFraction>
+        <applyDirect>true</applyDirect>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_MLS_4X_HEAT</defName>
+    <label>MLS-4X laser-guided rocket</label>
+    <thingClass>SEAFHD2.CE.Projectile_GuidedMissileCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Rocket_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.5,0.5)</drawSize>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>180</damageAmountBase>
+      <armorPenetrationSharp>280</armorPenetrationSharp>
+      <armorPenetrationBlunt>28</armorPenetrationBlunt>
+      <speed>45</speed>
+      <explosionRadius>0</explosionRadius>
+      <soundAmbient>RocketPropelledLoop_Small</soundAmbient>
+      <gravityFactor>0</gravityFactor>
+      <ballisticCoefficient>5~5</ballisticCoefficient>
+      <mass>1500~1500</mass>
+      <diameter>85~85</diameter>
+      <castShadow>false</castShadow>
+      <speedGain>0</speedGain>
+      <fuelTicks>0</fuelTicks>
+      <trajectoryWorker>SEAFHD2.CE.GuidedMissileTrajectoryWorker</trajectoryWorker>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>75</damageAmountBase>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveRadius>1.1</explosiveRadius>
+        <explosionSound>MortarBomb_Explode</explosionSound>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+        <damageFalloff>true</damageFalloff>
+      </li>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Large>2</Fragment_Large>
+          <Fragment_Small>5</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.MissileGuidanceProperties">
+        <laserGuided>true</laserGuided>
+        <topAttackHeight>0</topAttackHeight>
+        <turnRateDegreesPerTick>8</turnRateDegreesPerTick>
+        <lifetimeTicks>420</lifetimeTicks>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_SharedArcTrace</defName>
+    <label>40 mm arc discharge</label>
+    <thingClass>SEAFHD2.CE.Projectile_SharedArcTraceCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>24</damageAmountBase>
+      <armorPenetrationSharp>24</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>720</speed>
+      <gravityFactor>0</gravityFactor>
+      <speedGain>0</speedGain>
+      <trajectoryWorker>SEAFHD2.CE.FullOrdnanceTrajectoryWorker</trajectoryWorker>
+      <dropsCasings>false</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <suppressionFactor>0</suppressionFactor>
+      <airborneSuppressionFactor>0</airborneSuppressionFactor>
+    </projectile>
+    <comps Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <JobDef>
+    <defName>SEAFHD2_ReloadAutocannon</defName>
+    <driverClass>SEAFHD2.CE.JobDriver_ReloadAutocannon</driverClass>
+    <reportString>loading TargetB in five-round stages.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  <JobDef>
+    <defName>SEAFHD2_ReplaceHeatSink</defName>
+    <driverClass>SEAFHD2.Core.JobDriver_ReplaceHeatSink</driverClass>
+    <reportString>replacing TargetA's heat sink.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  <ThingDef>
+    <defName>SEAFHD2_Supply_LAS_98_Sink</defName>
+    <label>LAS-98 Laser Cannon replacement sink</label>
+    <description>LAS-98 Laser Cannon replacement sink. Physical CE supply; not a conventional cartridge alias.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <stackLimit>100</stackLimit>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <altitudeLayer>Item</altitudeLayer>
+    <alwaysHaulable>true</alwaysHaulable>
+    <rotatable>false</rotatable>
+    <useHitPoints>true</useHitPoints>
+    <pathCost>15</pathCost>
+    <tradeability>None</tradeability>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/TridentSink</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>0.12</Mass>
+      <Bulk>0.2</Bulk>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>25</MarketValue>
+    </statBases>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_AC_8_Gun</defName>
+    <label>AC-8 Autocannon</label>
+    <description>A fully automatic cannon effective against light vehicle armor.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Autocannon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.75, 1.75)</drawSize>
+    </graphicData>
+    <uiIconScale>0.5714285714285714</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <WorkToMake>80000</WorkToMake>
+      <Mass>10.5</Mass>
+      <Bulk>18</Bulk>
+      <RangedWeapon_Cooldown>0.7</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.1</SightsEfficiency>
+      <ShotSpread>0.08</ShotSpread>
+      <SwayFactor>2</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>100</Steel>
+      <Plasteel>40</Plasteel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+    </costList>
+    <verbs>
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_20mm_autocannon_AP_HE</defaultProjectile>
+        <warmupTime>1.8</warmupTime>
+        <range>75</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>19</ticksBetweenBurstShots>
+        <recoilAmount>3</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_Autocannon</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.7</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>10</magazineSize>
+        <reloadTime>2.6</reloadTime>
+        <reloadOneAtATime>true</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_20mm_autocannon</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_ACClipReload">
+        <clipSize>5</clipSize>
+        <firstStageTicks>156</firstStageTicks>
+        <nextStageTicks>84</nextStageTicks>
+      </li>
+    </comps>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_APW_1_Gun</defName>
+    <label>APW-1 Anti-Materiel Rifle</label>
+    <description>A heavy sniper rifle for striking armored targets at long range.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>0.6060606060606061</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/APW_1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.65, 1.65)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>76750</WorkToMake>
+      <Mass>9.5</Mass>
+      <Bulk>18</Bulk>
+      <RangedWeapon_Cooldown>0.85</RangedWeapon_Cooldown>
+      <SightsEfficiency>2.2</SightsEfficiency>
+      <ShotSpread>0.02</ShotSpread>
+      <SwayFactor>2.4</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>115</Steel>
+      <ComponentIndustrial>16</ComponentIndustrial>
+      <Plasteel>20</Plasteel>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_12_5x100_FMJ</defaultProjectile>
+        <warmupTime>2</warmupTime>
+        <range>90</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>4.5</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.85</defaultCooldownTime>
+        <soundCast>SEAFHD2_Shot_APW_1</soundCast>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>7</magazineSize>
+        <reloadTime>3.5</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_12_5x100</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>AimedShot</aimMode>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_ARC_3_Gun</defName>
+    <label>ARC-3 Arc Thrower</label>
+    <description>An arc weapon that charges before releasing lightning, which can jump between nearby targets.</description>
+    <techLevel>Spacer</techLevel>
+    <uiIconScale>0.625</uiIconScale>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/ARC_3</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.6, 1.6)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>7</Mass>
+      <Bulk>16</Bulk>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.02</ShotSpread>
+      <SwayFactor>1.5</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>SEAFHD2.CE.Verb_ArcCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_ARC_3_Base_Beam</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>45</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>0</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_ARC_3</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <defaultCooldownTime>0.8</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_EnergyDischarge" />
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_EAT_17_Gun</defName>
+    <label>EAT-17 Expendable Anti-Tank</label>
+    <description>A disposable anti-tank launcher. Fire its single rocket, then replace the spent weapon.</description>
+    <graphicData>
+      <texPath>Things/Weapons/EAT_17</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.6, 1.6)</drawSize>
+    </graphicData>
+    <uiIconScale>0.625</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <WorkToMake>14000</WorkToMake>
+      <Mass>7</Mass>
+      <Bulk>12</Bulk>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.08</ShotSpread>
+      <SwayFactor>2</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>35</Steel>
+      <FSX>3</FSX>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCEOneUse</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_EAT_17_HEAT</defaultProjectile>
+        <warmupTime>1.7</warmupTime>
+        <range>65</range>
+        <minRange>0</minRange>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>5</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_EAT_17</soundCast>
+        <muzzleFlashScale>14</muzzleFlashScale>
+        <defaultCooldownTime>1.8</defaultCooldownTime>
+        <ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+        <ejectsCasings>false</ejectsCasings>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>true</canTargetPawns>
+          <canTargetBuildings>true</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="SEAFHD2.CE.CompProperties_SpentTube" />
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <tools Inherit="False">
+      <li Class="CombatExtended.ToolCE">
+        <label>body</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_FLAM_40_Gun</defName>
+    <label>FLAM-40 Flamethrower</label>
+    <description>A close-range flamethrower that ignites enemies and terrain. Its flames threaten allies as readily as enemies.</description>
+    <graphicData>
+      <texPath>Things/Weapons/FLAM_40</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.4, 1.4)</drawSize>
+    </graphicData>
+    <uiIconScale>0.7142857142857143</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <Mass>7</Mass>
+      <Bulk>12</Bulk>
+      <RangedWeapon_Cooldown>0.3</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.6</SightsEfficiency>
+      <ShotSpread>0.12</ShotSpread>
+      <SwayFactor>1.2</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>70</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>SEAFHD2.CE.Verb_FlamethrowerModesCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_FLAM_40_Fuel</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>14</range>
+        <minRange>0</minRange>
+        <burstShotCount>12</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <recoilAmount>0.2</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <muzzleFlashScale>5</muzzleFlashScale>
+        <defaultCooldownTime>0.3</defaultCooldownTime>
+        <ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+        <ejectsCasings>false</ejectsCasings>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>true</canTargetPawns>
+          <canTargetBuildings>true</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>100</magazineSize>
+        <reloadTime>4</reloadTime>
+        <ammoSet>SEAFHD2_AmmoSet_flam40_fuel</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_FlamethrowerMode">
+        <halfSweepDegrees>15</halfSweepDegrees>
+        <stepsPerPass>12</stepsPerPass>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_FlamethrowerAudio">
+        <startSound>SEAFHD2_FlamePreview_Start</startSound>
+        <sustainSound>SEAFHD2_FlamePreview_Sustain</sustainSound>
+        <stopSound>SEAFHD2_FlamePreview_Stop</stopSound>
+        <maxEmissionGapTicks>5</maxEmissionGapTicks>
+      </li>
+    </comps>
+    <tools Inherit="False">
+      <li Class="CombatExtended.ToolCE">
+        <label>body</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_GL_21_Gun</defName>
+    <label>GL-21 Grenade Launcher</label>
+    <description>An explosive grenade launcher suited to groups of armored infantry.</description>
+    <graphicData>
+      <texPath>Things/Weapons/GL_21</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3, 1.3)</drawSize>
+    </graphicData>
+    <uiIconScale>0.7692307692307692</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <WorkToMake>50000</WorkToMake>
+      <Mass>7</Mass>
+      <Bulk>12</Bulk>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.12</ShotSpread>
+      <SwayFactor>1.5</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>75</Steel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_40mm_heat_HE</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>45</range>
+        <minRange>0</minRange>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <recoilAmount>3</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_GL_21</soundCast>
+        <muzzleFlashScale>14</muzzleFlashScale>
+        <defaultCooldownTime>0.4</defaultCooldownTime>
+        <ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+        <ejectsCasings>false</ejectsCasings>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>true</canTargetPawns>
+          <canTargetBuildings>true</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>10</magazineSize>
+        <reloadTime>3.2</reloadTime>
+        <ammoSet>SEAFHD2_AmmoSet_40mm_heat</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <tools Inherit="False">
+      <li Class="CombatExtended.ToolCE">
+        <label>body</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_GR_8_Gun</defName>
+    <label>GR-8 Recoilless Rifle</label>
+    <description>A recoilless rifle built to defeat armored targets with powerful anti-tank shells.</description>
+    <graphicData>
+      <texPath>Things/Weapons/GR_8</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.75, 1.75)</drawSize>
+    </graphicData>
+    <uiIconScale>0.5714285714285714</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <Mass>9.5</Mass>
+      <Bulk>18</Bulk>
+      <RangedWeapon_Cooldown>0.9</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.1</SightsEfficiency>
+      <ShotSpread>0.07</ShotSpread>
+      <SwayFactor>2.2</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>100</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_85mm_recoilless_HEAT</defaultProjectile>
+        <warmupTime>1.8</warmupTime>
+        <range>80</range>
+        <minRange>0</minRange>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>5</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_GR_8</soundCast>
+        <muzzleFlashScale>14</muzzleFlashScale>
+        <defaultCooldownTime>0.9</defaultCooldownTime>
+        <ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+        <ejectsCasings>false</ejectsCasings>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>true</canTargetPawns>
+          <canTargetBuildings>true</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>5</reloadTime>
+        <ammoSet>SEAFHD2_AmmoSet_85mm_recoilless</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <tools Inherit="False">
+      <li Class="CombatExtended.ToolCE">
+        <label>body</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_LAS_98_Gun</defName>
+    <label>LAS-98 Laser Cannon</label>
+    <description>An ammunition-free laser cannon that projects a sustained beam. Overheating burns out its replaceable heat sink.</description>
+    <techLevel>Spacer</techLevel>
+    <uiIconScale>0.625</uiIconScale>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/LAS_98</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.6, 1.6)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>8</Mass>
+      <Bulk>17</Bulk>
+      <RangedWeapon_Cooldown>0</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.02</ShotSpread>
+      <SwayFactor>1.5</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>SEAFHD2.CE.Verb_ThermalCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_LAS_98_Base_Beam</defaultProjectile>
+        <warmupTime>1.4</warmupTime>
+        <range>65</range>
+        <burstShotCount>256</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <recoilAmount>0</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>false</useEquipmentStatValues>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <defaultCooldownTime>0</defaultCooldownTime>
+        <ejectsCasings>false</ejectsCasings>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+        <noSingleShot>true</noSingleShot>
+        <aiUseBurstMode>false</aiUseBurstMode>
+      </li>
+      <li Class="SEAFHD2.Core.CompProperties_ThermalWeapon">
+        <capacity>100</capacity>
+        <heatPerEvent>1.25</heatPerEvent>
+        <eventIntervalTicks>6</eventIntervalTicks>
+        <coolingPerSecond>8</coolingPerSecond>
+        <coolingDelayTicks>30</coolingDelayTicks>
+        <acquisitionTicks>84</acquisitionTicks>
+        <sinkSwapTicks>180</sinkSwapTicks>
+        <conserveStopFraction>0.9</conserveStopFraction>
+        <conserveResumeFraction>0.35</conserveResumeFraction>
+        <sinkDefName>SEAFHD2_Supply_LAS_98_Sink</sinkDefName>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_EnergyDischarge" />
+      <li Class="SEAFHD2.CE.CompProperties_SustainedBeam">
+        <texturePath>Things/Projectile/SEAFHD2_LaserBeam</texturePath>
+        <width>2.2</width>
+        <sustainSound>SEAFHD2_Sustain_LAS_98</sustainSound>
+        <startSound>SEAFHD2_Start_LAS_98</startSound>
+        <stopSound>SEAFHD2_Stop_LAS_98</stopSound>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+      <li Class="SEAFHD2.CE.ThermalBarPlacement">
+        <center>(0.39453125,0.443359375)</center>
+        <size>(0.1953125,0.01171875)</size>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_LAS_99_Gun</defName>
+    <label>LAS-99 Quasar Cannon</label>
+    <uiIconScale>0.5882</uiIconScale>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/LAS_99</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.7, 1.7)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <Mass>9</Mass>
+      <Bulk>21</Bulk>
+      <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.08</ShotSpread>
+      <SwayFactor>1.9</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>11</ComponentIndustrial>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_LAS_99_Mode0_Def</defaultProjectile>
+        <warmupTime>3</warmupTime>
+        <range>60</range>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>3</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <defaultCooldownTime>0.5</defaultCooldownTime>
+        <ejectsCasings>false</ejectsCasings>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <burstShotCount>1</burstShotCount>
+        <verbClass>SEAFHD2.CE.Verb_FullEnergyChargeCE</verbClass>
+        <soundCast>SEAFHD2_Shot_LAS_99</soundCast>
+        <soundCastTail IsNull="True" />
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <aimMode>AimedShot</aimMode>
+        <fireMode>SingleFire</fireMode>
+      </li>
+    </modExtensions>
+    <description>An energy cannon that charges before firing an explosive blast, then needs time to cool.</description>
+    <techLevel>Spacer</techLevel>
+    <comps>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+        <aimedBurstShotCount>0</aimedBurstShotCount>
+        <noSingleShot>false</noSingleShot>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_FullEnergyCharge">
+        <model>quasar</model>
+        <rapidProjectile>SEAFHD2_Projectile_LAS_99_Mode0_Def</rapidProjectile>
+        <chargedProjectile>SEAFHD2_Projectile_LAS_99_Mode0_Def</chargedProjectile>
+        <acquisitionTicks>180</acquisitionTicks>
+        <minimumTicks>180</minimumTicks>
+        <releaseTicks>180</releaseTicks>
+        <catastrophicTicks>0</catastrophicTicks>
+        <cooldownTicks>900</cooldownTicks>
+        <chargeIncludesAcquisition>true</chargeIncludesAcquisition>
+        <chargeStartSound>SEAFHD2_Start_LAS_99</chargeStartSound>
+        <ventSound>SEAFHD2_Vent_LAS_99</ventSound>
+        <chargeLoopSound>SEAFHD2_Loop_LAS_99</chargeLoopSound>
+        <cooldownSound>SEAFHD2_Cooldown_LAS_99</cooldownSound>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_QuasarHardwarePresentation" />
+    </comps>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_MG_206_Gun</defName>
+    <label>MG-206 Heavy Machine Gun</label>
+    <description>A powerful machine gun with fierce recoil that demands careful control.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>0.6060606060606061</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/MG_206</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.65, 1.65)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>99500</WorkToMake>
+      <Mass>13</Mass>
+      <Bulk>19</Bulk>
+      <RangedWeapon_Cooldown>0.7</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.1</SightsEfficiency>
+      <ShotSpread>0.085</ShotSpread>
+      <SwayFactor>2.2</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>22</ComponentIndustrial>
+      <Plasteel>20</Plasteel>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_12_5x100_FMJ</defaultProjectile>
+        <warmupTime>1.9</warmupTime>
+        <range>62</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <recoilAmount>4</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.7</defaultCooldownTime>
+        <soundCast>SEAFHD2_Shot_MG_206</soundCast>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>100</magazineSize>
+        <reloadTime>5.5</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_12_5x100</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>true</aiUseBurstMode>
+        <aiAimMode>SuppressFire</aiAimMode>
+        <aimedBurstShotCount>3</aimedBurstShotCount>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>SuppressFire</aimMode>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_MG_43_Gun</defName>
+    <label>MG-43 Machine Gun</label>
+    <description>A powerful machine gun whose heavy recoil trades accuracy for sustained fire.</description>
+    <graphicData>
+      <texPath>Things/Weapons/MachineGun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.5, 1.5)</drawSize>
+    </graphicData>
+    <uiIconScale>0.6666666666666666</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>9</Mass>
+      <Bulk>14</Bulk>
+      <RangedWeapon_Cooldown>0.56</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.07</ShotSpread>
+      <SwayFactor>1.6</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>100</Steel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+    </costList>
+    <verbs>
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_8x60_FMJ</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>62</range>
+        <burstShotCount>10</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <recoilAmount>2</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_MachineGun</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.56</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>175</magazineSize>
+        <reloadTime>4.55</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_8x60</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>true</aiUseBurstMode>
+        <aiAimMode>SuppressFire</aiAimMode>
+        <aimedBurstShotCount>5</aimedBurstShotCount>
+      </li>
+    </comps>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_MLS_4X_Gun</defName>
+    <label>MLS-4X Commando</label>
+    <description>An expendable launcher carrying four laser-guided missiles. Replace the weapon once its tubes are spent.</description>
+    <graphicData>
+      <texPath>Things/Weapons/MLS_4X</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.6, 1.6)</drawSize>
+    </graphicData>
+    <uiIconScale>0.625</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <WorkToMake>30000</WorkToMake>
+      <Mass>8</Mass>
+      <Bulk>14</Bulk>
+      <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.2</SightsEfficiency>
+      <ShotSpread>0.05</ShotSpread>
+      <SwayFactor>1</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <Plasteel>20</Plasteel>
+      <FSX>8</FSX>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>SEAFHD2.CE.Verb_DisposableLauncherCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_MLS_4X_HEAT</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>80</range>
+        <minRange>0</minRange>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>2</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <muzzleFlashScale>14</muzzleFlashScale>
+        <defaultCooldownTime>0.5</defaultCooldownTime>
+        <ai_AvoidFriendlyFireRadius>2</ai_AvoidFriendlyFireRadius>
+        <ejectsCasings>false</ejectsCasings>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>true</canTargetPawns>
+          <canTargetBuildings>true</canTargetBuildings>
+        </targetParams>
+        <soundCast>SEAFHD2_Shot_MLS_4X</soundCast>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="SEAFHD2.CE.CompProperties_SpentTube" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>4</magazineSize>
+        <reloadTime>0</reloadTime>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_DisposableLauncher" />
+      <li Class="SEAFHD2.CE.CompProperties_LaserGuidance" />
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.SupportWeaponProperties">
+        <disposable>true</disposable>
+      </li>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <tools Inherit="False">
+      <li Class="CombatExtended.ToolCE">
+        <label>body</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.8</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False">
+      <li>OpportunisticReloadDisabled</li>
+    </weaponTags>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_M_105_Gun</defName>
+    <label>M-105 Stalwart</label>
+    <description>A compact machine gun with lighter ammunition and easier handling than its heavier counterparts.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>0.6896551724137931</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/M_105</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.45, 1.45)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>57250</WorkToMake>
+      <Mass>6.5</Mass>
+      <Bulk>12</Bulk>
+      <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.09</ShotSpread>
+      <SwayFactor>1.5</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>85</Steel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_55x50_FMJ</defaultProjectile>
+        <warmupTime>1</warmupTime>
+        <range>55</range>
+        <burstShotCount>12</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <recoilAmount>1.5</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_M_105</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.5</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>250</magazineSize>
+        <reloadTime>4</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_55x50</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>true</aiUseBurstMode>
+        <aiAimMode>SuppressFire</aiAimMode>
+        <aimedBurstShotCount>6</aimedBurstShotCount>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>SuppressFire</aimMode>
+      </li>
+    </modExtensions>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+  </ThingDef>
+</Defs>

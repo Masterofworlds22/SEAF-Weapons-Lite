@@ -1,0 +1,692 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SoundDef>
+    <defName>SEAFHD2_Cooldown_LAS_99</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~38</distRange>
+        <startDelayRange>0~0</startDelayRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Cooldown_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Cooldown_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Cooldown_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Draw_CQC_1</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~38</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/Draw_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/Draw_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/Draw_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_FlamePreview_SilentImpact</defName>
+    <context>MapOnly</context>
+    <maxVoices>8</maxVoices>
+    <maxSimultaneous>4</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/FlamePreview/SilentImpact/01</clipPath>
+          </li>
+        </grains>
+        <volumeRange>0~0</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~55</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_FlamePreview_Start</defName>
+    <context>MapOnly</context>
+    <maxVoices>8</maxVoices>
+    <maxSimultaneous>4</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/FlamePreview/Start/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/FlamePreview/Start/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/FlamePreview/Start/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>25~25</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~55</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_FlamePreview_Stop</defName>
+    <context>MapOnly</context>
+    <maxVoices>8</maxVoices>
+    <maxSimultaneous>4</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/FlamePreview/Stop/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/FlamePreview/Stop/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/FlamePreview/Stop/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>25~25</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~55</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_FlamePreview_Sustain</defName>
+    <context>MapOnly</context>
+    <maxVoices>8</maxVoices>
+    <maxSimultaneous>4</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustain>true</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/FlamePreview/Sustain/01</clipPath>
+          </li>
+        </grains>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~55</distRange>
+        <sustainLoop>true</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Holster_CQC_1</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~38</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/Holster_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/Holster_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/Holster_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Impact_LAS_99</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~38</distRange>
+        <startDelayRange>0~0</startDelayRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Impact_Recorded_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Impact_Recorded_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Impact_Recorded_03</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Impact_Recorded_04</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Impact_Recorded_05</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Impact_Recorded_06</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Impact_Recorded_07</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Impact_Recorded_08</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Loop_LAS_99</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustain>true</sustain>
+    <sustainFadeoutTime>0</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>28~28</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~38</distRange>
+        <sustainIntervalRange>9999~9999</sustainIntervalRange>
+        <sustainAttack>0</sustainAttack>
+        <sustainRelease>0</sustainRelease>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Loop_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Loop_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Loop_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_APW_1</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/APW_1/Shot_01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/APW_1/Shot_02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/APW_1/Shot_03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>55~55</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_ARC_3</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/ARC_3_Shot/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/ARC_3_Shot/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/ARC_3_Shot/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_Autocannon</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Autocannon/Shot_01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Autocannon/Shot_02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Autocannon/Shot_03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>55~55</volumeRange>
+        <pitchRange>1.0~1.0</pitchRange>
+        <distRange>18~75</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_EAT_17</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/EAT_17_Shot/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/EAT_17_Shot/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/EAT_17_Shot/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>55~55</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_GL_21</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/GL_21_Shot/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/GL_21_Shot/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/GL_21_Shot/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_GR_8</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/GR_8_Shot/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/GR_8_Shot/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/GR_8_Shot/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>55~55</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_LAS_99</defName>
+    <context>MapOnly</context>
+    <maxVoices>6</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>42~42</volumeRange>
+        <pitchRange>0.98~1.02</pitchRange>
+        <distRange>0~55</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Shot_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Shot_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Shot_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_MG_206</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/MG_206/Shot_01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/MG_206/Shot_02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/MG_206/Shot_03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>48~48</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_MLS_4X</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/MLS_4X/Shot_01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/MLS_4X/Shot_02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/MLS_4X/Shot_03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>50~50</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_M_105</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/M_105_Shot/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/M_105_Shot/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/M_105_Shot/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_MachineGun</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/MachineGun/Shot_01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/MachineGun/Shot_02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/MachineGun/Shot_03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>1.0~1.0</pitchRange>
+        <distRange>18~75</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Start_LAS_98</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/LAS_98_Start/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/LAS_98_Start/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/LAS_98_Start/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>35~35</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Start_LAS_99</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~38</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Start_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Start_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Start_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Stop_LAS_98</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/LAS_98_Stop/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/LAS_98_Stop/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/LAS_98_Stop/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>35~35</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Sustain_LAS_98</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustain>true</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/LAS_98_Sustain/01</clipPath>
+          </li>
+        </grains>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>true</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Vent_LAS_99</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~38</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Vent_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Vent_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/LAS_99/Vent_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

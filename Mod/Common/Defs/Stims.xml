@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <OrderedTakeGroupDef>
+    <defName>SEAFHD2_Stims</defName>
+    <label>combat stims</label>
+    <max>4</max>
+  </OrderedTakeGroupDef>
+
+  <HediffDef>
+    <defName>SEAFHD2_CombatStim</defName>
+    <hediffClass>SEAFHD2.CE.Hediff_CombatStim</hediffClass>
+    <label>combat stim</label>
+    <description>Rapid regeneration treats up to 24 points of fresh injury over four seconds. Pain is halved while active. A new dose replaces the previous effect.</description>
+    <defaultLabelColor>(0.35, 0.95, 0.78)</defaultLabelColor>
+    <isBad>false</isBad>
+    <initialSeverity>0.5</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <label>standard</label>
+        <painFactor>0.5</painFactor>
+      </li>
+      <li>
+        <minSeverity>0.75</minSeverity>
+        <label>experimental infusion</label>
+        <painFactor>0.5</painFactor>
+        <statFactors>
+          <MoveSpeed>1.15</MoveSpeed>
+          <IncomingDamageFactor>0.85</IncomingDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>SEAFHD2_Stim_Standard</defName>
+    <label>SEAF stim</label>
+    <description>A single-dose field injector for treating wounds under fire.\n\nRestores up to 24 points across fresh injuries over four seconds, prioritizing bleeding wounds. Halves pain during that time. Cannot replace lost blood or limbs, remove scars or cure disease. A new dose replaces the current stim.\n\nCarry in inventory for quick use while drafted.</description>
+    <descriptionHyperlinks><HediffDef>SEAFHD2_CombatStim</HediffDef></descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/SEAFHD2/Stim</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <rotatable>false</rotatable>
+    <stackLimit>20</stackLimit>
+    <orderedTakeGroup>SEAFHD2_Stims</orderedTakeGroup>
+    <tradeTags Inherit="False"/>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <statBases>
+      <Mass>0.1</Mass>
+      <Bulk MayRequire="CETeam.CombatExtended">0.15</Bulk>
+      <MarketValue>90</MarketValue>
+      <WorkToMake>1500</WorkToMake>
+    </statBases>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <foodType>Processed, Fluid</foodType>
+      <baseIngestTicks>30</baseIngestTicks>
+      <ingestCommandString>Inject {0}</ingestCommandString>
+      <ingestReportString>Injecting {0}.</ingestReportString>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <chairSearchRadius>0</chairSearchRadius>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <outcomeDoers>
+        <li Class="SEAFHD2.CE.IngestionOutcomeDoer_Stim">
+          <effect>SEAFHD2_CombatStim</effect>
+          <injectionSound>SEAFHD2_Stim_Inject_Standard</injectionSound>
+          <experimental>false</experimental>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>2500</listOrder>
+        <teetotalerCanConsume>true</teetotalerCanConsume>
+        <addictiveness>0</addictiveness>
+        <overdoseSeverityOffset>0~0</overdoseSeverityOffset>
+        <largeOverdoseChance>0</largeOverdoseChance>
+      </li>
+    </comps>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <soundWorking>Recipe_Drug</soundWorking>
+      <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+      <recipeUsers><li>DrugLab</li></recipeUsers>
+      <skillRequirements><Crafting>4</Crafting></skillRequirements>
+    </recipeMaker>
+    <costList>
+      <MedicineIndustrial>2</MedicineIndustrial>
+      <Neutroamine>4</Neutroamine>
+    </costList>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>SEAFHD2_Stim_Experimental</defName>
+    <label>SEAF stim (experimental infusion)</label>
+    <description>A gold-marked combat injector with the Experimental Infusion booster. For four seconds, movement speed increases by 15% and incoming damage from attacks falls by 15%.\n\nRestores up to 24 points across fresh injuries over four seconds, prioritizing bleeding wounds. Halves pain during that time. Cannot replace lost blood or limbs, remove scars or cure disease. A new dose replaces the current stim.\n\nCarry in inventory for quick use while drafted.</description>
+    <descriptionHyperlinks><HediffDef>SEAFHD2_CombatStim</HediffDef></descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/SEAFHD2/StimExperimental</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <rotatable>false</rotatable>
+    <stackLimit>20</stackLimit>
+    <orderedTakeGroup>SEAFHD2_Stims</orderedTakeGroup>
+    <tradeTags Inherit="False"/>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <statBases>
+      <Mass>0.1</Mass>
+      <Bulk MayRequire="CETeam.CombatExtended">0.15</Bulk>
+      <MarketValue>135</MarketValue>
+      <WorkToMake>2250</WorkToMake>
+    </statBases>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <foodType>Processed, Fluid</foodType>
+      <baseIngestTicks>30</baseIngestTicks>
+      <ingestCommandString>Inject {0}</ingestCommandString>
+      <ingestReportString>Injecting {0}.</ingestReportString>
+      <useEatingSpeedStat>false</useEatingSpeedStat>
+      <chairSearchRadius>0</chairSearchRadius>
+      <ingestHoldUsesTable>false</ingestHoldUsesTable>
+      <outcomeDoers>
+        <li Class="SEAFHD2.CE.IngestionOutcomeDoer_Stim">
+          <effect>SEAFHD2_CombatStim</effect>
+          <injectionSound>SEAFHD2_Stim_Inject_Experimental</injectionSound>
+          <experimental>true</experimental>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>2501</listOrder>
+        <teetotalerCanConsume>true</teetotalerCanConsume>
+        <addictiveness>0</addictiveness>
+        <overdoseSeverityOffset>0~0</overdoseSeverityOffset>
+        <largeOverdoseChance>0</largeOverdoseChance>
+      </li>
+    </comps>
+    <recipeMaker>
+      <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <soundWorking>Recipe_Drug</soundWorking>
+      <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+      <recipeUsers><li>DrugLab</li></recipeUsers>
+      <skillRequirements><Crafting>6</Crafting></skillRequirements>
+    </recipeMaker>
+    <costList>
+      <MedicineIndustrial>3</MedicineIndustrial>
+      <Neutroamine>6</Neutroamine>
+    </costList>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="BaseGrenadeEquipment">
+    <defName>SEAFHD2_Grenade_G_12_Thrown</defName>
+    <label>G-12 High Explosive</label>
+    <description>A single-use grenade that delivers a concentrated blast and a small number of fragments a few seconds after landing.</description>
+    <graphicData>
+      <texPath>Things/Weapons/G_12</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.4, 0.4)</drawSize>
+    </graphicData>
+    <uiIconScale>2.5</uiIconScale>
+    <soundInteract>Interact_Grenade</soundInteract>
+    <techLevel>Industrial</techLevel>
+    <stackLimit>50</stackLimit>
+    <generateCommonality>0</generateCommonality>
+    <detonateProjectile>SEAFHD2_Projectile_G_12_Grenade</detonateProjectile>
+    <smeltable>false</smeltable>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <statBases>
+      <Mass>0.5</Mass>
+      <Bulk>1</Bulk>
+      <SightsEfficiency>1</SightsEfficiency>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+      <MarketValue>20</MarketValue>
+    </statBases>
+    <thingCategories Inherit="False">
+      <li>Grenades</li>
+    </thingCategories>
+    <weaponTags Inherit="False">
+      <li>CE_OneHandedWeapon</li>
+    </weaponTags>
+    <tradeTags Inherit="False" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <label>throw G-12 High Explosive</label>
+        <verbClass>CombatExtended.Verb_ShootCEOneUse</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_G_12_Grenade</defaultProjectile>
+        <range>14</range>
+        <warmupTime>0.8</warmupTime>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>ThrowGrenade</soundCast>
+        <onlyManualCast>true</onlyManualCast>
+        <ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
+        <ai_AvoidFriendlyFireRadius>3.6</ai_AvoidFriendlyFireRadius>
+        <recoilAmount>0</recoilAmount>
+        <defaultCooldownTime>1</defaultCooldownTime>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <generateAllowChance>0</generateAllowChance>
+    <tradeability>None</tradeability>
+    <spawnAsSiegeAmmo>false</spawnAsSiegeAmmo>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseGrenadeProjectile">
+    <defName>SEAFHD2_Projectile_G_12_Grenade</defName>
+    <label>G-12 High Explosive projectile</label>
+    <thingClass>SEAFHD2.CE.Projectile_HandGrenade</thingClass>
+    <graphicData>
+      <texPath>Things/Weapons/G_12</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.46, 0.46)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE" Inherit="False">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>70</damageAmountBase>
+      <explosionRadius>1.6</explosionRadius>
+      <explosionDamageFalloff>true</explosionDamageFalloff>
+      <explosionDelay>210</explosionDelay>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>12</speed>
+      <dropsCasings>true</dropsCasings>
+      <casingMoteDefname>Fleck_GrenadePin</casingMoteDefname>
+      <casingFilthDefname>Filth_GrenadeAmmoCasings</casingFilthDefname>
+      <applyDamageToExplosionCellsNeighbors>false</applyDamageToExplosionCellsNeighbors>
+      <soundExplode>SEAFHD2_B25_Payload_G_12</soundExplode>
+      <suppressionFactor>2</suppressionFactor>
+      <dangerFactor>1</dangerFactor>
+      <airborneSuppressionFactor>0.25</airborneSuppressionFactor>
+      <ballisticCoefficient>2~2</ballisticCoefficient>
+      <mass>400~400</mass>
+      <diameter>64~64</diameter>
+    </projectile>
+    <comps Inherit="False">
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Small>12</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

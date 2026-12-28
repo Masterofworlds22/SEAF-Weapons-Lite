@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <DamageDef>
+    <defName>SEAFHD2_UniversalStun</defName>
+    <label>SEAF concussive stun</label>
+    <workerClass>SEAFHD2.CE.DamageWorker_UniversalStun</workerClass>
+    <harmsHealth>false</harmsHealth>
+    <externalViolence>false</externalViolence>
+    <isExplosive>false</isExplosive>
+    <defaultDamage>1</defaultDamage>
+    <defaultArmorPenetration>0</defaultArmorPenetration>
+    <constantStunDurationTicks>240</constantStunDurationTicks>
+  </DamageDef>
+</Defs>

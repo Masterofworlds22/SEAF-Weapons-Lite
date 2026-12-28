@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_AR_23_Gun</defName>
+    <label>AR-23 Liberator</label>
+    <description>A standard-issue SEAF rifle chambered for 5.5×50 mm ammunition. Shares ammunition with the M-105 Stalwart.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Liberator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.15, 1.15)</drawSize>
+    </graphicData>
+    <uiIconScale>0.8695652173913044</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <statBases>
+      <WorkToMake>42000</WorkToMake>
+      <Mass>3.5</Mass>
+      <Bulk>10</Bulk>
+      <RangedWeapon_Cooldown>0.36</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.0</SightsEfficiency>
+      <ShotSpread>0.07</ShotSpread>
+      <SwayFactor>1.3</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>65</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_55x50_FMJ</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>55</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <recoilAmount>1.5</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_Liberator</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.36</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>45</magazineSize>
+        <reloadTime>2.7</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_55x50</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>true</aiUseBurstMode>
+        <aiAimMode>AimedShot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_P_2_Gun</defName>
+    <label>P-2 Peacemaker</label>
+    <description>A light SEAF sidearm with a 15-round magazine for 9×20 mm ammunition.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Peacemaker</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.6, 0.6)</drawSize>
+    </graphicData>
+    <uiIconScale>1.6666666666666667</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <statBases>
+      <WorkToMake>18000</WorkToMake>
+      <Mass>1</Mass>
+      <Bulk>2.5</Bulk>
+      <RangedWeapon_Cooldown>0.28</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.85</SightsEfficiency>
+      <ShotSpread>0.14</ShotSpread>
+      <SwayFactor>1</SwayFactor>
+      <OneHandedness>1</OneHandedness>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_9x20_FMJ</defaultProjectile>
+        <warmupTime>0.45</warmupTime>
+        <range>18</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>1.3</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_Peacemaker</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.28</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>15</magazineSize>
+        <reloadTime>1.8</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_AmmoSet_9x20</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <tradeability>None</tradeability>
+  </ThingDef>
+</Defs>

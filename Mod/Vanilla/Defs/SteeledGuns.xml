@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Normal</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_P_4_Gun</defName>
+    <label>P-4 Senator</label>
+    <description>A heavy SEAF revolver. Its large rounds can punch through light armor.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>1.4705882352941175</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/P_4</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.68, 0.68)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>26700</WorkToMake>
+      <Mass>1.8</Mass>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.40</AccuracyLong>
+    </statBases>
+    <costList>
+      <Steel>38</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+    </comps>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_13x40_FMJ</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>25.9</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>SEAFHD2_Shot_P_4</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>1.6</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SEAFHD2_Projectile_13x40_FMJ</defName>
+    <label>Senator bullet</label>
+    <thingClass>Bullet</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>16</damageAmountBase>
+      <armorPenetrationBase>0.25</armorPenetrationBase>
+      <speed>70</speed>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Normal</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_AR_23C_Gun</defName>
+    <label>AR-23C Liberator Concussive</label>
+    <description>SEAF specialty weapon. A Liberator variant that fires short bursts of concussive rounds. Wounding hits can stagger a target.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>0.8333333333333334</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/AR_23C</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.2, 1.2)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>40350</WorkToMake>
+      <Mass>3.9</Mass>
+      <RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.60</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+    </statBases>
+    <costList>
+      <Steel>59</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+    </comps>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_Converted_AR_23C_Shot</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>30.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>SEAFHD2_Shot_Liberator</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>1.7</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SEAFHD2_Projectile_Converted_AR_23C_Shot</defName>
+    <label>Liberator concussive round</label>
+    <thingClass>Bullet</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>SEAFHD2_ConcussiveInjury</damageDef>
+      <damageAmountBase>9</damageAmountBase>
+      <armorPenetrationBase>0.12</armorPenetrationBase>
+      <speed>160</speed>
+      <stoppingPower>0</stoppingPower>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Normal</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_SG_225IE_Gun</defName>
+    <label>SG-225IE Breaker Incendiary</label>
+    <description>SEAF specialty weapon. A Breaker variant whose shots inflict burns as well as pellet injuries.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>0.8695652173913044</uiIconScale>
+    <soundInteract>SEAFHD2_ReceiverClose_Breaker</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/SG_225IE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.15, 1.15)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>42300</WorkToMake>
+      <Mass>4.2</Mass>
+      <RangedWeapon_Cooldown>0.45</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.57</AccuracyTouch>
+      <AccuracyShort>0.64</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+    </statBases>
+    <costList>
+      <Steel>62</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+    </comps>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_Converted_SG_225IE_Shot</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>15.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <soundCast>SEAFHD2_Shot_SG_225</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.45</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SEAFHD2_Projectile_Converted_SG_225IE_Shot</defName>
+    <label>incendiary Breaker blast</label>
+    <thingClass>Bullet</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Shotgun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>16</damageAmountBase>
+      <armorPenetrationBase>0.14</armorPenetrationBase>
+      <speed>55</speed>
+      <stoppingPower>3</stoppingPower>
+      <extraDamages Inherit="False">
+        <li>
+          <def>Burn</def>
+          <amount>2</amount>
+          <chance>1</chance>
+        </li>
+      </extraDamages>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+</Defs>

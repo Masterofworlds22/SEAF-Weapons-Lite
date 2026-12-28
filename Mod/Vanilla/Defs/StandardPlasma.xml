@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SEAFHD2_Projectile_PLAS_1_Base_Shot</defName>
+    <label>Scorcher plasma bolt</label>
+    <thingClass>SEAFHD2.CE.Projectile_PlasmaCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/SEAFHD2_PlasmaBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.55, 0.55)</drawSize>
+      <color>(0,0,0,0)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <speed>100</speed>
+      <explosionRadius>0</explosionRadius>
+      <armorPenetrationBase>0.30</armorPenetrationBase>
+    </projectile>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.PlasmaRadialExtension">
+        <damageDef>SEAFHD2_PlasmaRadialSharp</damageDef>
+        <innerRadius>0.5</innerRadius>
+        <outerRadius>1.2</outerRadius>
+        <damage>8</damage>
+        <innerAP>0.12</innerAP>
+        <outerAP>0.06</outerAP>
+        <edgeFraction>0.5</edgeFraction>
+        <applyDirect>true</applyDirect>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Normal</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetration>0.2</armorPenetration>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_PLAS_1_Gun</defName>
+    <label>PLAS-1 Scorcher</label>
+    <description>A plasma rifle that fires a bright blue bolt with each shot. The bolt bursts on contact, endangering anyone close to the impact.</description>
+    <techLevel>Spacer</techLevel>
+    <uiIconScale>0.8</uiIconScale>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/PLAS_1</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25, 1.25)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>4.0</Mass>
+      <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.80</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_ThermalSystems</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_PLAS_1_Base_Shot</defaultProjectile>
+        <warmupTime>1.05</warmupTime>
+        <range>30.9</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>SEAFHD2_Shot_PLAS_1</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <defaultCooldownTime>0.5</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+  </ThingDef>
+</Defs>

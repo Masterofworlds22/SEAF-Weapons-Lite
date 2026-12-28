@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>38</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_13x40_FMJ</defName>
+    <label>make SEAF 13×40 mm FMJ x500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm FMJ ammunition for the P-4 Senator.</description>
+    <jobString>Making SEAF 13×40 mm FMJ.</jobString>
+    <products>
+      <SEAFHD2_Ammo_13x40_FMJ>500</SEAFHD2_Ammo_13x40_FMJ>
+    </products>
+    <workAmount>3800.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>38</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_13x40_AP</defName>
+    <label>make SEAF 13×40 mm AP x500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm AP ammunition for the P-4 Senator.</description>
+    <jobString>Making SEAF 13×40 mm AP.</jobString>
+    <products>
+      <SEAFHD2_Ammo_13x40_AP>500</SEAFHD2_Ammo_13x40_AP>
+    </products>
+    <workAmount>4560.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>38</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_13x40_HP</defName>
+    <label>make SEAF 13×40 mm HP x500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm HP ammunition for the P-4 Senator.</description>
+    <jobString>Making SEAF 13×40 mm HP.</jobString>
+    <products>
+      <SEAFHD2_Ammo_13x40_HP>500</SEAFHD2_Ammo_13x40_HP>
+    </products>
+    <workAmount>3800.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>38</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_13x40_FMJI</defName>
+    <label>make SEAF 13×40 mm FMJ-I x500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm FMJ-I ammunition for the P-4 Senator.</description>
+    <jobString>Making SEAF 13×40 mm FMJ-I.</jobString>
+    <products>
+      <SEAFHD2_Ammo_13x40_FMJI>500</SEAFHD2_Ammo_13x40_FMJI>
+    </products>
+    <workAmount>3040.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>38</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_13x40_API</defName>
+    <label>make SEAF 13×40 mm AP-I x500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm AP-I ammunition for the P-4 Senator.</description>
+    <jobString>Making SEAF 13×40 mm AP-I.</jobString>
+    <products>
+      <SEAFHD2_Ammo_13x40_API>500</SEAFHD2_Ammo_13x40_API>
+    </products>
+    <workAmount>3800.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+</Defs>

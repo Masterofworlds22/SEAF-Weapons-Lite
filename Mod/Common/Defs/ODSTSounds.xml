@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_MA5C</defName>
+    <context>MapOnly</context>
+    <eventNames>
+      <li>SEAFHD2_Shot_MA5C</li>
+    </eventNames>
+    <maxVoices>6</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>42~42</volumeRange>
+        <pitchRange>0.98~1.02</pitchRange>
+        <distRange>0~55</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/MA5C/Shot_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/MA5C/Shot_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/MA5C/Shot_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_M6C_SOCOM</defName>
+    <context>MapOnly</context>
+    <eventNames>
+      <li>SEAFHD2_Shot_M6C_SOCOM</li>
+    </eventNames>
+    <maxVoices>6</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>42~42</volumeRange>
+        <pitchRange>0.98~1.02</pitchRange>
+        <distRange>0~55</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M6C_SOCOM/Shot_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M6C_SOCOM/Shot_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M6C_SOCOM/Shot_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_ReceiverReload_M6C_SOCOM</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~38</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M6C_SOCOM/ReceiverReload_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M6C_SOCOM/ReceiverReload_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M6C_SOCOM/ReceiverReload_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_M90A</defName>
+    <context>MapOnly</context>
+    <eventNames>
+      <li>SEAFHD2_Shot_M90A</li>
+    </eventNames>
+    <maxVoices>6</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>42~42</volumeRange>
+        <pitchRange>0.98~1.02</pitchRange>
+        <distRange>0~55</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M90A/Shot_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M90A/Shot_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M90A/Shot_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_ReceiverReload_M90A</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>UI/WeaponHandling/HandleWeapon_BigALow</clipPath>
+          </li>
+        </grains>
+        <volumeRange>25~25</volumeRange>
+        <pitchRange>0.8728257~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_M7S</defName>
+    <context>MapOnly</context>
+    <eventNames>
+      <li>SEAFHD2_Shot_M7S</li>
+    </eventNames>
+    <maxVoices>6</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>42~42</volumeRange>
+        <pitchRange>0.98~1.02</pitchRange>
+        <distRange>0~55</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M7S/Shot_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M7S/Shot_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M7S/Shot_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_ReceiverReload_M7S</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~38</distRange>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M7S/ReceiverReload_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M7S/ReceiverReload_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/M7S/ReceiverReload_03</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

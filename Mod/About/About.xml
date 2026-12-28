@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>SEAF Weapons Lite</name>
+  <author>SEAF project</author>
+  <packageId>seaf.helldivers2.lite</packageId>
+  <modVersion>0.14.0</modVersion>
+  <description>The SEAF faction is now a separate companion. For saves with SEAF settlements, enable the companion before loading.
+
+Research SEAF field armaments for the Liberator, Peacemaker, Redeemer, Senator, Defender, Diligence, Punisher and four grenade types (High Explosive, Frag, Impact and Smoke). Advanced field armaments unlocks the Breaker, Liberator Penetrator, Diligence Counter Sniper, Slugger, Breaker Spray &amp; Pray, Dominator, G-10 Incendiary and G-23 Stun. SEAF thermal systems unlocks the Scythe, Scorcher, Sickle, Dagger and Trident. Make standard stims at the drug lab after field armaments and experimental stims after advanced field armaments. The Liberator Concussive, Breaker Incendiary, Punisher Plasma, Blitzer, MA5C, M6C/SOCOM, M90A and M7S are specialty weapons. Neither specialty weapons nor the fourteen support items have crafting recipes. RimWorld 1.7. Requires Harmony. Uses vanilla rules by default. Optional Combat Extended requires its 1.7 build. Choose Lite or the full SEAF arsenal.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>CETeam.CombatExtended</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>seaf.helldivers2.prototype</li>
+  </incompatibleWith>
+</ModMetaData>

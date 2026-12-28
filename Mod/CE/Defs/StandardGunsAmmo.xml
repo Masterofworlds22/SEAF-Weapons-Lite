@@ -1,0 +1,261 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_9x20</defName>
+    <label>SEAF 9x20 mm</label>
+    <parent>AmmoPistols</parent>
+  </ThingCategoryDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_9x20</defName>
+    <label>SEAF 9x20 mm</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_9x20_FMJ>SEAFHD2_Projectile_9x20_FMJ</SEAFHD2_Ammo_9x20_FMJ>
+      <SEAFHD2_Ammo_9x20_AP>SEAFHD2_Projectile_9x20_AP</SEAFHD2_Ammo_9x20_AP>
+      <SEAFHD2_Ammo_9x20_HP>SEAFHD2_Projectile_9x20_HP</SEAFHD2_Ammo_9x20_HP>
+      <SEAFHD2_Ammo_9x20_FMJI>SEAFHD2_Projectile_9x20_FMJI</SEAFHD2_Ammo_9x20_FMJI>
+      <SEAFHD2_Ammo_9x20_API>SEAFHD2_Projectile_9x20_API</SEAFHD2_Ammo_9x20_API>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.012</Mass>
+      <Bulk>0.01</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_9x20_FMJ</defName>
+    <label>SEAF 9x20 mm (FMJ)</label>
+    <description>A complete SEAF 9x20 mm (FMJ) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_9x20_FMJ</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_9x20</li>
+    </thingCategories>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x20_FMJ</defName>
+    <label>SEAF 9x20 mm (FMJ) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11.0</damageAmountBase>
+      <armorPenetrationSharp>4.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.012</Mass>
+      <Bulk>0.01</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_9x20_AP</defName>
+    <label>SEAF 9x20 mm (AP)</label>
+    <description>A complete SEAF 9x20 mm (AP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/AP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>ArmorPiercing</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_9x20_AP</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_9x20</li>
+    </thingCategories>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x20_AP</defName>
+    <label>SEAF 9x20 mm (AP) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7.0</damageAmountBase>
+      <armorPenetrationSharp>8.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.012</Mass>
+      <Bulk>0.01</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_9x20_HP</defName>
+    <label>SEAF 9x20 mm (HP)</label>
+    <description>A complete SEAF 9x20 mm (HP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/HP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>HollowPoint</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_9x20_HP</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_9x20</li>
+    </thingCategories>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x20_HP</defName>
+    <label>SEAF 9x20 mm (HP) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>13.0</damageAmountBase>
+      <armorPenetrationSharp>2.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.012</Mass>
+      <Bulk>0.01</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_9x20_FMJI</defName>
+    <label>SEAF 9x20 mm (FMJ-I)</label>
+    <description>A complete SEAF 9x20 mm (FMJ-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(255,170,90)</color>
+    </graphicData>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_9x20_FMJI</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_9x20</li>
+    </thingCategories>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x20_FMJI</defName>
+    <label>SEAF 9x20 mm (FMJ-I) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10.0</damageAmountBase>
+      <armorPenetrationSharp>4.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+      <secondaryDamage>
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>2</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
+    <statBases>
+      <Mass>0.012</Mass>
+      <Bulk>0.01</Bulk>
+    </statBases>
+    <defName>SEAFHD2_Ammo_9x20_API</defName>
+    <label>SEAF 9x20 mm (AP-I)</label>
+    <description>A complete SEAF 9x20 mm (AP-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/AP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(255,170,90)</color>
+    </graphicData>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <cookOffProjectile>SEAFHD2_Projectile_9x20_API</cookOffProjectile>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories>
+      <li>SEAFHD2_AmmoCategory_9x20</li>
+    </thingCategories>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x20_API</defName>
+    <label>SEAF 9x20 mm (AP-I) projectile</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7.0</damageAmountBase>
+      <armorPenetrationSharp>8.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83.0</speed>
+      <pelletCount>1</pelletCount>
+      <dropsCasings>true</dropsCasings>
+      <secondaryDamage>
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>2</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_EnergySet_SG_8P</defName>
+    <label>Punisher Plasma (Scorcher charges)</label>
+    <ammoTypes>
+      <SEAFHD2_Supply_PLAS_1_Charge>SEAFHD2_Projectile_SG_8P_Base_Shot</SEAFHD2_Supply_PLAS_1_Charge>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_SG_8P_Base_Shot</defName>
+    <label>Punisher plasma bolt</label>
+    <thingClass>SEAFHD2.CE.Projectile_PlasmaCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/SEAFHD2_PlasmaBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.8, 0.8)</drawSize>
+      <color>(1,1,1,0)</color>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>24</damageAmountBase>
+      <armorPenetrationSharp>14</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>40</speed>
+      <pelletCount>1</pelletCount>
+      <isInstant>false</isInstant>
+      <damageFalloff>false</damageFalloff>
+      <explosionRadius>0</explosionRadius>
+      <dropsCasings>false</dropsCasings>
+      <castShadow>false</castShadow>
+    </projectile>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.PlasmaRadialExtension">
+        <damageDef>SEAFHD2_PlasmaRadialSharp</damageDef>
+        <innerRadius>0.6</innerRadius>
+        <outerRadius>1.5</outerRadius>
+        <damage>24</damage>
+        <innerAP>14</innerAP>
+        <outerAP>6</outerAP>
+        <edgeFraction>0.5</edgeFraction>
+        <applyDirect>false</applyDirect>
+      </li>
+      <li Class="SEAFHD2.CE.PlasmaFlightStyle">
+        <bodyLength>0.62</bodyLength>
+        <bodyWidth>0.52</bodyWidth>
+        <bodyHaloAlpha>0.18</bodyHaloAlpha>
+        <bodyColor>(0.12,0.48,1,0.95)</bodyColor>
+        <trailLength>0.75</trailLength>
+        <trailWidth>0.09</trailWidth>
+        <trailTicks>5</trailTicks>
+        <trailColor>(0.12,0.60,1,0.30)</trailColor>
+        <impactTicks>16</impactTicks>
+        <impactColor>(0.22,0.65,1,0.72)</impactColor>
+        <impactCloudFraction>0.80</impactCloudFraction>
+        <impactCoreFraction>0.22</impactCoreFraction>
+        <impactCloudAlpha>0.28</impactCloudAlpha>
+        <impactRingAlpha>0.55</impactRingAlpha>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_SG_8P_Gun</defName>
+    <label>SG-8P Punisher Plasma</label>
+    <description>SEAF specialty weapon. A slow plasma bolt bursts on impact, damaging everything close to the point of contact. It uses the same firing charges as the PLAS-1 Scorcher.</description>
+    <techLevel>Spacer</techLevel>
+    <uiIconScale>0.8</uiIconScale>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/SG_8P</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25, 1.25)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>4.7</Mass>
+      <Bulk>14</Bulk>
+      <RangedWeapon_Cooldown>0.85</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.95</SightsEfficiency>
+      <ShotSpread>0.12</ShotSpread>
+      <SwayFactor>1.6</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_SG_8P_Base_Shot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>2.5</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_SG_8P</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <defaultCooldownTime>0.85</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>10</magazineSize>
+        <reloadTime>2.5</reloadTime>
+        <reloadOneAtATime>false</reloadOneAtATime>
+        <ammoSet>SEAFHD2_EnergySet_SG_8P</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseLaserBulletTextured" Class="CombatExtended.Lasers.LaserBeamDefCE">
+    <lifetime>8</lifetime>
+    <beamWidth>0.15</beamWidth>
+    <causefireChance>0</causefireChance>
+    <graphicData>
+      <color>(130,190,255)</color>
+    </graphicData>
+    <defName>SEAFHD2_Projectile_ARC_12_Base_Beam</defName>
+    <label>Blitzer arc</label>
+    <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
+    <LightningBeam>true</LightningBeam>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>6</damageAmountBase>
+      <armorPenetrationSharp>12</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>150</speed>
+      <pelletCount>5</pelletCount>
+      <isInstant>true</isInstant>
+      <damageFalloff>false</damageFalloff>
+      <explosionRadius>0</explosionRadius>
+      <dropsCasings>false</dropsCasings>
+    </projectile>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.ArcBeamExtension">
+        <arc>true</arc>
+        <buildup>0.45</buildup>
+        <buildupDecayPerSecond>0.1</buildupDecayPerSecond>
+        <buildupDelayTicks>30</buildupDelayTicks>
+        <stunTicks>18</stunTicks>
+        <refractoryTicks>120</refractoryTicks>
+        <chainTargets>0</chainTargets>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_ARC_12_Gun</defName>
+    <label>ARC-12 Blitzer</label>
+    <description>SEAF specialty weapon. Each discharge sends five arcs of lightning toward targets in front of the wielder. The arcs can strike allies and do not jump between targets.</description>
+    <techLevel>Spacer</techLevel>
+    <uiIconScale>0.8</uiIconScale>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/ARC_12</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25, 1.25)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>4.5</Mass>
+      <Bulk>13</Bulk>
+      <RangedWeapon_Cooldown>0.9</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.9</SightsEfficiency>
+      <ShotSpread>4</ShotSpread>
+      <SwayFactor>1.2</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>SEAFHD2.CE.Verb_ArcCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_ARC_12_Base_Beam</defaultProjectile>
+        <warmupTime>0.9</warmupTime>
+        <range>25</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+        <recoilAmount>0</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>true</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_ARC_12</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <defaultCooldownTime>0.9</defaultCooldownTime>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_EnergyDischarge" />
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>SingleFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+</Defs>

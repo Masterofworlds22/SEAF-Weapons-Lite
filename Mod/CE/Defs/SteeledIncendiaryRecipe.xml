@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="GrenadeRecipeBase">
+    <defName>MakeSEAFHD2_Grenade_G_10_Thrown</defName>
+    <label>make G-10 Incendiary x5</label>
+    <description>Make five G-10 incendiary grenades.</description>
+    <jobString>Making G-10 Incendiary.</jobString>
+    <workAmount>5000</workAmount>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+        <li>FSX</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products Inherit="False">
+      <SEAFHD2_Grenade_G_10_Thrown>5</SEAFHD2_Grenade_G_10_Thrown>
+    </products>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,430 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_LAS_16_Base_Shot</defName>
+    <label>LAS-16 Sickle base emission</label>
+    <thingClass>SEAFHD2.CE.Projectile_SickleBolt</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.25, 0.25)</drawSize>
+      <color>(0,0,0,0)</color>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>6</damageAmountBase>
+      <armorPenetrationSharp>11</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>200</speed>
+      <pelletCount>1</pelletCount>
+      <isInstant>false</isInstant>
+      <damageFalloff>false</damageFalloff>
+      <explosionRadius>0</explosionRadius>
+      <dropsCasings>false</dropsCasings>
+      <castShadow>false</castShadow>
+    </projectile>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.SickleBoltVisuals">
+        <profile>laser-bolt</profile>
+        <bodyLength>1.05</bodyLength>
+        <bodyWidth>0.11</bodyWidth>
+        <bodyHaloAlpha>0.22</bodyHaloAlpha>
+        <trailLength>0.7</trailLength>
+        <trailWidth>0.045</trailWidth>
+        <trailTicks>2</trailTicks>
+        <impactSize>0.2</impactSize>
+        <impactTicks>6</impactTicks>
+        <impactStyle>laser-sparks</impactStyle>
+        <impactGlowSize>0.48</impactGlowSize>
+        <impactGlowAlpha>0.18</impactGlowAlpha>
+        <radialImpact>false</radialImpact>
+        <bodyColor>(1,0.80,0.16,1)</bodyColor>
+        <trailColor>(1,0.58,0.06,0.28)</trailColor>
+        <impactColor>(1,0.84,0.2,0.8)</impactColor>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef>
+    <defName>SEAFHD2_Supply_LAS_16_Sink</defName>
+    <label>LAS-16 Sickle replacement sink</label>
+    <description>A spare heat sink for the LAS-16 Sickle. Carry one to replace a burned-out sink.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <stackLimit>100</stackLimit>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <altitudeLayer>Item</altitudeLayer>
+    <alwaysHaulable>true</alwaysHaulable>
+    <rotatable>false</rotatable>
+    <useHitPoints>true</useHitPoints>
+    <pathCost>15</pathCost>
+    <tradeability>None</tradeability>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/TridentSink</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>0.12</Mass>
+      <Bulk>0.2</Bulk>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>25</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_LAS_16_Gun</defName>
+    <label>LAS-16 Sickle</label>
+    <description>A laser rifle that fires rapid bursts of yellow bolts. Let the weapon cool between bursts or replace the heat sink after burnout.</description>
+    <techLevel>Spacer</techLevel>
+    <uiIconScale>0.8</uiIconScale>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/LAS_16</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25, 1.25)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>3.8</Mass>
+      <Bulk>10</Bulk>
+      <RangedWeapon_Cooldown>0</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.0</SightsEfficiency>
+      <ShotSpread>0.075</ShotSpread>
+      <SwayFactor>1.25</SwayFactor>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_ThermalSystems</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>SEAFHD2.CE.Verb_ThermalCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_LAS_16_Base_Shot</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>55</range>
+        <burstShotCount>256</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <recoilAmount>0.5</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>false</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_LAS_16</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <defaultCooldownTime>0</defaultCooldownTime>
+        <ejectsCasings>false</ejectsCasings>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+        <noSingleShot>true</noSingleShot>
+        <aiUseBurstMode>false</aiUseBurstMode>
+      </li>
+      <li Class="SEAFHD2.Core.CompProperties_ThermalWeapon">
+        <capacity>100</capacity>
+        <heatPerEvent>1.15</heatPerEvent>
+        <eventIntervalTicks>5</eventIntervalTicks>
+        <coolingPerSecond>8</coolingPerSecond>
+        <coolingDelayTicks>30</coolingDelayTicks>
+        <acquisitionTicks>60</acquisitionTicks>
+        <sinkSwapTicks>135</sinkSwapTicks>
+        <conserveStopFraction>0.9</conserveStopFraction>
+        <conserveResumeFraction>0.35</conserveResumeFraction>
+        <sinkDefName>SEAFHD2_Supply_LAS_16_Sink</sinkDefName>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_EnergyDischarge" />
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+      <li Class="SEAFHD2.CE.ThermalBarPlacement">
+        <center>(0.552734375,0.4970703125)</center>
+        <size>(0.0703125,0.009765625)</size>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MakeSEAFHD2_Supply_LAS_16_Sink</defName>
+    <label>make LAS-16 Sickle replacement sink</label>
+    <description>Manufacture LAS-16 Sickle replacement sink.</description>
+    <jobString>Making LAS-16 Sickle replacement sink.</jobString>
+    <workAmount>2400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <researchPrerequisite>SEAFHD2_ThermalSystems</researchPrerequisite>
+    <recipeUsers>
+      <li>TableMachining</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <SEAFHD2_Supply_LAS_16_Sink>1</SEAFHD2_Supply_LAS_16_Sink>
+    </products>
+  </RecipeDef>
+  <ThingDef ParentName="BaseLaserBulletTextured" Class="CombatExtended.Lasers.LaserBeamDefCE">
+    <lifetime>8</lifetime>
+    <beamWidth>0.15</beamWidth>
+    <causefireChance>0</causefireChance>
+    <graphicData>
+      <color>(255,239,85)</color>
+    </graphicData>
+    <defName>SEAFHD2_Projectile_LAS_7_Base_Beam</defName>
+    <label>LAS-7 Dagger base emission</label>
+    <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>4</damageAmountBase>
+      <armorPenetrationSharp>11</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>150</speed>
+      <pelletCount>1</pelletCount>
+      <isInstant>true</isInstant>
+      <damageFalloff>false</damageFalloff>
+      <explosionRadius>0</explosionRadius>
+      <dropsCasings>false</dropsCasings>
+    </projectile>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.ArcBeamExtension">
+        <ignitionDwellSeconds>0.5</ignitionDwellSeconds>
+        <ignitionChancePerSecond>0.2</ignitionChancePerSecond>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>SEAFHD2_Supply_LAS_7_Sink</defName>
+    <label>LAS-7 Dagger replacement sink</label>
+    <description>A spare heat sink for the LAS-7 Dagger. Carry one to replace a burned-out sink.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <stackLimit>100</stackLimit>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <altitudeLayer>Item</altitudeLayer>
+    <alwaysHaulable>true</alwaysHaulable>
+    <rotatable>false</rotatable>
+    <useHitPoints>true</useHitPoints>
+    <pathCost>15</pathCost>
+    <tradeability>None</tradeability>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/TridentSink</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>0.12</Mass>
+      <Bulk>0.2</Bulk>
+      <MaxHitPoints>80</MaxHitPoints>
+      <MarketValue>25</MarketValue>
+    </statBases>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Never</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_LAS_7_Gun</defName>
+    <label>LAS-7 Dagger</label>
+    <description>A compact laser pistol that projects a continuous beam. Let the weapon cool between bursts or replace the heat sink after burnout.</description>
+    <techLevel>Spacer</techLevel>
+    <uiIconScale>1.5384615384615383</uiIconScale>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/LAS_7</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.65, 0.65)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>1.5</Mass>
+      <Bulk>3</Bulk>
+      <RangedWeapon_Cooldown>0</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.02</ShotSpread>
+      <SwayFactor>1.5</SwayFactor>
+      <OneHandedness>1</OneHandedness>
+    </statBases>
+    <costList>
+      <Steel>40</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_ThermalSystems</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>SEAFHD2.CE.Verb_ThermalCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_LAS_7_Base_Beam</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>24</range>
+        <burstShotCount>256</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <recoilAmount>0</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>false</useEquipmentStatValues>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <defaultCooldownTime>0</defaultCooldownTime>
+        <ejectsCasings>false</ejectsCasings>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiAimMode>Snapshot</aiAimMode>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+        <noSingleShot>true</noSingleShot>
+        <aiUseBurstMode>false</aiUseBurstMode>
+      </li>
+      <li Class="SEAFHD2.Core.CompProperties_ThermalWeapon">
+        <capacity>100</capacity>
+        <heatPerEvent>1.5</heatPerEvent>
+        <eventIntervalTicks>6</eventIntervalTicks>
+        <coolingPerSecond>10</coolingPerSecond>
+        <coolingDelayTicks>30</coolingDelayTicks>
+        <acquisitionTicks>36</acquisitionTicks>
+        <sinkSwapTicks>180</sinkSwapTicks>
+        <conserveStopFraction>0.9</conserveStopFraction>
+        <conserveResumeFraction>0.35</conserveResumeFraction>
+        <sinkDefName>SEAFHD2_Supply_LAS_7_Sink</sinkDefName>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_EnergyDischarge" />
+      <li Class="SEAFHD2.CE.CompProperties_SustainedBeam">
+        <texturePath>Things/Projectile/SEAFHD2_LaserBeam</texturePath>
+        <width>1.05</width>
+        <sustainSound>SEAFHD2_Sustain_LAS_7</sustainSound>
+        <startSound>SEAFHD2_Start_LAS_7</startSound>
+        <stopSound>SEAFHD2_Stop_LAS_7</stopSound>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.WeaponDefaultsExtension">
+        <fireMode>AutoFire</fireMode>
+        <aimMode>Snapshot</aimMode>
+      </li>
+      <li Class="SEAFHD2.CE.ThermalBarPlacement">
+        <center>(0.703125,0.3671875)</center>
+        <size>(0.15234375,0.01171875)</size>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <RecipeDef>
+    <defName>MakeSEAFHD2_Supply_LAS_7_Sink</defName>
+    <label>make LAS-7 Dagger replacement sink</label>
+    <description>Manufacture LAS-7 Dagger replacement sink.</description>
+    <jobString>Making LAS-7 Dagger replacement sink.</jobString>
+    <workAmount>2400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <researchPrerequisite>SEAFHD2_ThermalSystems</researchPrerequisite>
+    <recipeUsers>
+      <li>TableMachining</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <SEAFHD2_Supply_LAS_7_Sink>1</SEAFHD2_Supply_LAS_7_Sink>
+    </products>
+  </RecipeDef>
+</Defs>

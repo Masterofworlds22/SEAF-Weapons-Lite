@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_12gauge</defName>
+    <label>12gauge SEAF chamber</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <Ammo_12Gauge_Buck>Bullet_12Gauge_Buck</Ammo_12Gauge_Buck>
+      <Ammo_12Gauge_Slug>Bullet_12Gauge_Slug</Ammo_12Gauge_Slug>
+      <Ammo_12Gauge_Beanbag>Bullet_12Gauge_Beanbag</Ammo_12Gauge_Beanbag>
+      <Ammo_12Gauge_ElectroSlug>Bullet_12Gauge_ElectroSlug</Ammo_12Gauge_ElectroSlug>
+      <SEAFHD2_Ammo_12Gauge_Flechette>SEAFHD2_Projectile_12Gauge_Flechette</SEAFHD2_Ammo_12Gauge_Flechette>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="12GaugeBase">
+    <graphicData>
+      <texPath>Things/Ammo/Shotgun/Shot</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12Gauge_Flechette</defName>
+    <label>12 gauge Flechette</label>
+    <description>A flechette shell for the SEAF Breaker and Breaker Spray &amp; Pray.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>Sabot</ammoClass>
+    <statBases>
+      <Mass>0.051</Mass>
+      <Bulk>0.06</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12Gauge_Flechette</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12Gauge_Flechette</defName>
+    <label>12 gauge Flechette projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>4</damageAmountBase>
+      <armorPenetrationSharp>8</armorPenetrationSharp>
+      <armorPenetrationBlunt>4.52</armorPenetrationBlunt>
+      <speed>83</speed>
+      <pelletCount>9</pelletCount>
+      <spreadMult>8.9</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+  </ThingDef>
+</Defs>

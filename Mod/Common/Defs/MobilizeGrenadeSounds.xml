@@ -1,0 +1,676 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SoundDef>
+    <defName>SEAFHD2_B25_Release_G_6</defName>
+    <context>MapOnly</context>
+    <sustain>false</sustain>
+    <maxVoices>4</maxVoices>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~22</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_fceec8b8edd39519f5f4fe8d</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d31300e6c06819fea7b59d37</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_4cd6d594d3a5e51f62ad60c0</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_b1afe33010cb99be4c892a34</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_B25_Payload_G_6</defName>
+    <context>MapOnly</context>
+    <sustain>false</sustain>
+    <maxVoices>4</maxVoices>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d2f98fd1bac80e486491e25d</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_5007d94ce02d6a6e22d0c34f</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_7d17f9426f3476568ca93d44</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_3f9f6e1a29bf9e3d86255851</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_3cb1b5e0128b2e8d740c59ec</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_799c707bc08a1735e0c74cae</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_343bf68683a8e57021408d8b</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_9074c3b12b15d902063b552b</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_c93bbe7e853b404fcaa5964f</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_547afcb6f38b4d8ac8cbd9f8</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_30b97b4b3c18a72cacbdef67</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_23a8f5fdb59e69ddca4c309b</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_47ec85eda5eaaea40ed9ab54</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_51fe47a992c60e23d0b0d881</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_4a695e56ba1d862a0de04aaa</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_29ce23d2e0641d1fef9c0170</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_a147b1f5b1cbf4c113dc56d5</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d10b5b6c846109ac971a9a08</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_8843ec3f4789c43bd9e707bd</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_2815f77f2b5fa0f953444742</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_de8fcdf03f57ade72f73ab05</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_1c2bbe5ab93d7efaf72963bc</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_e5809f1f517afcc167bc1881</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_087b66c490878fa9cba1f1f5</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_1f87a681689b3b2f161c2c3b</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_dd66b33752a16a3a45df091f</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_db57ad1f19a8871e7c149895</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_00cb0754fad19ad728ff754d</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d562a690380ec781a01f8428</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_b7b190aadb6a1e47d142c47a</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_646da3cef45f32616ac4b670</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_506ca1a5838e952659a73df5</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_820309bee61da4511d8e647a</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_fc81a332efda2b3c97997862</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_87597d168b35eee9c45a0e85</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_6214617128eeb64a6a3ad7ac</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_98df194d2d4735c6e6e1fd8d</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d5c797161eb5d267c0c8bb8a</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_732d9becfc14435418a165d0</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_3fdd6dc51a6491131205f346</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_ea7af9fc26971969fdc071bb</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_da1015db735c76d2a4267441</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_24c62471735fae5a2909948b</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_575fdd69aa16b8459d2229f7</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_554e556f75433a41e3074ad6</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_af1784dda51c5af065c012bf</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_1a0186e249257c135abfc1f6</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_c18bb07e25ab03bcb5874e94</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_8791364b83a475f2cf2660a7</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_73fa326c34a858a5841e3c80</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_B25_Payload_G_16</defName>
+    <context>MapOnly</context>
+    <sustain>false</sustain>
+    <maxVoices>4</maxVoices>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_db57ad1f19a8871e7c149895</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_00cb0754fad19ad728ff754d</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d562a690380ec781a01f8428</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_b7b190aadb6a1e47d142c47a</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_646da3cef45f32616ac4b670</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_506ca1a5838e952659a73df5</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_820309bee61da4511d8e647a</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_fc81a332efda2b3c97997862</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_87597d168b35eee9c45a0e85</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_6214617128eeb64a6a3ad7ac</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_98df194d2d4735c6e6e1fd8d</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_71b7fef9d0fad0f4c0c3b199</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d2b486c1a347011f637bf5da</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_a62b825b3e51a1897cfda40f</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_f2440419f60322b813b37508</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_c8f9a71350411323df9d7a5d</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_a8df85aca9b7523571e07d00</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_81ca950b96c0eac35b7ba8a7</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_b34726a830e1cb14f7605af8</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_6f9eadf119e4bbe612a8f8e1</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_230624c0002408b0c715b619</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_a5c4ca444d4a5dbe7ec3e0a7</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_54ccd203ebcf0c5f23261ba0</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_15cfe6e1564111a0a7f961d6</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_76087f3a992e8a7c9d144f7e</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_28f9eb5755303fb2389dfd2b</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_6d52a9c0c2f21f767fea71ac</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_e9ef522f5ca13ff7abd3f6b4</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_fba629c2855c8b4485f1303a</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_9983c6d09751aee02d96f819</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_bcc771ddae4f3ebf3b15fd9d</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_a21466b897d903d1c7ab7868</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_ffcf6f6ff5f7a895cafb5ea5</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_9d5b4971931e66b9ac224b88</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_77670f67630b5700314cf057</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_00fce8146638a98ff074d027</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_e3465139471722dc0d4642e4</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_9affff78f0b40917e18ab90a</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_a37957c5acb840d1c9e86d04</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_dc6fc4991262d37e4b1e6816</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_26d4e07396fedebf490d8010</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_6dc5e3345e562a8a481c85af</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_0acf54a7eeb6e504bb20ca99</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_32e5a928641c46d50854f447</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_96d669c40c88764ef1d3341f</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_341b4eec2584c915ccbe4a1a</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_a916a2b07200ce2fb4108744</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_bf4050c00c063a4fada11f2d</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_56b611187f20a68006fe2a0f</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_1f7991d9c26b780bfe1cab3b</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_aaf924f5a494fed64dd3e28a</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d9959d37e72e73340f31c1c8</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_77ce9d8a5f6af8946f4fb2a7</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_0cebe7398815f3c441e58116</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_de1f35c1b40c715494740ce9</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_0235f8c0aca9daa6e42a338c</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d3be0863f20a5dd7d80156be</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_B25_Payload_G_3</defName>
+    <context>MapOnly</context>
+    <sustain>false</sustain>
+    <maxVoices>4</maxVoices>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>0.9438742995262146~0.9438742995262146</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d31dd25a6015cf4b9e64a43f</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_591dc90719b2938e61f23f53</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_8dcdf84dab7d493cf4b05875</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_45959031d401a1c673515a2c</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_845654be073da7b96e0b48cc</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_a3ddd8ef6944b3ea73a68e13</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_5a85d70e7a04fcb74696587e</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>0.9438742995262146~0.9438742995262146</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_de4c743a649eb2fefd5645b1</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_893e9671a237e458690d146a</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_522bbab06d1f6e10e1a14113</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_8fc3d582424eef9d351b2dc7</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_228722a8ed7edee239dffcbe</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_3b52e136437ee941489aecb0</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_324d982f0aa89f60a7e38bb0</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>0.9438742995262146~0.9438742995262146</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_76c9f2d2a3a7fe42d1c15904</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_f537e432a182fd2b8f3065a9</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_5fd14e0d6d315d6e242bdcef</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_51c7eb95df1073e4ad136baf</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_35ee65ffb3d3e7075d199dd8</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_6b9365fb746cc7180032f43b</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_db447b69338d60a664b1d93d</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>0.9438742995262146~0.9438742995262146</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_4f47941c2f5c095d5d499b53</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_f57de9e8abe95d8159404f10</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_1c31e185d95c1c234087b6e0</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_b12c77e7dbd747ac3613d520</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_b07109ef4ee74c4d30c055da</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_d11e28699e37ba40e6010e21</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B25/Finite/Rec_db1b898f172cf9c22c076983</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

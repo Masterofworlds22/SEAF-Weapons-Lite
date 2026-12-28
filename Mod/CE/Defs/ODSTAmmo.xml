@@ -1,0 +1,290 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_8gauge</defName>
+    <label>8gauge SEAF chamber</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <Ammo_8Gauge_Buck>Bullet_8Gauge_Buck</Ammo_8Gauge_Buck>
+      <Ammo_8Gauge_Slug>Bullet_8Gauge_Slug</Ammo_8Gauge_Slug>
+      <Ammo_8Gauge_ElectroSlug>Bullet_8Gauge_ElectroSlug</Ammo_8Gauge_ElectroSlug>
+      <Ammo_8Gauge_Flechette>Bullet_8Gauge_Flechette</Ammo_8Gauge_Flechette>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_9x30_caseless</defName>
+    <label>9x30 caseless SEAF ammunition</label>
+    <parent>AmmoPistols</parent>
+  </ThingCategoryDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_9x30_caseless</defName>
+    <label>9x30 caseless SEAF chamber</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_9x30_caseless_FMJ>SEAFHD2_Projectile_9x30_caseless_FMJ</SEAFHD2_Ammo_9x30_caseless_FMJ>
+      <SEAFHD2_Ammo_9x30_caseless_AP>SEAFHD2_Projectile_9x30_caseless_AP</SEAFHD2_Ammo_9x30_caseless_AP>
+      <SEAFHD2_Ammo_9x30_caseless_HP>SEAFHD2_Projectile_9x30_caseless_HP</SEAFHD2_Ammo_9x30_caseless_HP>
+      <SEAFHD2_Ammo_9x30_caseless_FMJI>SEAFHD2_Projectile_9x30_caseless_FMJI</SEAFHD2_Ammo_9x30_caseless_FMJI>
+      <SEAFHD2_Ammo_9x30_caseless_API>SEAFHD2_Projectile_9x30_caseless_API</SEAFHD2_Ammo_9x30_caseless_API>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="9x19mmParaBase">
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_9x30_caseless_FMJ</defName>
+    <label>SEAF 9×30 mm caseless FMJ</label>
+    <description>SEAF 9×30 mm caseless FMJ ammunition for the M7S SMG.</description>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x30_caseless</li>
+    </thingCategories>
+    <statBases>
+      <Mass>0.01</Mass>
+      <Bulk>0.014</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_9x30_caseless_FMJ</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x30_caseless_FMJ</defName>
+    <label>SEAF 9×30 mm caseless FMJ projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11.0</damageAmountBase>
+      <armorPenetrationSharp>4.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>false</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <comps Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="9x19mmParaBase">
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/AP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_9x30_caseless_AP</defName>
+    <label>SEAF 9×30 mm caseless AP</label>
+    <description>SEAF 9×30 mm caseless AP ammunition for the M7S SMG.</description>
+    <ammoClass>ArmorPiercing</ammoClass>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x30_caseless</li>
+    </thingCategories>
+    <statBases>
+      <Mass>0.01</Mass>
+      <Bulk>0.014</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_9x30_caseless_AP</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x30_caseless_AP</defName>
+    <label>SEAF 9×30 mm caseless AP projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7.0</damageAmountBase>
+      <armorPenetrationSharp>8.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>false</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <comps Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="9x19mmParaBase">
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/HP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_9x30_caseless_HP</defName>
+    <label>SEAF 9×30 mm caseless HP</label>
+    <description>SEAF 9×30 mm caseless HP ammunition for the M7S SMG.</description>
+    <ammoClass>HollowPoint</ammoClass>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x30_caseless</li>
+    </thingCategories>
+    <statBases>
+      <Mass>0.01</Mass>
+      <Bulk>0.014</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_9x30_caseless_HP</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x30_caseless_HP</defName>
+    <label>SEAF 9×30 mm caseless HP projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>13.0</damageAmountBase>
+      <armorPenetrationSharp>2.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>false</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <comps Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="762x51mmNATOBase">
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/Battlerifle/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_9x30_caseless_FMJI</defName>
+    <label>SEAF 9×30 mm caseless FMJI</label>
+    <description>SEAF 9×30 mm caseless FMJI ammunition for the M7S SMG.</description>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x30_caseless</li>
+    </thingCategories>
+    <statBases>
+      <Mass>0.01</Mass>
+      <Bulk>0.014</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_9x30_caseless_FMJI</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x30_caseless_FMJI</defName>
+    <label>SEAF 9×30 mm caseless FMJI projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10.0</damageAmountBase>
+      <armorPenetrationSharp>4.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>false</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <secondaryDamage Inherit="False">
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>2</amount>
+          <chance>1</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <comps Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="762x51mmNATOBase">
+    <graphicData>
+      <texPath>Things/Ammo/Rifle/Battlerifle/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_9x30_caseless_API</defName>
+    <label>SEAF 9×30 mm caseless API</label>
+    <description>SEAF 9×30 mm caseless API ammunition for the M7S SMG.</description>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <generateAllowChance>0</generateAllowChance>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x30_caseless</li>
+    </thingCategories>
+    <statBases>
+      <Mass>0.01</Mass>
+      <Bulk>0.014</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_9x30_caseless_API</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_9x30_caseless_API</defName>
+    <label>SEAF 9×30 mm caseless API projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7.0</damageAmountBase>
+      <armorPenetrationSharp>8.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>9.66</armorPenetrationBlunt>
+      <speed>83</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>false</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <secondaryDamage Inherit="False">
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>2</amount>
+          <chance>1</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <comps Inherit="False" />
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+  </ThingDef>
+</Defs>

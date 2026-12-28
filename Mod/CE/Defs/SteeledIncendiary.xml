@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="BaseGrenadeEquipment">
+    <defName>SEAFHD2_Grenade_G_10_Thrown</defName>
+    <label>G-10 Incendiary</label>
+    <description>A single-use incendiary grenade that spreads fire across the ground after a short delay.</description>
+    <graphicData>
+      <texPath>Things/Weapons/G_10</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.4, 0.4)</drawSize>
+    </graphicData>
+    <uiIconScale>2.5</uiIconScale>
+    <soundInteract>Interact_Grenade</soundInteract>
+    <techLevel>Industrial</techLevel>
+    <stackLimit>50</stackLimit>
+    <generateCommonality>0</generateCommonality>
+    <detonateProjectile>SEAFHD2_Projectile_G_10_Grenade</detonateProjectile>
+    <smeltable>false</smeltable>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <statBases>
+      <Mass>0.4</Mass>
+      <Bulk>0.87</Bulk>
+      <SightsEfficiency>1</SightsEfficiency>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+      <MarketValue>20</MarketValue>
+    </statBases>
+    <thingCategories Inherit="False">
+      <li>Grenades</li>
+    </thingCategories>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <label>throw G-10 Incendiary</label>
+        <verbClass>CombatExtended.Verb_ShootCEOneUse</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_G_10_Grenade</defaultProjectile>
+        <range>14</range>
+        <warmupTime>0.8</warmupTime>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>ThrowGrenade</soundCast>
+        <onlyManualCast>true</onlyManualCast>
+        <ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
+        <ai_AvoidFriendlyFireRadius>4.5</ai_AvoidFriendlyFireRadius>
+        <recoilAmount>0</recoilAmount>
+        <defaultCooldownTime>1</defaultCooldownTime>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <weaponTags Inherit="False">
+      <li>CE_OneHandedWeapon</li>
+    </weaponTags>
+    <tradeTags Inherit="False" />
+    <generateAllowChance>0</generateAllowChance>
+    <tradeability>None</tradeability>
+    <spawnAsSiegeAmmo>false</spawnAsSiegeAmmo>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseGrenadeProjectile">
+    <defName>SEAFHD2_Projectile_G_10_Grenade</defName>
+    <label>G-10 Incendiary projectile</label>
+    <thingClass>SEAFHD2.CE.Projectile_HandGrenade</thingClass>
+    <graphicData>
+      <texPath>Things/Weapons/G_10</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.46, 0.46)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE" Inherit="False">
+      <damageDef>PrometheumFlame</damageDef>
+      <damageAmountBase>14</damageAmountBase>
+      <explosionRadius>2.5</explosionRadius>
+      <explosionDamageFalloff>true</explosionDamageFalloff>
+      <explosionDelay>120</explosionDelay>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>12</speed>
+      <dropsCasings>true</dropsCasings>
+      <casingMoteDefname>Fleck_GrenadePin</casingMoteDefname>
+      <casingFilthDefname>Filth_GrenadeAmmoCasings</casingFilthDefname>
+      <applyDamageToExplosionCellsNeighbors>false</applyDamageToExplosionCellsNeighbors>
+      <soundExplode>SEAFHD2_B26_Payload_G10_G13</soundExplode>
+      <suppressionFactor>2</suppressionFactor>
+      <dangerFactor>1</dangerFactor>
+      <airborneSuppressionFactor>0.25</airborneSuppressionFactor>
+      <ballisticCoefficient>2~2</ballisticCoefficient>
+      <mass>400~400</mass>
+      <diameter>64~64</diameter>
+      <explosionChanceToStartFire>1</explosionChanceToStartFire>
+      <preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>1</preExplosionSpawnChance>
+      <preExplosionSpawnThingCount>1</preExplosionSpawnThingCount>
+    </projectile>
+    <comps Inherit="False" />
+  </ThingDef>
+</Defs>

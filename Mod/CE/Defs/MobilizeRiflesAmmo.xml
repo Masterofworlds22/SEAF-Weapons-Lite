@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <CombatExtended.AmmoSetDef>
+    <defName>SEAFHD2_AmmoSet_12x25</defName>
+    <label>12x25 SEAF chamber</label>
+    <similarTo IsNull="True" />
+    <ammoTypes>
+      <SEAFHD2_Ammo_12x25_FMJ>SEAFHD2_Projectile_12x25_FMJ</SEAFHD2_Ammo_12x25_FMJ>
+      <SEAFHD2_Ammo_12x25_AP>SEAFHD2_Projectile_12x25_AP</SEAFHD2_Ammo_12x25_AP>
+      <SEAFHD2_Ammo_12x25_HP>SEAFHD2_Projectile_12x25_HP</SEAFHD2_Ammo_12x25_HP>
+      <SEAFHD2_Ammo_12x25_FMJI>SEAFHD2_Projectile_12x25_FMJI</SEAFHD2_Ammo_12x25_FMJI>
+      <SEAFHD2_Ammo_12x25_API>SEAFHD2_Projectile_12x25_API</SEAFHD2_Ammo_12x25_API>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="45ACPBase">
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12x25_FMJ</defName>
+    <label>SEAF 12×25 mm FMJ</label>
+    <description>SEAF 12×25 mm FMJ ammunition for the SMG-37 Defender.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <statBases>
+      <Mass>0.02</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12x25_FMJ</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12x25_FMJ</defName>
+    <label>SEAF 12×25 mm FMJ projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12.0</damageAmountBase>
+      <armorPenetrationSharp>3.5</armorPenetrationSharp>
+      <armorPenetrationBlunt>10.86</armorPenetrationBlunt>
+      <speed>67.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="45ACPBase">
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/AP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12x25_AP</defName>
+    <label>SEAF 12×25 mm AP</label>
+    <description>SEAF 12×25 mm AP ammunition for the SMG-37 Defender.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>ArmorPiercing</ammoClass>
+    <statBases>
+      <Mass>0.02</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12x25_AP</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12x25_AP</defName>
+    <label>SEAF 12×25 mm AP projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7.0</damageAmountBase>
+      <armorPenetrationSharp>7.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>10.86</armorPenetrationBlunt>
+      <speed>67.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="45ACPBase">
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/HP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12x25_HP</defName>
+    <label>SEAF 12×25 mm HP</label>
+    <description>SEAF 12×25 mm HP ammunition for the SMG-37 Defender.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>HollowPoint</ammoClass>
+    <statBases>
+      <Mass>0.02</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12x25_HP</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12x25_HP</defName>
+    <label>SEAF 12×25 mm HP projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>15.0</damageAmountBase>
+      <armorPenetrationSharp>2.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>10.86</armorPenetrationBlunt>
+      <speed>67.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="45ACPBase">
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12x25_FMJI</defName>
+    <label>SEAF 12×25 mm FMJ-I</label>
+    <description>SEAF 12×25 mm FMJ-I ammunition for the SMG-37 Defender.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <statBases>
+      <Mass>0.02</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12x25_FMJI</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12x25_FMJI</defName>
+    <label>SEAF 12×25 mm FMJ-I projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11.0</damageAmountBase>
+      <armorPenetrationSharp>3.5</armorPenetrationSharp>
+      <armorPenetrationBlunt>10.86</armorPenetrationBlunt>
+      <speed>67.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <secondaryDamage Inherit="False">
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>3</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="45ACPBase">
+    <graphicData>
+      <texPath>Things/Ammo/Pistol/FMJ</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <defName>SEAFHD2_Ammo_12x25_API</defName>
+    <label>SEAF 12×25 mm AP-I</label>
+    <description>SEAF 12×25 mm AP-I ammunition for the SMG-37 Defender.</description>
+    <generateAllowChance>0</generateAllowChance>
+    <ammoClass>IncendiaryAP</ammoClass>
+    <statBases>
+      <Mass>0.02</Mass>
+      <Bulk>0.02</Bulk>
+    </statBases>
+    <cookOffProjectile>SEAFHD2_Projectile_12x25_API</cookOffProjectile>
+    <tradeTags Inherit="False">
+      <li>CE_AmmoInjector</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <tradeability>None</tradeability>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>SEAFHD2_Projectile_12x25_API</defName>
+    <label>SEAF 12×25 mm AP-I projectile</label>
+    <thingClass>CombatExtended.BulletCE</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7.0</damageAmountBase>
+      <armorPenetrationSharp>7.0</armorPenetrationSharp>
+      <armorPenetrationBlunt>10.86</armorPenetrationBlunt>
+      <speed>67.0</speed>
+      <pelletCount>1</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>true</dropsCasings>
+      <explosionRadius>0</explosionRadius>
+      <secondaryDamage Inherit="False">
+        <li>
+          <def>Flame_Secondary</def>
+          <amount>3</amount>
+          <chance>1.0</chance>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+</Defs>

@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseLaserBulletTextured" Class="CombatExtended.Lasers.LaserBeamDefCE">
+    <defName>SEAFHD2_Projectile_LAS_13_Beam</defName>
+    <label>Trident beam</label>
+    <lifetime>8</lifetime>
+    <beamWidth>0.15</beamWidth>
+    <causefireChance>0</causefireChance>
+    <graphicData>
+      <color>(255,239,85)</color>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>CE_Laser</damageDef>
+      <damageAmountBase>4</damageAmountBase>
+      <armorPenetrationSharp>11</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>1000</speed>
+      <isInstant>true</isInstant>
+      <damageFalloff>false</damageFalloff>
+      <pelletCount>6</pelletCount>
+      <spreadMult>1</spreadMult>
+      <dropsCasings>false</dropsCasings>
+    </projectile>
+    <thingClass>SEAFHD2.CE.TridentBeamCE</thingClass>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SEAFHD2_Weapon_LAS_13_Gun</defName>
+    <label>LAS-13 Trident</label>
+    <description>A laser shotgun that emits six brief beams per discharge. Allow the sink to cool or carry spare Trident sinks for replacement after burnout.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Trident</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.35, 1.35)</drawSize>
+    </graphicData>
+    <uiIconScale>0.7407407407407407</uiIconScale>
+    <techLevel>Spacer</techLevel>
+    <tickerType>Never</tickerType>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False">
+      </weaponTags>
+    <tradeTags Inherit="False" />
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <Mass>4.0</Mass>
+      <Bulk>12</Bulk>
+      <RangedWeapon_Cooldown>0</RangedWeapon_Cooldown>
+      <SightsEfficiency>0.95</SightsEfficiency>
+      <ShotSpread>3.5</ShotSpread>
+      <SwayFactor>1.35</SwayFactor>
+    </statBases>
+    <costList>
+      <Plasteel>60</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <verbClass>SEAFHD2.CE.Verb_ThermalCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_LAS_13_Beam</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>30</range>
+        <burstShotCount>12</burstShotCount>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <recoilAmount>1.0</recoilAmount>
+        <interruptibleBurst>true</interruptibleBurst>
+        <useEquipmentStatValues>false</useEquipmentStatValues>
+        <soundCast>SEAFHD2_Shot_Trident</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <defaultCooldownTime>0</defaultCooldownTime>
+        <ejectsCasings>false</ejectsCasings>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="SEAFHD2.Core.CompProperties_ThermalWeapon">
+        <capacity>100</capacity>
+        <heatPerEvent>10</heatPerEvent>
+        <eventIntervalTicks>12</eventIntervalTicks>
+        <coolingPerSecond>15</coolingPerSecond>
+        <coolingDelayTicks>9</coolingDelayTicks>
+        <acquisitionTicks>36</acquisitionTicks>
+        <sinkSwapTicks>174</sinkSwapTicks>
+        <sinkDefName>SEAFHD2_Supply_LAS_13_Sink</sinkDefName>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <noSingleShot>true</noSingleShot>
+        <aimedBurstShotCount>-1</aimedBurstShotCount>
+        <aiUseBurstMode>false</aiUseBurstMode>
+        <aiAimMode>Snapshot</aiAimMode>
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_EnergyDischarge" />
+    </comps>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_ThermalSystems</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <tools>
+      <li Class="CombatExtended.ToolCE">
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      </li>
+    </tools>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.ThermalBarPlacement">
+        <center>(0.8095703125,0.47265625)</center>
+        <size>(0.146484375,0.01171875)</size>
+      </li>
+    </modExtensions>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>SEAFHD2_Supply_LAS_13_Sink</defName>
+    <label>Trident replacement sink</label>
+    <description>A complete spare LAS-13 heat sink. One successful replacement consumes one sink. Required even when CE ammunition is disabled.</description>
+    <graphicData>
+      <texPath>Things/Item/TridentSink</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>0.12</Mass>
+      <Bulk>0.2</Bulk>
+      <MarketValue>40</MarketValue>
+    </statBases>
+    <stackLimit>25</stackLimit>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <tradeTags Inherit="False" />
+  </ThingDef>
+  <RecipeDef>
+    <products>
+      <SEAFHD2_Supply_LAS_13_Sink>1</SEAFHD2_Supply_LAS_13_Sink>
+    </products>
+    <defName>MakeSEAFHD2_Supply_LAS_13_Sink</defName>
+    <label>make Trident replacement sink</label>
+    <description>Build one physical replacement heat sink for the LAS-13 Trident.</description>
+    <jobString>Making a Trident replacement sink.</jobString>
+    <workAmount>2400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <researchPrerequisite>SEAFHD2_ThermalSystems</researchPrerequisite>
+    <recipeUsers>
+      <li>TableMachining</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+</Defs>

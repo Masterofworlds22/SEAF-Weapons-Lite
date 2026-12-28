@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseMakeableGrenade">
+    <defName>SEAFHD2_Grenade_G_23_Thrown</defName>
+    <label>G-23 Stun</label>
+    <description>A reusable supply of stun grenades. Each briefly stuns nearby pawns and mechanoids without causing injuries.</description>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/G_23</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.4, 0.4)</drawSize>
+    </graphicData>
+    <uiIconScale>2.5</uiIconScale>
+    <soundInteract>Interact_Grenade</soundInteract>
+    <techLevel>Industrial</techLevel>
+    <stackLimit>1</stackLimit>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Mass>1</Mass>
+      <RangedWeapon_Cooldown>2.66</RangedWeapon_Cooldown>
+      <WorkToMake>12000</WorkToMake>
+    </statBases>
+    <costList>
+      <Steel>15</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <thingCategories>
+      <li>Grenades</li>
+    </thingCategories>
+    <verbs Inherit="False">
+      <li>
+        <label>throw G-23 Stun</label>
+        <verbClass>Verb_LaunchProjectile</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_G_23_Grenade</defaultProjectile>
+        <range>12.9</range>
+        <minRange>0</minRange>
+        <forcedMissRadius>1.9</forcedMissRadius>
+        <warmupTime>1.5</warmupTime>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>ThrowGrenade</soundCast>
+        <onlyManualCast>true</onlyManualCast>
+        <ai_AvoidFriendlyFireRadius>5</ai_AvoidFriendlyFireRadius>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseGrenadeProjectile">
+    <defName>SEAFHD2_Projectile_G_23_Grenade</defName>
+    <label>G-23 Stun projectile</label>
+    <thingClass>SEAFHD2.CE.Projectile_HandGrenade</thingClass>
+    <graphicData>
+      <texPath>Things/Weapons/G_23</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.46, 0.46)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>SEAFHD2_UniversalStun</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <explosionRadius>3</explosionRadius>
+      <explosionDelay>108</explosionDelay>
+      <explosionDamageFalloff>false</explosionDamageFalloff>
+      <soundExplode>SEAFHD2_B25_Payload_G_23</soundExplode>
+    </projectile>
+  </ThingDef>
+</Defs>

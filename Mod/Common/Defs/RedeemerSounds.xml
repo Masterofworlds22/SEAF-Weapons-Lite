@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_P_19</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/P_19/Shot_01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/P_19/Shot_02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/RemainingFive/P_19/Shot_03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>40~40</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

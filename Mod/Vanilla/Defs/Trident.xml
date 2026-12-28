@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <graphicData>
+      <color>(0,0,0,0)</color>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>SEAFHD2_EnergySharp</damageDef>
+      <damageAmountBase>4</damageAmountBase>
+      <armorPenetrationBase>0.22</armorPenetrationBase>
+      <speed>150</speed>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+    <recipeMaker IsNull="True" />
+    <tradeTags Inherit="False" />
+    <tradeability>None</tradeability>
+    <defName>SEAFHD2_Projectile_LAS_13_Beam</defName>
+    <label>Trident beam</label>
+    <thingClass>SEAFHD2.CE.TridentBeamCE</thingClass>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Normal</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+        <armorPenetration>0.2</armorPenetration>
+      </li>
+    </tools>
+    <description>A laser shotgun that emits six brief beams per discharge. The wielder pauses at high heat and resumes after the sink cools.</description>
+    <techLevel>Spacer</techLevel>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <Mass>4</Mass>
+      <RangedWeapon_Cooldown>0</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.9</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.5</AccuracyLong>
+    </statBases>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>SEAFHD2.CE.Verb_ThermalCE</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <defaultCooldownTime>0</defaultCooldownTime>
+        <minRange>0</minRange>
+        <warmupTime>0.6</warmupTime>
+        <range>30</range>
+        <burstShotCount>12</burstShotCount>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <defaultProjectile>SEAFHD2_Projectile_LAS_13_Beam</defaultProjectile>
+        <soundCast>SEAFHD2_Shot_Trident</soundCast>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <weaponTags Inherit="False" />
+    <defName>SEAFHD2_Weapon_LAS_13_Gun</defName>
+    <label>LAS-13 Trident</label>
+    <uiIconScale>0.7407407407407407</uiIconScale>
+    <graphicData>
+      <texPath>Things/Weapons/Trident</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.35, 1.35)</drawSize>
+    </graphicData>
+    <costList>
+      <Plasteel>60</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_ThermalSystems</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.ThermalBarPlacement">
+        <center>(0.8095703125,0.47265625)</center>
+        <size>(0.146484375,0.01171875)</size>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="SEAFHD2.Core.CompProperties_ThermalWeapon">
+        <capacity>100</capacity>
+        <heatPerEvent>10</heatPerEvent>
+        <eventIntervalTicks>12</eventIntervalTicks>
+        <coolingPerSecond>15</coolingPerSecond>
+        <coolingDelayTicks>9</coolingDelayTicks>
+        <acquisitionTicks>36</acquisitionTicks>
+        <sinkSwapTicks>174</sinkSwapTicks>
+        <sinkDefName IsNull="True" />
+      </li>
+      <li Class="SEAFHD2.CE.CompProperties_EnergyDischarge" />
+    </comps>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+</Defs>

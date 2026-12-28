@@ -1,0 +1,399 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_55x50_FMJ</defName>
+    <label>make SEAF 5.5x50 mm (FMJ) x500</label>
+    <description>Craft 500 SEAF 5.5x50 mm (FMJ) cartridges.</description>
+    <jobString>Making SEAF 5.5x50 mm (FMJ) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>1400.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_55x50_FMJ>500</SEAFHD2_Ammo_55x50_FMJ>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_55x50_AP</defName>
+    <label>make SEAF 5.5x50 mm (AP) x500</label>
+    <description>Craft 500 SEAF 5.5x50 mm (AP) cartridges.</description>
+    <jobString>Making SEAF 5.5x50 mm (AP) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>1680.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_55x50_AP>500</SEAFHD2_Ammo_55x50_AP>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_55x50_HP</defName>
+    <label>make SEAF 5.5x50 mm (HP) x500</label>
+    <description>Craft 500 SEAF 5.5x50 mm (HP) cartridges.</description>
+    <jobString>Making SEAF 5.5x50 mm (HP) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>1400.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_55x50_HP>500</SEAFHD2_Ammo_55x50_HP>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_55x50_FMJI</defName>
+    <label>make SEAF 5.5x50 mm (FMJ-I) x500</label>
+    <description>Craft 500 SEAF 5.5x50 mm (FMJ-I) cartridges.</description>
+    <jobString>Making SEAF 5.5x50 mm (FMJ-I) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>1760.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_55x50_FMJI>500</SEAFHD2_Ammo_55x50_FMJI>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_55x50_API</defName>
+    <label>make SEAF 5.5x50 mm (AP-I) x500</label>
+    <description>Craft 500 SEAF 5.5x50 mm (AP-I) cartridges.</description>
+    <jobString>Making SEAF 5.5x50 mm (AP-I) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>2200.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_55x50_API>500</SEAFHD2_Ammo_55x50_API>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_55x50_Subsonic</defName>
+    <label>make SEAF 5.5x50 mm (Subsonic) x500</label>
+    <description>Craft 500 SEAF 5.5x50 mm (Subsonic) cartridges.</description>
+    <jobString>Making SEAF 5.5x50 mm (Subsonic) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>1400.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_55x50_Subsonic>500</SEAFHD2_Ammo_55x50_Subsonic>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x20_FMJ</defName>
+    <label>make SEAF 9x20 mm (FMJ) x500</label>
+    <description>Craft 500 SEAF 9x20 mm (FMJ) cartridges.</description>
+    <jobString>Making SEAF 9x20 mm (FMJ) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>1400.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_9x20_FMJ>500</SEAFHD2_Ammo_9x20_FMJ>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x20_AP</defName>
+    <label>make SEAF 9x20 mm (AP) x500</label>
+    <description>Craft 500 SEAF 9x20 mm (AP) cartridges.</description>
+    <jobString>Making SEAF 9x20 mm (AP) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>1680.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_9x20_AP>500</SEAFHD2_Ammo_9x20_AP>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x20_HP</defName>
+    <label>make SEAF 9x20 mm (HP) x500</label>
+    <description>Craft 500 SEAF 9x20 mm (HP) cartridges.</description>
+    <jobString>Making SEAF 9x20 mm (HP) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>1400.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_9x20_HP>500</SEAFHD2_Ammo_9x20_HP>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x20_FMJI</defName>
+    <label>make SEAF 9x20 mm (FMJ-I) x500</label>
+    <description>Craft 500 SEAF 9x20 mm (FMJ-I) cartridges.</description>
+    <jobString>Making SEAF 9x20 mm (FMJ-I) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>1760.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_9x20_FMJI>500</SEAFHD2_Ammo_9x20_FMJI>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x20_API</defName>
+    <label>make SEAF 9x20 mm (AP-I) x500</label>
+    <description>Craft 500 SEAF 9x20 mm (AP-I) cartridges.</description>
+    <jobString>Making SEAF 9x20 mm (AP-I) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>2200.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_9x20_API>500</SEAFHD2_Ammo_9x20_API>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="GrenadeRecipeBase">
+    <defName>MakeSEAFHD2_Grenade_G_12_Thrown</defName>
+    <label>make G-12 High Explosive x5</label>
+    <description>Make five G-12 high explosive grenades.</description>
+    <jobString>Making G-12 High Explosive.</jobString>
+    <workAmount>5500</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products Inherit="False">
+      <SEAFHD2_Grenade_G_12_Thrown>5</SEAFHD2_Grenade_G_12_Thrown>
+    </products>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

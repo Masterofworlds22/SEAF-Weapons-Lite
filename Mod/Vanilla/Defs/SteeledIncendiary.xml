@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseMakeableGrenade">
+    <defName>SEAFHD2_Grenade_G_10_Thrown</defName>
+    <label>G-10 Incendiary</label>
+    <description>A reusable supply of incendiary grenades. Each spreads fire across the ground after a short delay.</description>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/G_10</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.4, 0.4)</drawSize>
+    </graphicData>
+    <uiIconScale>2.5</uiIconScale>
+    <soundInteract>Interact_Grenade</soundInteract>
+    <techLevel>Industrial</techLevel>
+    <stackLimit>1</stackLimit>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <smeltable>false</smeltable>
+    <statBases>
+      <Mass>1</Mass>
+      <RangedWeapon_Cooldown>2.66</RangedWeapon_Cooldown>
+      <WorkToMake>12000</WorkToMake>
+    </statBases>
+    <costList>
+      <Steel>15</Steel>
+      <Chemfuel>80</Chemfuel>
+    </costList>
+    <thingCategories>
+      <li>Grenades</li>
+    </thingCategories>
+    <verbs Inherit="False">
+      <li>
+        <label>throw G-10 Incendiary</label>
+        <verbClass>Verb_LaunchProjectile</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_G_10_Grenade</defaultProjectile>
+        <range>12.9</range>
+        <minRange>0</minRange>
+        <forcedMissRadius>1.9</forcedMissRadius>
+        <warmupTime>1.5</warmupTime>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>ThrowGrenade</soundCast>
+        <onlyManualCast>true</onlyManualCast>
+        <ai_AvoidFriendlyFireRadius>4.5</ai_AvoidFriendlyFireRadius>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseGrenadeProjectile">
+    <defName>SEAFHD2_Projectile_G_10_Grenade</defName>
+    <label>G-10 Incendiary projectile</label>
+    <thingClass>SEAFHD2.CE.Projectile_HandGrenade</thingClass>
+    <graphicData>
+      <texPath>Things/Weapons/G_10</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.46, 0.46)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Flame</damageDef>
+      <damageAmountBase>14</damageAmountBase>
+      <explosionRadius>2.5</explosionRadius>
+      <explosionDamageFalloff>true</explosionDamageFalloff>
+      <explosionDelay>120</explosionDelay>
+      <soundExplode>SEAFHD2_B26_Payload_G10_G13</soundExplode>
+      <explosionChanceToStartFire>1</explosionChanceToStartFire>
+      <preExplosionSpawnChance>1</preExplosionSpawnChance>
+      <preExplosionSpawnThingCount>1</preExplosionSpawnThingCount>
+      <preExplosionSpawnThingDef>Filth_Fuel</preExplosionSpawnThingDef>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+    </projectile>
+  </ThingDef>
+</Defs>

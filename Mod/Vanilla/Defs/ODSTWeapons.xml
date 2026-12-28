@@ -1,0 +1,294 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <soundInteract>Interact_Rifle</soundInteract>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_MA5C_Gun</defName>
+    <label>MA5C Assault Rifle</label>
+    <description>SEAF specialty weapon. An ODST assault rifle that fires three-round bursts.</description>
+    <uiIconScale>0.8</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/MA5C</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25, 1.25)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>48000</WorkToMake>
+      <Mass>3.8</Mass>
+      <RangedWeapon_Cooldown>1.75</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.73</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.50</AccuracyLong>
+    </statBases>
+    <costList>
+      <Steel>70</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+    </comps>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_8x60_FMJ</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>30.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <defaultCooldownTime>1.75</defaultCooldownTime>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <soundCast>SEAFHD2_Shot_MA5C</soundCast>
+        <soundCastTail IsNull="True" />
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_M6C_SOCOM_Gun</defName>
+    <label>M6C/SOCOM Pistol</label>
+    <description>SEAF specialty weapon. A suppressed ODST sidearm with a compact frame.</description>
+    <uiIconScale>1.25</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/M6C_SOCOM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.8, 0.8)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>24000</WorkToMake>
+      <Mass>1.3</Mass>
+      <RangedWeapon_Cooldown>0.75</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.50</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+    </statBases>
+    <costList>
+      <Steel>30</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+    </comps>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_12x25_FMJ</defaultProjectile>
+        <warmupTime>0.55</warmupTime>
+        <range>25.9</range>
+        <burstShotCount>1</burstShotCount>
+        <defaultCooldownTime>0.75</defaultCooldownTime>
+        <muzzleFlashScale>1</muzzleFlashScale>
+        <soundCast>SEAFHD2_Shot_M6C_SOCOM</soundCast>
+        <soundCastTail IsNull="True" />
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <soundInteract>SEAFHD2_ReceiverReload_M6C_SOCOM</soundInteract>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_M90A_Gun</defName>
+    <label>M90A Shotgun</label>
+    <description>SEAF specialty weapon. A heavy ODST pump shotgun.</description>
+    <uiIconScale>0.7692</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/M90A</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.3, 1.3)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>36000</WorkToMake>
+      <Mass>5.8</Mass>
+      <RangedWeapon_Cooldown>0.85</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.87</AccuracyShort>
+      <AccuracyMedium>0.77</AccuracyMedium>
+      <AccuracyLong>0.64</AccuracyLong>
+    </statBases>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+    </comps>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_8gauge_Buck</defaultProjectile>
+        <warmupTime>0.65</warmupTime>
+        <range>15.9</range>
+        <burstShotCount>1</burstShotCount>
+        <defaultCooldownTime>0.85</defaultCooldownTime>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <soundCast>SEAFHD2_Shot_M90A</soundCast>
+        <soundCastTail IsNull="True" />
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <soundInteract>SEAFHD2_ReceiverReload_M90A</soundInteract>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False">
+      <li>SEAFHD2_Specialty</li>
+    </tradeTags>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_M7S_Gun</defName>
+    <label>M7S SMG</label>
+    <description>SEAF specialty weapon. A suppressed ODST submachine gun that fires six-round bursts.</description>
+    <uiIconScale>0.9524</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Weapons/M7S</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.05, 1.05)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>38000</WorkToMake>
+      <Mass>2.8</Mass>
+      <RangedWeapon_Cooldown>1.65</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.35</AccuracyMedium>
+      <AccuracyLong>0.20</AccuracyLong>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <recipeMaker IsNull="True" />
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+    </comps>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_9x30_caseless_FMJ</defaultProjectile>
+        <warmupTime>0.7</warmupTime>
+        <range>22.9</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <defaultCooldownTime>1.65</defaultCooldownTime>
+        <muzzleFlashScale>1</muzzleFlashScale>
+        <soundCast>SEAFHD2_Shot_M7S</soundCast>
+        <soundCastTail IsNull="True" />
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <soundInteract>SEAFHD2_ReceiverReload_M7S</soundInteract>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SEAFHD2_Projectile_8gauge_Buck</defName>
+    <label>M90A blast</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Shotgun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>22</damageAmountBase>
+      <stoppingPower>3</stoppingPower>
+      <armorPenetrationBase>0.14</armorPenetrationBase>
+      <speed>55</speed>
+    </projectile>
+    <thingClass>Bullet</thingClass>
+    <recipeMaker IsNull="True" />
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SEAFHD2_Projectile_9x30_caseless_FMJ</defName>
+    <label>M7S bullet</label>
+    <thingClass>Bullet</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>7</damageAmountBase>
+      <armorPenetrationBase>0.14</armorPenetrationBase>
+      <speed>83</speed>
+    </projectile>
+    <tradeability>None</tradeability>
+    <tradeTags Inherit="False" />
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+</Defs>

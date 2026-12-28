@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName='SEAFHD2_Ammo_55x50_FMJ' or defName='SEAFHD2_Ammo_55x50_AP' or defName='SEAFHD2_Ammo_55x50_HP' or defName='SEAFHD2_Ammo_55x50_FMJI' or defName='SEAFHD2_Ammo_55x50_API' or defName='SEAFHD2_Ammo_55x50_Subsonic']/tradeTags</xpath>
+    <value>
+      <li>CE_AutoEnableCrafting</li>
+    </value>
+  </Operation>
+</Patch>

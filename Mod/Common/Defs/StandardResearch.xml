@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>SEAFHD2_FieldArmaments</defName>
+    <label>SEAF field armaments</label>
+    <description>Manufacture the Liberator, Peacemaker, Redeemer, Senator, Defender, Diligence and Punisher. Unlock G-12 High Explosive, G-6 Frag, G-16 Impact and G-3 Smoke grenades. Support weapons remain supply-only.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>Main</tab>
+    <researchViewX>12</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>PrecisionRifling</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>SEAFHD2_AdvancedFieldArmaments</defName>
+    <label>SEAF advanced field armaments</label>
+    <description>Manufacture the SG-225 Breaker, AR-23P Liberator Penetrator, R-63CS Diligence Counter Sniper, SG-8S Slugger, SG-225SP Breaker Spray &amp; Pray and JAR-5 Dominator. Unlock G-10 Incendiary and G-23 Stun grenades.</description>
+    <baseCost>1250</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>Main</tab>
+    <researchViewX>13</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>SEAFHD2_FieldArmaments</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>SEAFHD2_ThermalSystems</defName>
+    <label>SEAF thermal systems</label>
+    <description>Build the LAS-5 Scythe, LAS-16 Sickle, LAS-7 Dagger, LAS-13 Trident and PLAS-1 Scorcher at a fabrication bench.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>17</researchViewX>
+    <researchViewY>2.4</researchViewY>
+    <prerequisites>
+      <li>SEAFHD2_FieldArmaments</li>
+      <li>Fabrication</li>
+    </prerequisites>
+    <tab>Main</tab>
+  </ResearchProjectDef>
+</Defs>

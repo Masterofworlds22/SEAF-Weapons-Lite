@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SoundDef>
+    <defName>SEAFHD2_Swing_CQC_1</defName>
+    <context>MapOnly</context>
+    <maxVoices>2</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>0~30</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_03</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_04</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_05</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_06</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_07</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_08</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_09</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_01_10</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>1.24544966~1.24544966</pitchRange>
+        <distRange>0~30</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_02_01</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_02_02</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_02_03</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_02_04</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_02_05</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_02_06</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_02_07</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/FullExpansion/CQC_1/SwingGroup_02_08</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

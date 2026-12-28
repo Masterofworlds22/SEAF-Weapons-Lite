@@ -1,0 +1,242 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_15x100_jet_FMJ</defName>
+    <label>make SEAF 15x100 mm jet-assisted (FMJ) x500</label>
+    <description>Craft 500 SEAF 15x100 mm jet-assisted (FMJ) cartridges.</description>
+    <jobString>Making SEAF 15x100 mm jet-assisted (FMJ) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>36</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>3600.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_15x100_jet_FMJ>500</SEAFHD2_Ammo_15x100_jet_FMJ>
+    </products>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_15x100_jet_AP</defName>
+    <label>make SEAF 15x100 mm jet-assisted (AP) x500</label>
+    <description>Craft 500 SEAF 15x100 mm jet-assisted (AP) cartridges.</description>
+    <jobString>Making SEAF 15x100 mm jet-assisted (AP) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>36</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>4320.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_15x100_jet_AP>500</SEAFHD2_Ammo_15x100_jet_AP>
+    </products>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_15x100_jet_HP</defName>
+    <label>make SEAF 15x100 mm jet-assisted (HP) x500</label>
+    <description>Craft 500 SEAF 15x100 mm jet-assisted (HP) cartridges.</description>
+    <jobString>Making SEAF 15x100 mm jet-assisted (HP) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>36</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>3600.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_15x100_jet_HP>500</SEAFHD2_Ammo_15x100_jet_HP>
+    </products>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_15x100_jet_FMJI</defName>
+    <label>make SEAF 15x100 mm jet-assisted (FMJ-I) x500</label>
+    <description>Craft 500 SEAF 15x100 mm jet-assisted (FMJ-I) cartridges.</description>
+    <jobString>Making SEAF 15x100 mm jet-assisted (FMJ-I) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>36</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>4800.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_15x100_jet_FMJI>500</SEAFHD2_Ammo_15x100_jet_FMJI>
+    </products>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_15x100_jet_API</defName>
+    <label>make SEAF 15x100 mm jet-assisted (AP-I) x500</label>
+    <description>Craft 500 SEAF 15x100 mm jet-assisted (AP-I) cartridges.</description>
+    <jobString>Making SEAF 15x100 mm jet-assisted (AP-I) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>36</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>6000.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_15x100_jet_API>500</SEAFHD2_Ammo_15x100_jet_API>
+    </products>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_15x100_jet_APHE</defName>
+    <label>make SEAF 15x100 mm jet-assisted (AP-HE) x500</label>
+    <description>Craft 500 SEAF 15x100 mm jet-assisted (AP-HE) cartridges.</description>
+    <jobString>Making SEAF 15x100 mm jet-assisted (AP-HE) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>36</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>11</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>8000.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_15x100_jet_APHE>500</SEAFHD2_Ammo_15x100_jet_APHE>
+    </products>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_15x100_jet_HE</defName>
+    <label>make SEAF 15x100 mm jet-assisted (HE) x500</label>
+    <description>Craft 500 SEAF 15x100 mm jet-assisted (HE) cartridges.</description>
+    <jobString>Making SEAF 15x100 mm jet-assisted (HE) cartridges.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>36</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>11</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <workAmount>6800.0</workAmount>
+    <products>
+      <SEAFHD2_Ammo_15x100_jet_HE>500</SEAFHD2_Ammo_15x100_jet_HE>
+    </products>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+</Defs>

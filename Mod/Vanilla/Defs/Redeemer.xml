@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <tickerType>Normal</tickerType>
+    <generateCommonality>0</generateCommonality>
+    <weaponTags Inherit="False" />
+    <tradeTags Inherit="False" />
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>5</power>
+        <cooldownTime>1.7</cooldownTime>
+      </li>
+    </tools>
+    <defName>SEAFHD2_Weapon_P_19_Gun</defName>
+    <label>P-19 Redeemer</label>
+    <description>A compact SEAF machine pistol that fires rapid three-shot bursts.</description>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>1.5384615384615383</uiIconScale>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <graphicData>
+      <texPath>Things/Weapons/P_19</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.65, 0.65)</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>22800</WorkToMake>
+      <Mass>1.2</Mass>
+      <RangedWeapon_Cooldown>0.9</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.90</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.35</AccuracyMedium>
+      <AccuracyLong>0.15</AccuracyLong>
+    </statBases>
+    <costList>
+      <Steel>32</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <comps>
+      <li Class="SEAFHD2.CE.CompProperties_PilotGun" />
+    </comps>
+    <verbs Inherit="False">
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_9x20_FMJ</defaultProjectile>
+        <warmupTime>0.4</warmupTime>
+        <range>19.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.9</defaultCooldownTime>
+        <soundCast>SEAFHD2_Shot_P_19</soundCast>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+  </ThingDef>
+</Defs>

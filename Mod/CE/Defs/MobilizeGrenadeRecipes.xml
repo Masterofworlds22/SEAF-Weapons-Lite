@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="GrenadeRecipeBase">
+    <defName>MakeSEAFHD2_Grenade_G_6_Thrown</defName>
+    <label>make G-6 Frag x5</label>
+    <description>Make five G-6 Frag grenades.</description>
+    <jobString>Making G-6 Frag.</jobString>
+    <workAmount>5000</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products Inherit="False">
+      <SEAFHD2_Grenade_G_6_Thrown>5</SEAFHD2_Grenade_G_6_Thrown>
+    </products>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+  </RecipeDef>
+  <RecipeDef ParentName="GrenadeRecipeBase">
+    <defName>MakeSEAFHD2_Grenade_G_16_Thrown</defName>
+    <label>make G-16 Impact x5</label>
+    <description>Make five G-16 Impact grenades.</description>
+    <jobString>Making G-16 Impact.</jobString>
+    <workAmount>6500</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>5</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products Inherit="False">
+      <SEAFHD2_Grenade_G_16_Thrown>5</SEAFHD2_Grenade_G_16_Thrown>
+    </products>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+  </RecipeDef>
+  <RecipeDef ParentName="GrenadeRecipeBase">
+    <defName>MakeSEAFHD2_Grenade_G_3_Thrown</defName>
+    <label>make G-3 Smoke x5</label>
+    <description>Make five G-3 Smoke grenades.</description>
+    <jobString>Making G-3 Smoke.</jobString>
+    <workAmount>4200</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>3</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products Inherit="False">
+      <SEAFHD2_Grenade_G_3_Thrown>5</SEAFHD2_Grenade_G_3_Thrown>
+    </products>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

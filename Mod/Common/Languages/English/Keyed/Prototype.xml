@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SEAFHD2_Conserve>Conserve sinks</SEAFHD2_Conserve>
+  <SEAFHD2_Spend>Allow spending</SEAFHD2_Spend>
+  <SEAFHD2_ReplaceSink>Replace heat sink</SEAFHD2_ReplaceSink>
+  <SEAFHD2_NoSink>No replacement sink</SEAFHD2_NoSink>
+  <SEAFHD2_Burned>Burned sink</SEAFHD2_Burned>
+  <SEAFHD2_Cooling>Cooling</SEAFHD2_Cooling>
+</LanguageData>

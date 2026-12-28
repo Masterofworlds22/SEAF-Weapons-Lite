@@ -1,0 +1,32 @@
+# SEAF Weapons Lite changelog
+
+## 0.14.0 RC2 · RimWorld 1.7
+
+This source snapshot matches the second 0.14.0 test candidate. The in-game version is 0.14.0.
+
+- Restrict the optional Continuous firing mode to Combat Extended. The mode starts disabled and retains the selected sector for each weapon.
+- Keep the trigger and order controls on the MG-206, MG-43, M-105, AR-23, AR-23P, AR-23C, MA5C, SMG-37, M7S, P-19, SG-225, SG-225SP and LAS-16. The Sickle still obeys its thermal limit.
+- Preserve normal vanilla attacks. Loading an earlier test save clears a held trigger and its matching warmup, retires legacy orders and allows unrelated jobs and ordinary bursts to continue.
+- Retain the first candidate’s CE adapter, shared definitions and Core assembly. The vanilla adapter is the only changed player file since that candidate.
+
+## 0.14.0 first test candidate
+
+- Introduced the Continuous mode experiment on both backends with sector selection, target redirection and manual cease fire. RC2 supersedes this implementation for vanilla.
+
+## 0.13.1
+
+- Updated the LAS-98 Laser Cannon sustain mix and kept the loop active through missed display updates. Audio recordings are distributed separately from the source tree.
+
+## 0.13.0
+
+- Updated weapon presentation across the arsenal, including machine-gun heat, launcher exhaust, guided rocket trails and discarded tubes.
+- Updated the Combat Extended adapter for 17.8 and repaired serialization of expiring arc victim references.
+
+## 0.12 series
+
+- Added standard and experimental combat stims, then revised their crafting costs, market values and audio.
+- Updated the LAS-99 Quasar Cannon visuals, grenade arcs and muzzle registration.
+
+## 0.11.0
+
+- Separated the SEAF faction into its own companion and continued the weapons-only branch.

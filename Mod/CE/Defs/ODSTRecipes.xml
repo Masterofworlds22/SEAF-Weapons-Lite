@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x30_caseless_FMJ</defName>
+    <label>make SEAF 9×30 mm caseless FMJ x500</label>
+    <description>Make 500 rounds of SEAF 9×30 mm caseless FMJ ammunition for the M7S SMG.</description>
+    <jobString>Making SEAF 9×30 mm caseless FMJ.</jobString>
+    <workAmount>1400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <SEAFHD2_Ammo_9x30_caseless_FMJ>500</SEAFHD2_Ammo_9x30_caseless_FMJ>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x30_caseless_AP</defName>
+    <label>make SEAF 9×30 mm caseless AP x500</label>
+    <description>Make 500 rounds of SEAF 9×30 mm caseless AP ammunition for the M7S SMG.</description>
+    <jobString>Making SEAF 9×30 mm caseless AP.</jobString>
+    <workAmount>1680</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <SEAFHD2_Ammo_9x30_caseless_AP>500</SEAFHD2_Ammo_9x30_caseless_AP>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x30_caseless_HP</defName>
+    <label>make SEAF 9×30 mm caseless HP x500</label>
+    <description>Make 500 rounds of SEAF 9×30 mm caseless HP ammunition for the M7S SMG.</description>
+    <jobString>Making SEAF 9×30 mm caseless HP.</jobString>
+    <workAmount>1400</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <SEAFHD2_Ammo_9x30_caseless_HP>500</SEAFHD2_Ammo_9x30_caseless_HP>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x30_caseless_FMJI</defName>
+    <label>make SEAF 9×30 mm caseless FMJI x500</label>
+    <description>Make 500 rounds of SEAF 9×30 mm caseless FMJI ammunition for the M7S SMG.</description>
+    <jobString>Making SEAF 9×30 mm caseless FMJI.</jobString>
+    <workAmount>1680.0</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <SEAFHD2_Ammo_9x30_caseless_FMJI>500</SEAFHD2_Ammo_9x30_caseless_FMJI>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeSEAFHD2_Ammo_9x30_caseless_API</defName>
+    <label>make SEAF 9×30 mm caseless API x500</label>
+    <description>Make 500 rounds of SEAF 9×30 mm caseless API ammunition for the M7S SMG.</description>
+    <jobString>Making SEAF 9×30 mm caseless API.</jobString>
+    <workAmount>2100</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>14</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <SEAFHD2_Ammo_9x30_caseless_API>500</SEAFHD2_Ammo_9x30_caseless_API>
+    </products>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+  </RecipeDef>
+</Defs>

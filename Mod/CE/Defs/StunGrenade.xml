@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="BaseGrenadeEquipment">
+    <defName>SEAFHD2_Grenade_G_23_Thrown</defName>
+    <label>G-23 Stun</label>
+    <description>A single-use grenade that briefly stuns nearby pawns and mechanoids without causing injuries.</description>
+    <graphicData>
+      <texPath>Things/Weapons/G_23</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.4, 0.4)</drawSize>
+    </graphicData>
+    <uiIconScale>2.5</uiIconScale>
+    <soundInteract>Interact_Grenade</soundInteract>
+    <techLevel>Industrial</techLevel>
+    <stackLimit>50</stackLimit>
+    <generateCommonality>0</generateCommonality>
+    <detonateProjectile>SEAFHD2_Projectile_G_23_Grenade</detonateProjectile>
+    <smeltable>false</smeltable>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <statBases>
+      <Mass>0.4</Mass>
+      <Bulk>0.87</Bulk>
+      <SightsEfficiency>1</SightsEfficiency>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+      <MarketValue>20</MarketValue>
+    </statBases>
+    <thingCategories Inherit="False">
+      <li>Grenades</li>
+    </thingCategories>
+    <weaponTags Inherit="False">
+      <li>CE_OneHandedWeapon</li>
+    </weaponTags>
+    <tradeTags Inherit="False" />
+    <verbs Inherit="False">
+      <li Class="CombatExtended.VerbPropertiesCE">
+        <label>throw G-23 Stun</label>
+        <verbClass>CombatExtended.Verb_ShootCEOneUse</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SEAFHD2_Projectile_G_23_Grenade</defaultProjectile>
+        <range>14</range>
+        <warmupTime>0.8</warmupTime>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>ThrowGrenade</soundCast>
+        <onlyManualCast>true</onlyManualCast>
+        <ignorePartialLoSBlocker>true</ignorePartialLoSBlocker>
+        <ai_AvoidFriendlyFireRadius>5</ai_AvoidFriendlyFireRadius>
+        <recoilAmount>0</recoilAmount>
+        <defaultCooldownTime>1</defaultCooldownTime>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <minRange>0</minRange>
+      </li>
+    </verbs>
+    <tradeability>None</tradeability>
+    <generateAllowChance>0</generateAllowChance>
+    <spawnAsSiegeAmmo>false</spawnAsSiegeAmmo>
+    <recipeMaker IsNull="True" />
+  </ThingDef>
+  <ThingDef ParentName="BaseGrenadeProjectile">
+    <defName>SEAFHD2_Projectile_G_23_Grenade</defName>
+    <label>G-23 Stun projectile</label>
+    <thingClass>SEAFHD2.CE.Projectile_HandGrenade</thingClass>
+    <graphicData>
+      <texPath>Things/Weapons/G_23</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.46, 0.46)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE" Inherit="False">
+      <damageDef>SEAFHD2_UniversalStun</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <explosionRadius>3</explosionRadius>
+      <explosionDamageFalloff>false</explosionDamageFalloff>
+      <explosionDelay>108</explosionDelay>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>12</speed>
+      <dropsCasings>true</dropsCasings>
+      <casingMoteDefname>Fleck_GrenadePin</casingMoteDefname>
+      <casingFilthDefname>Filth_GrenadeAmmoCasings</casingFilthDefname>
+      <applyDamageToExplosionCellsNeighbors>false</applyDamageToExplosionCellsNeighbors>
+      <soundExplode>SEAFHD2_B25_Payload_G_23</soundExplode>
+      <suppressionFactor>2</suppressionFactor>
+      <dangerFactor>1</dangerFactor>
+      <airborneSuppressionFactor>0.25</airborneSuppressionFactor>
+      <ballisticCoefficient>2~2</ballisticCoefficient>
+      <mass>400~400</mass>
+      <diameter>64~64</diameter>
+    </projectile>
+    <comps Inherit="False" />
+  </ThingDef>
+  <RecipeDef ParentName="GrenadeRecipeBase">
+    <defName>MakeSEAFHD2_Grenade_G_23_Thrown</defName>
+    <label>make G-23 Stun x5</label>
+    <description>Make five G-23 stun grenades.</description>
+    <jobString>Making G-23 Stun.</jobString>
+    <workAmount>7000</workAmount>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>5</Crafting>
+    </skillRequirements>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter Inherit="False">
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products Inherit="False">
+      <SEAFHD2_Grenade_G_23_Thrown>5</SEAFHD2_Grenade_G_23_Thrown>
+    </products>
+    <recipeUsers Inherit="False">
+      <li>AmmoBench</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

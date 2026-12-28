@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <DamageDef ParentName="Bullet">
+    <defName>SEAFHD2_ConcussiveInjury</defName>
+    <label>concussive impact</label>
+    <workerClass>SEAFHD2.CE.DamageWorker_ConvertedImpact</workerClass>
+    <modExtensions>
+      <li Class="SEAFHD2.CE.ConvertedControlExtension">
+        <buildupStun>false</buildupStun>
+        <staggerTicks>45</staggerTicks>
+      </li>
+    </modExtensions>
+  </DamageDef>
+</Defs>

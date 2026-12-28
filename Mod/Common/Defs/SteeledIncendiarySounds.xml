@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SoundDef>
+    <defName>SEAFHD2_B26_Payload_G10_G13</defName>
+    <context>MapOnly</context>
+    <sustain>false</sustain>
+    <maxVoices>4</maxVoices>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_194559360/Media_393936843</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_194559360/Media_903275502</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_194559360/Media_799858032</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_194559360/Media_198569724</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_470256627/Media_611566968</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_470256627/Media_451828026</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_470256627/Media_589862330</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_470256627/Media_289413739</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_155437702/Media_159472020</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_155437702/Media_1031715262</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_155437702/Media_273012516</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_155437702/Media_963459305</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_462793035/Media_39654034</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_462793035/Media_811665568</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_462793035/Media_646427188</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_462793035/Media_86385067</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_453003670/Media_918227816</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_453003670/Media_20327436</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_453003670/Media_798381099</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_453003670/Media_770918875</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_458794915/Media_686903262</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_458794915/Media_749632718</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_458794915/Media_920314655</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_458794915/Media_649141158</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_199276162/Media_705558144</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_199276162/Media_936914902</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_199276162/Media_457953276</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_199276162/Media_1018671315</clipPath>
+          </li>
+        </grains>
+      </li>
+      <li>
+        <sustainLoop>false</sustainLoop>
+        <volumeRange>100~100</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <startDelayRange>0~0</startDelayRange>
+        <distRange>0~38</distRange>
+        <repeatMode>Any</repeatMode>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_750875743/Media_187987350</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_750875743/Media_359777741</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_750875743/Media_1042910937</clipPath>
+          </li>
+          <li Class="AudioGrain_Clip">
+            <clipPath>SEAFHD2/B26/Finite/G10_G13/Group_750875743/Media_42842234</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

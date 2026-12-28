@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_SG_8P</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/SG_8P_Shot/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/SG_8P_Shot/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/SG_8P_Shot/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+  <SoundDef>
+    <defName>SEAFHD2_Shot_ARC_12</defName>
+    <context>MapOnly</context>
+    <maxVoices>16</maxVoices>
+    <maxSimultaneous>6</maxSimultaneous>
+    <priorityMode>PrioritizeNewest</priorityMode>
+    <sustain>false</sustain>
+    <subSounds>
+      <li>
+        <onCamera>false</onCamera>
+        <grains>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/ARC_12_Shot/01</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/ARC_12_Shot/02</clipPath>
+          </li>
+          <li Class="Verse.Sound.AudioGrain_Clip">
+            <clipPath>SEAFHD2/Expanded/ARC_12_Shot/03</clipPath>
+          </li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>1~1</pitchRange>
+        <distRange>12~70</distRange>
+        <sustainLoop>false</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_9x70_FMJ</defName>
+    <label>make SEAF 9×70 mm FMJ x200</label>
+    <description>Manufacture SEAF 9×70 mm FMJ using a native CE production baseline.</description>
+    <jobString>Making SEAF 9×70 mm FMJ.</jobString>
+    <products>
+      <SEAFHD2_Ammo_9x70_FMJ>200</SEAFHD2_Ammo_9x70_FMJ>
+    </products>
+    <workAmount>2000.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_9x70_AP</defName>
+    <label>make SEAF 9×70 mm AP x200</label>
+    <description>Manufacture SEAF 9×70 mm AP using a native CE production baseline.</description>
+    <jobString>Making SEAF 9×70 mm AP.</jobString>
+    <products>
+      <SEAFHD2_Ammo_9x70_AP>200</SEAFHD2_Ammo_9x70_AP>
+    </products>
+    <workAmount>2400.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_9x70_HP</defName>
+    <label>make SEAF 9×70 mm HP x200</label>
+    <description>Manufacture SEAF 9×70 mm HP using a native CE production baseline.</description>
+    <jobString>Making SEAF 9×70 mm HP.</jobString>
+    <products>
+      <SEAFHD2_Ammo_9x70_HP>200</SEAFHD2_Ammo_9x70_HP>
+    </products>
+    <workAmount>2000.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_9x70_FMJI</defName>
+    <label>make SEAF 9×70 mm FMJ-I x200</label>
+    <description>Manufacture SEAF 9×70 mm FMJ-I using a native CE production baseline.</description>
+    <jobString>Making SEAF 9×70 mm FMJ-I.</jobString>
+    <products>
+      <SEAFHD2_Ammo_9x70_FMJI>200</SEAFHD2_Ammo_9x70_FMJI>
+    </products>
+    <workAmount>2240.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_9x70_API</defName>
+    <label>make SEAF 9×70 mm AP-I x200</label>
+    <description>Manufacture SEAF 9×70 mm AP-I using a native CE production baseline.</description>
+    <jobString>Making SEAF 9×70 mm AP-I.</jobString>
+    <products>
+      <SEAFHD2_Ammo_9x70_API>200</SEAFHD2_Ammo_9x70_API>
+    </products>
+    <workAmount>2800.0</workAmount>
+    <researchPrerequisite>SEAFHD2_FieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+</Defs>

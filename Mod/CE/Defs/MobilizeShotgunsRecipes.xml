@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>22</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defName>MakeSEAFHD2_Ammo_12Gauge_Flechette</defName>
+    <label>make 12 gauge Flechette x200</label>
+    <description>Make 200 flechette shells for the SEAF Breaker and Breaker Spray &amp; Pray.</description>
+    <jobString>Making 12 gauge Flechette.</jobString>
+    <products>
+      <SEAFHD2_Ammo_12Gauge_Flechette>200</SEAFHD2_Ammo_12Gauge_Flechette>
+    </products>
+    <workAmount>2200.0</workAmount>
+    <researchPrerequisite>SEAFHD2_AdvancedFieldArmaments</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+</Defs>
