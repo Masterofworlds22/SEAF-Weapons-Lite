@@ -1,16 +1,18 @@
 # SEAF Weapons Lite
 
-**RimWorld 1.7 · 0.14.0 RC4 · Vanilla and Combat Extended**
+**RimWorld 1.7 · 0.14.0 RC5 · Vanilla and Combat Extended**
 
 [SEAF Weapons Lite](https://github.com/Masterofworlds22/SEAF-Weapons-Lite) by **Masterofworlds22** brings Helldivers equipment to RimWorld. Research and manufacture infantry weapons, manage laser heat, guide a Commando salvo or plant the One True Flag. The same mod selects a combat backend at load time.
 
 **Source checkout only.** This repository builds the shared library and both combat adapters. The textures and sound recordings needed to play are excluded. Keep this checkout and its build output outside the active Mods folder.
 
-RC4 adds the LAS-13 Trident’s trigger to the 46 weapon textures introduced in RC3. The [barrel renderer](Source/Waylith0140/Both/VentedBarrel.cs) fits the MG-43, M-105 and MG-206 heat overlays to the artwork on both backends. The player package supplies the matching artwork.
+RC5 adds an optional [Cinematic Combat Effects handoff](Source/Waylith0140/Both/CinematicBlasts.cs) for conventional ground explosions. A compatible provider can accept the actual detonation once and present its burst and eligible ground marks. If the provider is missing, incompatible or declines, RimWorld or Combat Extended shows its normal explosion. An error in the provider disables the handoff for the rest of the session.
 
-## Workshop build 0.14.0-rc4
+The Quasar, Scorcher and Punisher Plasma keep their own impact effects. Intercepted projectiles, expired time fuses, proximity bursts and CE shells that request an existing blast mark stay out of the handoff. Both adapters retain RC4's 46 weapon sprites, including the Trident trigger, and the fitted [barrel heat overlays](Source/Waylith0140/Both/VentedBarrel.cs) for the MG-43, M-105 and MG-206.
 
-The public build uses `mow.seafweapons.lite` for CE specialty supplies and vanilla cooling. Core, gameplay definitions and the RC4 weapon art are unchanged. Distribute the root license and third-party notices with this build.
+## Workshop-ID candidate 0.14.0-rc5
+
+The Workshop variant uses `mow.seafweapons.lite` for CE specialty supplies and vanilla cooling. Both variants share Core, gameplay definitions and the RC4 weapon art. Include the root license and third-party notices when distributing this variant.
 
 After configuring the build environment below, run `python Workshop/build.py ../workshop-overlay` to compile both backends in a temporary copy. Apply the files from that new folder to a clean copy of the pinned player package. The default build still reproduces the original developer package.
 
@@ -33,7 +35,8 @@ With **vanilla combat**, conventional guns use normal RimWorld ammunition rules.
 - RimWorld 1.7 and [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) are required. Load Harmony before Lite.
 - [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044) is optional. Load it before Lite when enabled. [LoadFolders.xml](Mod/LoadFolders.xml) selects Common plus exactly one adapter. Keep the same backend for an ongoing save.
 - [Super Destroyer](https://github.com/Masterofworlds22/Super-Destroyer) handles orbital delivery. SEAF Faction handles settlements and traders. Both are separate companions. For an older save with SEAF settlements, enable the faction companion before loading.
-- The package ID is `seaf.helldivers2.lite`. The full SEAF arsenal shares definition names. Enable only one of those two packs.
+- Cinematic Combat Effects is optional. Load it after Lite for conventional explosion effects. The handoff looks for `FieldEffects.ExplosionsV1.TryPresent(Verse.Explosion)` in the active `mow.fieldeffects` package.
+- The local package ID is `seaf.helldivers2.lite`. Choose only one Lite variant and keep that ID when loading an existing save. The full SEAF arsenal shares definition names and must remain separate.
 
 ## Build from source
 

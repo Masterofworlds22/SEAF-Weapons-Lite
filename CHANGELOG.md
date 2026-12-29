@@ -1,5 +1,12 @@
 # SEAF Weapons Lite changelog
 
+## 0.14.0 RC5 · RimWorld 1.7
+
+- Added optional Cinematic Combat Effects support to the vanilla and CE adapters for both Lite package IDs. Confirmed conventional detonations can hand off their presentation once. Without support, standard RimWorld or CE explosion visuals remain visible.
+- Excluded shield contacts, high and proximity bursts, expired time fuses and CE GR-8 HE's native blast mark from the handoff. Smoke, stun, EMP and incendiary cues keep their existing handlers.
+- Kept the Quasar, Scorcher and Punisher Plasma effects in Lite. The shared library, all runtime XML, textures and sounds are unchanged within each package variant.
+- Retained in-game version 0.14.0 and the existing save identities. The RC5 manifests identify the exact local and Workshop-ID archives.
+
 ## 0.14.0-rc4 Workshop packaging
 
 - Added the Workshop package ID, author credit, concise description, icon and preview. Both adapters now use the public ID.

@@ -184,7 +184,13 @@ namespace SEAFHD2.CE
         }
     }
 
-    public sealed class Projectile_ProximityFlakCE : Projectile_BoundedOrdnanceCE { }
+    public sealed class Projectile_ProximityFlakCE : Projectile_BoundedOrdnanceCE
+    {
+        // Only true between the successful scan and the ensuing synchronous
+        // detonation. A normal collision goes through base.Tick before the scan.
+        internal bool ProximityBurst { get; private set; }
+        protected override bool ShouldTrigger() => ProximityBurst = base.ShouldTrigger();
+    }
 
     /// <summary>Stateless finite metadata for powered zero-gravity ordnance.</summary>
     public sealed class FullOrdnanceTrajectoryWorker : BallisticsTrajectoryWorker

@@ -21,7 +21,6 @@ namespace SEAFHD2.CE
         {
             internal Thing round;
             internal Map map;
-            internal Vector3 origin;
 #if LITE_CE
             internal IntVec3 cell;
             internal bool direct;
@@ -29,8 +28,8 @@ namespace SEAFHD2.CE
         }
 
         [ThreadStatic] private static Shot active;
-        private static readonly ConditionalWeakTable<Explosion, object> rendered = new();
-        private static readonly object marker = new(), utility = new();
+        private static readonly ConditionalWeakTable<Explosion, object> utilities = new();
+        private static readonly object utility = new();
 
         private static bool Matches(ThingDef round, ThingDef gun) => round?.defName switch
         {
@@ -52,7 +51,31 @@ namespace SEAFHD2.CE
         };
 
 #if LITE_CE
-        private static readonly System.Reflection.FieldInfo fuseClock = AccessTools.Field(typeof(ProjectileCE_Bursting), "ticksToBurst");
+        // CE can detonate an intercepted round through the same Impact(null)
+        // as a ground contact, even at knee height. Only remember Lite payloads.
+        private static void RecordIntercept(ProjectileCE p)
+        {
+            if (p is Projectile_HandGrenade || Matches(p.def, p.equipmentDef) ||
+                p.equipmentDef?.defName is Ordnance.GL or PilotGun.GR)
+                CinematicBlasts.Intercepted(p);
+        }
+
+        [HarmonyPatch(typeof(ProjectileCE), "CheckIntercept")]
+        private static class ShieldContact
+        {
+            private static void Postfix(ProjectileCE __instance, bool __result)
+            {
+                if (__result) RecordIntercept(__instance);
+            }
+        }
+
+        // The radius overload delegates here. Some interceptors bypass CheckIntercept.
+        [HarmonyPatch(typeof(ProjectileCE), nameof(ProjectileCE.InterceptProjectile),
+            new[] { typeof(object), typeof(Vector3), typeof(bool) })]
+        private static class ShieldRedirect
+        {
+            private static void Prefix(ProjectileCE __instance) => RecordIntercept(__instance);
+        }
 
         // These CE loads call the explosion API directly. Keep the
         // native instigator, weapon, map and exact projectile pairing.
@@ -63,17 +86,21 @@ namespace SEAFHD2.CE
             {
                 __state=active;
                 var p=__instance;
-                if(p is Projectile_HandGrenade)
+                if (p.traitExplosion is { radius: > 0f })
                 {
-                    active = p.traitExplosion is { radius: >0f } ? null :
-                        new Shot { round=p, map=p.Map, direct=true };
+                    active = null;
+                    return;
+                }
+                if (p is Projectile_HandGrenade)
+                {
+                    active = new Shot { round=p, map=p.Map, direct=true };
                     return;
                 }
                 active = (p.equipmentDef?.defName==Ordnance.GL && Ordnance.Direct(p.def.defName)) ||
                     p.equipmentDef?.defName==PilotGun.GR &&
                     p.def.defName is "SEAFHD2_Projectile_85mm_recoilless_HE" or
                         "SEAFHD2_Projectile_85mm_recoilless_Frag" or "SEAFHD2_Projectile_85mm_recoilless_TFuzed"
-                    ? new Shot { round=p, map=p.Map, direct=true, origin=new Vector3(p.origin.x,0,p.origin.y) }
+                    ? new Shot { round=p, map=p.Map, direct=true }
                     : null;
             }
             private static void Finalizer(Shot __state) => active=__state;
@@ -83,6 +110,17 @@ namespace SEAFHD2.CE
         // comp. Trait explosions and ammo cook-offs are outside this scope.
         [HarmonyPatch(typeof(CompExplosiveCE), nameof(CompExplosiveCE.Explode))]
 #else
+        // A shield forces an immediate Explode, including for timed throws.
+        [HarmonyPatch(typeof(Projectile_Explosive), "Impact")]
+        private static class ThrownShield
+        {
+            private static void Prefix(Projectile_Explosive __instance, bool blockedByShield)
+            {
+                if (blockedByShield && __instance is Projectile_HandGrenade)
+                    CinematicBlasts.Intercepted(__instance);
+            }
+        }
+
         // Delayed throws land in Impact and call Explode on a later tick.
         // Vanilla destroys the projectile before starting the explosion.
         [HarmonyPatch(typeof(Projectile_Explosive), "Explode")]
@@ -105,15 +143,15 @@ namespace SEAFHD2.CE
             {
                 __state = active;
                 active = __instance.parent is ProjectileCE p && p == instigator && Matches(p.def, p.equipmentDef)
-                    ? new Shot { round = p, map = map, origin = new Vector3(p.origin.x, 0, p.origin.y), cell = pos.ToIntVec3() }
+                    ? new Shot { round = p, map = map, cell = pos.ToIntVec3() }
                     : null;
             }
 #else
-            private static void Prefix(Projectile_BallisticExplosive __instance, Vector3 ___origin, out Shot __state)
+            private static void Prefix(Projectile_BallisticExplosive __instance, bool blockedByShield, out Shot __state)
             {
                 __state = active;
-                active = Matches(__instance.def, __instance.EquipmentDef)
-                    ? new Shot { round = __instance, map = __instance.Map, origin = ___origin }
+                active = !blockedByShield && Matches(__instance.def, __instance.EquipmentDef)
+                    ? new Shot { round = __instance, map = __instance.Map }
                     : null;
             }
 #endif
@@ -125,7 +163,7 @@ namespace SEAFHD2.CE
             Shot shot = active;
             if (shot == null || !__runOriginal || !explosion.doVisualEffects || explosion.projectile != shot.round.def
                 || !explosion.Spawned || explosion.Map != shot.map
-                || rendered.TryGetValue(explosion, out _)) return;
+                || explosion.damType == null || utilities.TryGetValue(explosion, out _)) return;
 #if LITE_CE
             // MergeWith can replace the instigator. Only the surviving explosion
             // reaches ExplosionStart, at its actual cell and final radius.
@@ -137,43 +175,37 @@ namespace SEAFHD2.CE
             }
             else if (ce.Position != shot.cell || ce.weapon != null) return;
             bool elevated = ce.height >= CollisionVertical.WallCollisionHeight;
-            if (shot.round.def.defName==Ordnance.Timed && shot.round is ProjectileCE_Bursting timed &&
-                fuseClock?.GetValue(timed) is int ticks)
-                elevated = ticks==0 && ce.height>.05f;
 #else
             var p = (Projectile)shot.round;
             if (explosion.weapon != p.EquipmentDef || explosion.instigator != p.Launcher) return;
             const bool elevated = false;
 #endif
-            if(shot.round is Projectile_HandGrenade)
-            {
-                active=null;
-                try
-                {
-                    if(__1?.Count>0 && HandBurst.Queue(explosion,shot.round.thingIDNumber,elevated))
-                        rendered.Add(explosion,explosion.damType==DamageDefOf.Bomb ? marker : utility);
-                }
-                catch(Exception error) { PilotFx.Warn(error); }
-                return;
-            }
-            bool emp=shot.round.def.defName==Ordnance.Pulse && explosion.damType?.defName=="EMP";
-            bool smoke=shot.round.def.defName==Ordnance.Screen && explosion.damType?.defName=="Smoke";
-            if(shot.round.def.defName is Ordnance.Pulse or Ordnance.Screen ? !(emp || smoke) :
-               explosion.damType!=DamageDefOf.Bomb) return;
+            bool hand = shot.round is Projectile_HandGrenade;
+            string round = shot.round.def.defName;
+            bool emp = round == Ordnance.Pulse && explosion.damType.defName == "EMP";
+            bool smoke = round == Ordnance.Screen && explosion.damType.defName == "Smoke";
+            if ((round is Ordnance.Pulse or Ordnance.Screen) && !emp && !smoke) return;
+            if (!hand && !emp && !smoke && explosion.damType != DamageDefOf.Bomb &&
+                explosion.damType.defName != "BombSuper") return;
             active = null;
-            Vector3 center = explosion.Position.ToVector3Shifted().Yto0();
-            Vector3 direction = (center - shot.origin).Yto0().normalized;
             try
             {
-                if(emp || smoke)
+                if (hand)
                 {
-                    // Utility payloads keep every native visual, damage event and gas cell.
-                    PilotFx.Discharge(shot.map,center,shot.round.thingIDNumber,
-                        emp ? PilotEvent.EMP : PilotEvent.SmokeShell,explosion.radius);
-                    return;
+                    if (__1?.Count > 0 && HandBurst.Queue(explosion, shot.round, elevated))
+                        utilities.Add(explosion, utility);
                 }
-                if (PilotFx.Blast(shot.map, center, direction, shot.round.def, shot.round.thingIDNumber, explosion.radius, elevated))
-                    rendered.Add(explosion, marker);
+                else if (emp || smoke)
+                {
+                    PilotFx.Discharge(shot.map, explosion.Position.ToVector3Shifted().Yto0(),
+                        shot.round.thingIDNumber, emp ? PilotEvent.EMP : PilotEvent.SmokeShell, explosion.radius);
+                }
+                else if (__1?.Count > 0)
+                {
+                    // On success CCE owns the burst and tint. On decline the native
+                    // fleck stays visible. Neither path should queue a Lite overlay.
+                    CinematicBlasts.TryPresent(explosion, shot.round);
+                }
             }
             catch (Exception error)
             {
@@ -189,9 +221,8 @@ namespace SEAFHD2.CE
         {
             private static Color Tint(Color native, Explosion explosion)
             {
-                if(!rendered.TryGetValue(explosion,out var style))return native;
+                if(!utilities.TryGetValue(explosion,out _))return native;
                 string fleck=explosion.damType.explosionCellFleck?.defName;
-                if(style==marker)return fleck=="BlastDry" ? Color.clear : native;
                 // These two large cell sprites hide the canister and ignition.
                 // Keep the native smoke grid, fire, ambient dust and all calls.
                 return (explosion.damType.defName,fleck) switch

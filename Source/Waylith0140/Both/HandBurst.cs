@@ -1,4 +1,3 @@
-using RimWorld;
 using Verse;
 
 namespace SEAFHD2.CE
@@ -9,7 +8,8 @@ namespace SEAFHD2.CE
     internal static class HandBurst
     {
         private const string Item="SEAFHD2_Grenade_G_", Round="SEAFHD2_Projectile_G_";
-        internal static bool Queue(Explosion e,int seed,bool high)
+        // Return true only for a utility cue owned by Lite.
+        internal static bool Queue(Explosion e, Thing shot, bool high)
         {
             if(e.affectedAngle.HasValue || e.excludeRadius>0 || e.overrideCells!=null ||
                 e.radius<=0 || !QuasarPresentation.Finite(e.radius) || e.damType==null ||
@@ -21,11 +21,10 @@ namespace SEAFHD2.CE
             switch(e.projectile.defName,e.weapon?.defName,e.damType.defName)
             {
                 case (Round+"6_Grenade",Item+"6_Thrown","Bomb"):
-                    kind=PilotEvent.Frag; ticks=31; break;
                 case (Round+"12_Grenade",Item+"12_Thrown","Bomb"):
-                    kind=PilotEvent.HighExplosive; ticks=42; break;
                 case (Round+"16_Grenade",Item+"16_Thrown","Bomb"):
-                    kind=PilotEvent.ImpactGrenade; ticks=24; break;
+                    CinematicBlasts.TryPresent(e, shot);
+                    return false;
 #if LITE_CE
                 case (Round+"10_Grenade",Item+"10_Thrown","PrometheumFlame"):
 #else
@@ -40,7 +39,7 @@ namespace SEAFHD2.CE
             }
             var fx=e.Map.GetComponent<PilotFx>();
             if(fx==null)return false;
-            fx.ThrowBurst(kind,center,seed,e.radius,ticks,high,e.damType==DamageDefOf.Bomb);
+            fx.ThrowBurst(kind,center,shot.thingIDNumber,e.radius,ticks,high,false);
             return true;
         }
     }
