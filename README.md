@@ -8,6 +8,14 @@
 
 RC4 adds the LAS-13 Trident’s trigger to the 46 weapon textures introduced in RC3. The [barrel renderer](Source/Waylith0140/Both/VentedBarrel.cs) fits the MG-43, M-105 and MG-206 heat overlays to the artwork on both backends. The player package supplies the matching artwork.
 
+## Workshop build 0.14.0-rc4
+
+The public build uses `mow.seafweapons.lite` for CE specialty supplies and vanilla cooling. Core, gameplay definitions and the RC4 weapon art are unchanged. Distribute the root license and third-party notices with this build.
+
+After configuring the build environment below, run `python Workshop/build.py ../workshop-overlay` to compile both backends in a temporary copy. Apply the files from that new folder to a clean copy of the pinned player package. The default build still reproduces the original developer package.
+
+[Workshop inputs and hashes](Workshop/manifest.json) identify the player ZIP and the changed files, including the external native icon and preview. The artwork is distributed separately.
+
 ## Equipment
 
 Both backends define **39 firearms, six grenades, the CQC-1 One True Flag and two combat stims**. Eighteen guns and all six grenade types are craftable. The eight specialty guns and fourteen support items, including the Flag, have no production recipes.

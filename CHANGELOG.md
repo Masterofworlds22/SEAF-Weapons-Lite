@@ -1,5 +1,9 @@
 # SEAF Weapons Lite changelog
 
+## 0.14.0-rc4 Workshop packaging
+
+- Added the Workshop package ID, author credit, concise description, icon and preview. Both adapters now use the public ID.
+
 ## 0.14.0 RC4 · RimWorld 1.7
 
 - Added a curved metal trigger inside the LAS-13 Trident’s existing lever guard. The SG-225 Breaker, every other texture, all XML, sounds and assemblies remain byte-identical to RC3.

@@ -1,0 +1,44 @@
+{
+  "files": {
+    "About/About.xml": "182499e6ee73d7cb26f827704b2fa718acf7ca52bfabe9483f5e1dc7142b8bca",
+    "About/ModIcon.png": "9488a9338f40d4615dd20ca9903a111d40f2c515376445acc3b9514dcc6ac0f7",
+    "About/Preview.png": "97a63a95ad09236d6f3820c0ce301cc7a9db505523a9a9230ed135988155b222",
+    "CE/Assemblies/SEAFHD2.CE.dll": "5c7e5c39982b19008647352bbef6ecb56aa8484186605f7a9c7bc326657def56",
+    "LICENSE": "5ac8109d605c02609fc937cdcf6c28f85cb82bf1f61bfff4dbf2c3ebfa75dcc5",
+    "THIRD_PARTY_NOTICES.md": "b11d001d063926d129fb1518e841328c6e0bf0d7aae65e3364cd067e7d116458",
+    "Vanilla/Assemblies/SEAFHD2.CE.dll": "2dcf21db562392904205637db544259b08bce389352ee053600e4ed1994c534b"
+  },
+  "outputs": {
+    "About/About.xml": "Mod/About/About.xml",
+    "CE/Assemblies/SEAFHD2.CE.dll": "out/CE/Assemblies/SEAFHD2.CE.dll",
+    "Vanilla/Assemblies/SEAFHD2.CE.dll": "out/Vanilla/Assemblies/SEAFHD2.CE.dll"
+  },
+  "packageId": "mow.seafweapons.lite",
+  "player": "SEAF-Weapons-Lite-0.14.0-rc4-RimWorld-1.7.zip",
+  "playerSha256": "6e5ad13df3e73170e500947b714a65a65b28025b7e8dec6fe777a4fdedb8c163",
+  "sources": {
+    "Source/Generated/VanillaCoolingOnly.cs": {
+      "original": "7459f57ce88f4619b3ee9abebdccd5e1fc872ce51ab187b45c40671558a5b2fe",
+      "patched": "543cf561d8e8dfb15b4c08478581f998a9cbcabefaa6e1160e2dba30ffa29b91",
+      "replace": [
+        [
+          "seaf.helldivers2.lite",
+          "mow.seafweapons.lite",
+          1
+        ]
+      ]
+    },
+    "Source/Waylith090/CE/ODSTSpecialtySupplies.cs": {
+      "original": "425264cb543eb41c16d5e667d0d9894503d692c660b0eefade9997f397ee2183",
+      "patched": "1c03316f11e55d08f5f07ae5a0145ae9005ac73a76c67b059ba43e15adb10531",
+      "replace": [
+        [
+          "seaf.helldivers2.lite",
+          "mow.seafweapons.lite",
+          1
+        ]
+      ]
+    }
+  },
+  "version": "0.14.0-rc4"
+}

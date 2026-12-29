@@ -65,3 +65,10 @@
 *.log
 *.g.cs
 *.Designer.cs
+
+# Public package metadata and source conversion. Media stays outside Git.
+!/Workshop/
+/Workshop/*
+!/Workshop/About.xml
+!/Workshop/manifest.json
+!/Workshop/build.py
