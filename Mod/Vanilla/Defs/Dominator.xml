@@ -70,7 +70,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_15x100_jet_FMJ</defName>
-    <label>Dominator jet round</label>
+    <label>SEAF 15×100 mm jet-assisted (FMJ) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>

@@ -70,7 +70,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_12x25_FMJ</defName>
-    <label>Defender bullet</label>
+    <label>SEAF 12×25 mm (FMJ) projectile</label>
     <thingClass>Bullet</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -156,7 +156,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_55x50_AP</defName>
-    <label>Liberator Penetrator bullet</label>
+    <label>SEAF 5.5×50 mm (AP) projectile</label>
     <thingClass>Bullet</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -241,7 +241,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_9x70_AP</defName>
-    <label>Diligence Counter Sniper bullet</label>
+    <label>SEAF 9×70 mm (AP) projectile</label>
     <thingClass>Bullet</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_big</texPath>

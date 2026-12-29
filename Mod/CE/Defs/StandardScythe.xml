@@ -8,7 +8,7 @@
       <color>(255,239,85)</color>
     </graphicData>
     <defName>SEAFHD2_Projectile_LAS_5_Base_Beam</defName>
-    <label>LAS-5 Scythe base emission</label>
+    <label>LAS-5 Scythe beam</label>
     <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
     <projectile Class="CombatExtended.ProjectilePropertiesCE">
       <damageDef>SEAFHD2_EnergySharp</damageDef>

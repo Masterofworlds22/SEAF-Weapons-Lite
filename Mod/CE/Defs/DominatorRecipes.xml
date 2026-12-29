@@ -2,9 +2,9 @@
 <Defs>
   <RecipeDef ParentName="AmmoRecipeBase">
     <defName>MakeSEAFHD2_Ammo_15x100_jet_FMJ</defName>
-    <label>make SEAF 15x100 mm jet-assisted (FMJ) x500</label>
-    <description>Craft 500 SEAF 15x100 mm jet-assisted (FMJ) cartridges.</description>
-    <jobString>Making SEAF 15x100 mm jet-assisted (FMJ) cartridges.</jobString>
+    <label>make SEAF 15×100 mm jet-assisted (FMJ) ×500</label>
+    <description>Make 500 rounds of SEAF 15×100 mm jet-assisted (FMJ) ammunition.</description>
+    <jobString>Making SEAF 15×100 mm jet-assisted (FMJ).</jobString>
     <ingredients>
       <li>
         <filter>
@@ -31,9 +31,9 @@
   </RecipeDef>
   <RecipeDef ParentName="AmmoRecipeBase">
     <defName>MakeSEAFHD2_Ammo_15x100_jet_AP</defName>
-    <label>make SEAF 15x100 mm jet-assisted (AP) x500</label>
-    <description>Craft 500 SEAF 15x100 mm jet-assisted (AP) cartridges.</description>
-    <jobString>Making SEAF 15x100 mm jet-assisted (AP) cartridges.</jobString>
+    <label>make SEAF 15×100 mm jet-assisted (AP) ×500</label>
+    <description>Make 500 rounds of SEAF 15×100 mm jet-assisted (AP) ammunition.</description>
+    <jobString>Making SEAF 15×100 mm jet-assisted (AP).</jobString>
     <ingredients>
       <li>
         <filter>
@@ -60,9 +60,9 @@
   </RecipeDef>
   <RecipeDef ParentName="AmmoRecipeBase">
     <defName>MakeSEAFHD2_Ammo_15x100_jet_HP</defName>
-    <label>make SEAF 15x100 mm jet-assisted (HP) x500</label>
-    <description>Craft 500 SEAF 15x100 mm jet-assisted (HP) cartridges.</description>
-    <jobString>Making SEAF 15x100 mm jet-assisted (HP) cartridges.</jobString>
+    <label>make SEAF 15×100 mm jet-assisted (HP) ×500</label>
+    <description>Make 500 rounds of SEAF 15×100 mm jet-assisted (HP) ammunition.</description>
+    <jobString>Making SEAF 15×100 mm jet-assisted (HP).</jobString>
     <ingredients>
       <li>
         <filter>
@@ -89,9 +89,9 @@
   </RecipeDef>
   <RecipeDef ParentName="AmmoRecipeBase">
     <defName>MakeSEAFHD2_Ammo_15x100_jet_FMJI</defName>
-    <label>make SEAF 15x100 mm jet-assisted (FMJ-I) x500</label>
-    <description>Craft 500 SEAF 15x100 mm jet-assisted (FMJ-I) cartridges.</description>
-    <jobString>Making SEAF 15x100 mm jet-assisted (FMJ-I) cartridges.</jobString>
+    <label>make SEAF 15×100 mm jet-assisted (FMJ-I) ×500</label>
+    <description>Make 500 rounds of SEAF 15×100 mm jet-assisted (FMJ-I) ammunition.</description>
+    <jobString>Making SEAF 15×100 mm jet-assisted (FMJ-I).</jobString>
     <ingredients>
       <li>
         <filter>
@@ -127,9 +127,9 @@
   </RecipeDef>
   <RecipeDef ParentName="AmmoRecipeBase">
     <defName>MakeSEAFHD2_Ammo_15x100_jet_API</defName>
-    <label>make SEAF 15x100 mm jet-assisted (AP-I) x500</label>
-    <description>Craft 500 SEAF 15x100 mm jet-assisted (AP-I) cartridges.</description>
-    <jobString>Making SEAF 15x100 mm jet-assisted (AP-I) cartridges.</jobString>
+    <label>make SEAF 15×100 mm jet-assisted (AP-I) ×500</label>
+    <description>Make 500 rounds of SEAF 15×100 mm jet-assisted (AP-I) ammunition.</description>
+    <jobString>Making SEAF 15×100 mm jet-assisted (AP-I).</jobString>
     <ingredients>
       <li>
         <filter>
@@ -165,9 +165,9 @@
   </RecipeDef>
   <RecipeDef ParentName="AmmoRecipeBase">
     <defName>MakeSEAFHD2_Ammo_15x100_jet_APHE</defName>
-    <label>make SEAF 15x100 mm jet-assisted (AP-HE) x500</label>
-    <description>Craft 500 SEAF 15x100 mm jet-assisted (AP-HE) cartridges.</description>
-    <jobString>Making SEAF 15x100 mm jet-assisted (AP-HE) cartridges.</jobString>
+    <label>make SEAF 15×100 mm jet-assisted (AP-HE) ×500</label>
+    <description>Make 500 rounds of SEAF 15×100 mm jet-assisted (AP-HE) ammunition.</description>
+    <jobString>Making SEAF 15×100 mm jet-assisted (AP-HE).</jobString>
     <ingredients>
       <li>
         <filter>
@@ -203,9 +203,9 @@
   </RecipeDef>
   <RecipeDef ParentName="AmmoRecipeBase">
     <defName>MakeSEAFHD2_Ammo_15x100_jet_HE</defName>
-    <label>make SEAF 15x100 mm jet-assisted (HE) x500</label>
-    <description>Craft 500 SEAF 15x100 mm jet-assisted (HE) cartridges.</description>
-    <jobString>Making SEAF 15x100 mm jet-assisted (HE) cartridges.</jobString>
+    <label>make SEAF 15×100 mm jet-assisted (HE) ×500</label>
+    <description>Make 500 rounds of SEAF 15×100 mm jet-assisted (HE) ammunition.</description>
+    <jobString>Making SEAF 15×100 mm jet-assisted (HE).</jobString>
     <ingredients>
       <li>
         <filter>

@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_LAS_16_Base_Shot</defName>
-    <label>LAS-16 Sickle base emission</label>
+    <label>Sickle laser bolt</label>
     <thingClass>SEAFHD2.CE.Projectile_SickleBolt</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -227,7 +227,7 @@
       <color>(255,239,85)</color>
     </graphicData>
     <defName>SEAFHD2_Projectile_LAS_7_Base_Beam</defName>
-    <label>LAS-7 Dagger base emission</label>
+    <label>Dagger beam</label>
     <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
     <projectile Class="CombatExtended.ProjectilePropertiesCE">
       <damageDef>SEAFHD2_EnergySharp</damageDef>

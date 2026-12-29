@@ -2,7 +2,7 @@
 <Defs>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_8gauge</defName>
-    <label>8gauge SEAF chamber</label>
+    <label>8 gauge</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <Ammo_8Gauge_Buck>Bullet_8Gauge_Buck</Ammo_8Gauge_Buck>
@@ -13,12 +13,12 @@
   </CombatExtended.AmmoSetDef>
   <ThingCategoryDef>
     <defName>SEAFHD2_AmmoCategory_9x30_caseless</defName>
-    <label>9x30 caseless SEAF ammunition</label>
+    <label>SEAF 9×30 mm caseless</label>
     <parent>AmmoPistols</parent>
   </ThingCategoryDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_9x30_caseless</defName>
-    <label>9x30 caseless SEAF chamber</label>
+    <label>SEAF 9×30 mm caseless</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_9x30_caseless_FMJ>SEAFHD2_Projectile_9x30_caseless_FMJ</SEAFHD2_Ammo_9x30_caseless_FMJ>
@@ -34,8 +34,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x30_caseless_FMJ</defName>
-    <label>SEAF 9×30 mm caseless FMJ</label>
-    <description>SEAF 9×30 mm caseless FMJ ammunition for the M7S SMG.</description>
+    <label>SEAF 9×30 mm caseless (FMJ)</label>
+    <description>A caseless 9×30 mm cartridge for the M7S.</description>
     <ammoClass>FullMetalJacket</ammoClass>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories Inherit="False">
@@ -55,7 +55,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x30_caseless_FMJ</defName>
-    <label>SEAF 9×30 mm caseless FMJ projectile</label>
+    <label>SEAF 9×30 mm caseless (FMJ) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -83,8 +83,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x30_caseless_AP</defName>
-    <label>SEAF 9×30 mm caseless AP</label>
-    <description>SEAF 9×30 mm caseless AP ammunition for the M7S SMG.</description>
+    <label>SEAF 9×30 mm caseless (AP)</label>
+    <description>A caseless 9×30 mm cartridge for the M7S.</description>
     <ammoClass>ArmorPiercing</ammoClass>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories Inherit="False">
@@ -104,7 +104,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x30_caseless_AP</defName>
-    <label>SEAF 9×30 mm caseless AP projectile</label>
+    <label>SEAF 9×30 mm caseless (AP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -132,8 +132,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x30_caseless_HP</defName>
-    <label>SEAF 9×30 mm caseless HP</label>
-    <description>SEAF 9×30 mm caseless HP ammunition for the M7S SMG.</description>
+    <label>SEAF 9×30 mm caseless (HP)</label>
+    <description>A caseless 9×30 mm cartridge for the M7S.</description>
     <ammoClass>HollowPoint</ammoClass>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories Inherit="False">
@@ -153,7 +153,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x30_caseless_HP</defName>
-    <label>SEAF 9×30 mm caseless HP projectile</label>
+    <label>SEAF 9×30 mm caseless (HP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -181,9 +181,9 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x30_caseless_FMJI</defName>
-    <label>SEAF 9×30 mm caseless FMJI</label>
-    <description>SEAF 9×30 mm caseless FMJI ammunition for the M7S SMG.</description>
-    <ammoClass>IncendiaryAP</ammoClass>
+    <label>SEAF 9×30 mm caseless (FMJ-I)</label>
+    <description>A caseless 9×30 mm cartridge for the M7S.</description>
+    <ammoClass>SEAFHD2_AmmoClass_FMJI</ammoClass>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories Inherit="False">
       <li>SEAFHD2_AmmoCategory_9x30_caseless</li>
@@ -202,7 +202,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x30_caseless_FMJI</defName>
-    <label>SEAF 9×30 mm caseless FMJI projectile</label>
+    <label>SEAF 9×30 mm caseless (FMJ-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -237,8 +237,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x30_caseless_API</defName>
-    <label>SEAF 9×30 mm caseless API</label>
-    <description>SEAF 9×30 mm caseless API ammunition for the M7S SMG.</description>
+    <label>SEAF 9×30 mm caseless (AP-I)</label>
+    <description>A caseless 9×30 mm cartridge for the M7S.</description>
     <ammoClass>IncendiaryAP</ammoClass>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories Inherit="False">
@@ -258,7 +258,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x30_caseless_API</defName>
-    <label>SEAF 9×30 mm caseless API projectile</label>
+    <label>SEAF 9×30 mm caseless (AP-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>

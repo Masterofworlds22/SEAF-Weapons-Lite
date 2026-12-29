@@ -17,9 +17,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_13x40_FMJ</defName>
-    <label>make SEAF 13×40 mm FMJ x500</label>
-    <description>Make 500 rounds of SEAF 13×40 mm FMJ ammunition for the P-4 Senator.</description>
-    <jobString>Making SEAF 13×40 mm FMJ.</jobString>
+    <label>make SEAF 13×40 mm (FMJ) ×500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm (FMJ) ammunition.</description>
+    <jobString>Making SEAF 13×40 mm (FMJ).</jobString>
     <products>
       <SEAFHD2_Ammo_13x40_FMJ>500</SEAFHD2_Ammo_13x40_FMJ>
     </products>
@@ -46,9 +46,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_13x40_AP</defName>
-    <label>make SEAF 13×40 mm AP x500</label>
-    <description>Make 500 rounds of SEAF 13×40 mm AP ammunition for the P-4 Senator.</description>
-    <jobString>Making SEAF 13×40 mm AP.</jobString>
+    <label>make SEAF 13×40 mm (AP) ×500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm (AP) ammunition.</description>
+    <jobString>Making SEAF 13×40 mm (AP).</jobString>
     <products>
       <SEAFHD2_Ammo_13x40_AP>500</SEAFHD2_Ammo_13x40_AP>
     </products>
@@ -75,9 +75,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_13x40_HP</defName>
-    <label>make SEAF 13×40 mm HP x500</label>
-    <description>Make 500 rounds of SEAF 13×40 mm HP ammunition for the P-4 Senator.</description>
-    <jobString>Making SEAF 13×40 mm HP.</jobString>
+    <label>make SEAF 13×40 mm (HP) ×500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm (HP) ammunition.</description>
+    <jobString>Making SEAF 13×40 mm (HP).</jobString>
     <products>
       <SEAFHD2_Ammo_13x40_HP>500</SEAFHD2_Ammo_13x40_HP>
     </products>
@@ -113,9 +113,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_13x40_FMJI</defName>
-    <label>make SEAF 13×40 mm FMJ-I x500</label>
-    <description>Make 500 rounds of SEAF 13×40 mm FMJ-I ammunition for the P-4 Senator.</description>
-    <jobString>Making SEAF 13×40 mm FMJ-I.</jobString>
+    <label>make SEAF 13×40 mm (FMJ-I) ×500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm (FMJ-I) ammunition.</description>
+    <jobString>Making SEAF 13×40 mm (FMJ-I).</jobString>
     <products>
       <SEAFHD2_Ammo_13x40_FMJI>500</SEAFHD2_Ammo_13x40_FMJI>
     </products>
@@ -151,9 +151,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_13x40_API</defName>
-    <label>make SEAF 13×40 mm AP-I x500</label>
-    <description>Make 500 rounds of SEAF 13×40 mm AP-I ammunition for the P-4 Senator.</description>
-    <jobString>Making SEAF 13×40 mm AP-I.</jobString>
+    <label>make SEAF 13×40 mm (AP-I) ×500</label>
+    <description>Make 500 rounds of SEAF 13×40 mm (AP-I) ammunition.</description>
+    <jobString>Making SEAF 13×40 mm (AP-I).</jobString>
     <products>
       <SEAFHD2_Ammo_13x40_API>500</SEAFHD2_Ammo_13x40_API>
     </products>

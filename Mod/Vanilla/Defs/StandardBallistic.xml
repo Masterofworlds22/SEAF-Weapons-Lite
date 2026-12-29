@@ -69,7 +69,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_9x70_FMJ</defName>
-    <label>Diligence bullet</label>
+    <label>SEAF 9×70 mm (FMJ) projectile</label>
     <projectile>
       <damageDef>Bullet</damageDef>
       <damageAmountBase>18</damageAmountBase>
@@ -154,7 +154,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_10g_shot_Buck</defName>
-    <label>Punisher blast</label>
+    <label>10 gauge buckshot</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Shotgun</texPath>
       <graphicClass>Graphic_Single</graphicClass>

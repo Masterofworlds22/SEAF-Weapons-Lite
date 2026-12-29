@@ -73,7 +73,7 @@ namespace SEAFHD2.CE
                         DefDatabase<JobDef>.GetNamed("SEAFHD2_MeleeReachAttack"), target, parent)); }) };
             yield return new FullMeleeAction {
                 defaultLabel = "Plant flag", icon = TexCommand.Attack,
-                defaultDesc = "Plant this original Flag to reduce nearby friendly pawns' pain. Recovering returns the same quality and condition item once.",
+                defaultDesc = "Plant the flag to ease the pain of allies within 12 cells.",
                 action = () => Find.Targeter.BeginTargeting(new TargetingParameters { canTargetLocations = true, canTargetPawns = false, canTargetBuildings = false },
                     target => { if (FullMeleeWork.ClearPlacement(target.Cell, pawn.Map)) pawn.jobs.TryTakeOrderedJob(JobMaker.MakeJob(
                         DefDatabase<JobDef>.GetNamed("SEAFHD2_MeleePlantFlag"), target.Cell, parent)); }) };

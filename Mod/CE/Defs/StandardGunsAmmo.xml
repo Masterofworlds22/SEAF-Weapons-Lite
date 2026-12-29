@@ -2,12 +2,12 @@
 <Defs>
   <ThingCategoryDef>
     <defName>SEAFHD2_AmmoCategory_9x20</defName>
-    <label>SEAF 9x20 mm</label>
+    <label>SEAF 9×20 mm</label>
     <parent>AmmoPistols</parent>
   </ThingCategoryDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_9x20</defName>
-    <label>SEAF 9x20 mm</label>
+    <label>SEAF 9×20 mm</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_9x20_FMJ>SEAFHD2_Projectile_9x20_FMJ</SEAFHD2_Ammo_9x20_FMJ>
@@ -23,8 +23,8 @@
       <Bulk>0.01</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_9x20_FMJ</defName>
-    <label>SEAF 9x20 mm (FMJ)</label>
-    <description>A complete SEAF 9x20 mm (FMJ) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 9×20 mm (FMJ)</label>
+    <description>A SEAF 9×20 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Pistol/FMJ</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -44,7 +44,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x20_FMJ</defName>
-    <label>SEAF 9x20 mm (FMJ) projectile</label>
+    <label>SEAF 9×20 mm (FMJ) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -68,8 +68,8 @@
       <Bulk>0.01</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_9x20_AP</defName>
-    <label>SEAF 9x20 mm (AP)</label>
-    <description>A complete SEAF 9x20 mm (AP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 9×20 mm (AP)</label>
+    <description>A SEAF 9×20 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Pistol/AP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -89,7 +89,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x20_AP</defName>
-    <label>SEAF 9x20 mm (AP) projectile</label>
+    <label>SEAF 9×20 mm (AP) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -113,8 +113,8 @@
       <Bulk>0.01</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_9x20_HP</defName>
-    <label>SEAF 9x20 mm (HP)</label>
-    <description>A complete SEAF 9x20 mm (HP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 9×20 mm (HP)</label>
+    <description>A SEAF 9×20 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Pistol/HP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -134,7 +134,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x20_HP</defName>
-    <label>SEAF 9x20 mm (HP) projectile</label>
+    <label>SEAF 9×20 mm (HP) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -158,14 +158,14 @@
       <Bulk>0.01</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_9x20_FMJI</defName>
-    <label>SEAF 9x20 mm (FMJ-I)</label>
-    <description>A complete SEAF 9x20 mm (FMJ-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 9×20 mm (FMJ-I)</label>
+    <description>A SEAF 9×20 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Pistol/FMJ</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
       <color>(255,170,90)</color>
     </graphicData>
-    <ammoClass>IncendiaryAP</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_FMJI</ammoClass>
     <cookOffProjectile>SEAFHD2_Projectile_9x20_FMJI</cookOffProjectile>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories>
@@ -180,7 +180,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x20_FMJI</defName>
-    <label>SEAF 9x20 mm (FMJ-I) projectile</label>
+    <label>SEAF 9×20 mm (FMJ-I) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -211,8 +211,8 @@
       <Bulk>0.01</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_9x20_API</defName>
-    <label>SEAF 9x20 mm (AP-I)</label>
-    <description>A complete SEAF 9x20 mm (AP-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 9×20 mm (AP-I)</label>
+    <description>A SEAF 9×20 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Pistol/AP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -233,7 +233,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x20_API</defName>
-    <label>SEAF 9x20 mm (AP-I) projectile</label>
+    <label>SEAF 9×20 mm (AP-I) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>

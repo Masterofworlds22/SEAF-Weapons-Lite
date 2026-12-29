@@ -412,7 +412,7 @@ namespace SEAFHD2.CE
                 yield return Action("Repair breastwork", "Repair one breastwork through adjacent shovel work. No automatic repair pulse.", () => SelectEarthwork(pawn, 2));
             }
             if (Props.canPlantFlag)
-                yield return Action("Plant flag", "Plant this original quality/condition item in a clear tile. It grants no aura. Recovering returns the same item once; destruction loses it.",
+                yield return Action("Plant flag", "Plant the flag to ease pain and prevent suppression for allies within 12 cells.",
                     () => Find.Targeter.BeginTargeting(new TargetingParameters { canTargetLocations = true, canTargetPawns = false, canTargetBuildings = false },
                         target => { if (FullMeleeWork.ClearPlacement(target.Cell, pawn.Map)) pawn.jobs.TryTakeOrderedJob(JobMaker.MakeJob(DefDatabase<JobDef>.GetNamed("SEAFHD2_MeleePlantFlag"), target.Cell, parent)); }));
             if (Props.breachingHammer)

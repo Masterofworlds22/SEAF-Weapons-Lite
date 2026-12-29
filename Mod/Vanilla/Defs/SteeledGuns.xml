@@ -69,7 +69,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_13x40_FMJ</defName>
-    <label>Senator bullet</label>
+    <label>SEAF 13×40 mm (FMJ) projectile</label>
     <thingClass>Bullet</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>

@@ -17,9 +17,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_9x70_FMJ</defName>
-    <label>make SEAF 9×70 mm FMJ x200</label>
-    <description>Manufacture SEAF 9×70 mm FMJ using a native CE production baseline.</description>
-    <jobString>Making SEAF 9×70 mm FMJ.</jobString>
+    <label>make SEAF 9×70 mm (FMJ) ×200</label>
+    <description>Make 200 rounds of SEAF 9×70 mm (FMJ) ammunition.</description>
+    <jobString>Making SEAF 9×70 mm (FMJ).</jobString>
     <products>
       <SEAFHD2_Ammo_9x70_FMJ>200</SEAFHD2_Ammo_9x70_FMJ>
     </products>
@@ -46,9 +46,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_9x70_AP</defName>
-    <label>make SEAF 9×70 mm AP x200</label>
-    <description>Manufacture SEAF 9×70 mm AP using a native CE production baseline.</description>
-    <jobString>Making SEAF 9×70 mm AP.</jobString>
+    <label>make SEAF 9×70 mm (AP) ×200</label>
+    <description>Make 200 rounds of SEAF 9×70 mm (AP) ammunition.</description>
+    <jobString>Making SEAF 9×70 mm (AP).</jobString>
     <products>
       <SEAFHD2_Ammo_9x70_AP>200</SEAFHD2_Ammo_9x70_AP>
     </products>
@@ -75,9 +75,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_9x70_HP</defName>
-    <label>make SEAF 9×70 mm HP x200</label>
-    <description>Manufacture SEAF 9×70 mm HP using a native CE production baseline.</description>
-    <jobString>Making SEAF 9×70 mm HP.</jobString>
+    <label>make SEAF 9×70 mm (HP) ×200</label>
+    <description>Make 200 rounds of SEAF 9×70 mm (HP) ammunition.</description>
+    <jobString>Making SEAF 9×70 mm (HP).</jobString>
     <products>
       <SEAFHD2_Ammo_9x70_HP>200</SEAFHD2_Ammo_9x70_HP>
     </products>
@@ -113,9 +113,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_9x70_FMJI</defName>
-    <label>make SEAF 9×70 mm FMJ-I x200</label>
-    <description>Manufacture SEAF 9×70 mm FMJ-I using a native CE production baseline.</description>
-    <jobString>Making SEAF 9×70 mm FMJ-I.</jobString>
+    <label>make SEAF 9×70 mm (FMJ-I) ×200</label>
+    <description>Make 200 rounds of SEAF 9×70 mm (FMJ-I) ammunition.</description>
+    <jobString>Making SEAF 9×70 mm (FMJ-I).</jobString>
     <products>
       <SEAFHD2_Ammo_9x70_FMJI>200</SEAFHD2_Ammo_9x70_FMJI>
     </products>
@@ -151,9 +151,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_9x70_API</defName>
-    <label>make SEAF 9×70 mm AP-I x200</label>
-    <description>Manufacture SEAF 9×70 mm AP-I using a native CE production baseline.</description>
-    <jobString>Making SEAF 9×70 mm AP-I.</jobString>
+    <label>make SEAF 9×70 mm (AP-I) ×200</label>
+    <description>Make 200 rounds of SEAF 9×70 mm (AP-I) ammunition.</description>
+    <jobString>Making SEAF 9×70 mm (AP-I).</jobString>
     <products>
       <SEAFHD2_Ammo_9x70_API>200</SEAFHD2_Ammo_9x70_API>
     </products>

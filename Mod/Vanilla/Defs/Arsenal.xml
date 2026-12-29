@@ -347,7 +347,7 @@
     </tools>
     <defName>SEAFHD2_Weapon_LAS_98_Gun</defName>
     <label>LAS-98 Laser Cannon</label>
-    <description>An ammunition-free laser cannon that projects a sustained beam. Overheating burns out its replaceable heat sink.</description>
+    <description>A laser cannon that projects a sustained beam. At high heat it pauses to cool, then resumes firing.</description>
     <techLevel>Spacer</techLevel>
     <uiIconScale>0.625</uiIconScale>
     <soundInteract>Interact_ChargeRifle</soundInteract>
@@ -913,7 +913,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_12_5x100_FMJ</defName>
-    <label>SEAF 12.5×100 mm FMJ projectile</label>
+    <label>SEAF 12.5×100 mm (FMJ) projectile</label>
     <thingClass>Bullet</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -963,7 +963,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_40mm_heat_HE</defName>
-    <label>SEAF 40 mm launcher grenade HE projectile</label>
+    <label>SEAF 40 mm grenade (HE) projectile</label>
     <thingClass>SEAFHD2.CE.Projectile_LauncherShell</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
@@ -994,7 +994,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_55x50_FMJ</defName>
-    <label>SEAF 5.5x50 mm (FMJ) projectile</label>
+    <label>SEAF 5.5×50 mm (FMJ) projectile</label>
     <thingClass>Bullet</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -1013,7 +1013,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_85mm_recoilless_HEAT</defName>
-    <label>SEAF 85 mm recoilless HEAT projectile</label>
+    <label>SEAF 85 mm recoilless (HEAT) projectile</label>
     <thingClass>SEAFHD2.CE.Projectile_RecoillessFlight</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
@@ -1044,7 +1044,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_8x60_FMJ</defName>
-    <label>SEAF 8x60 mm (FMJ) projectile</label>
+    <label>SEAF 8×60 mm (FMJ) projectile</label>
     <thingClass>Bullet</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -1063,7 +1063,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_ARC_3_Base_Beam</defName>
-    <label>ARC-3 Arc Thrower base emission</label>
+    <label>Arc Thrower discharge</label>
     <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
     <graphicData>
       <color>(0,0,0,0)</color>
@@ -1167,7 +1167,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_LAS_98_Base_Beam</defName>
-    <label>LAS-98 Laser Cannon base emission</label>
+    <label>laser cannon beam</label>
     <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
     <graphicData>
       <color>(0,0,0,0)</color>
@@ -1193,7 +1193,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_LAS_99_Mode0_Def</defName>
-    <label>LAS-99 Quasar Cannon Mode0 emission</label>
+    <label>Quasar cannon blast</label>
     <thingClass>SEAFHD2.CE.Projectile_FullEnergyCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -1292,7 +1292,7 @@
   <ThingDef>
     <defName>SEAFHD2_Supply_LAS_98_Sink</defName>
     <label>LAS-98 Laser Cannon replacement sink</label>
-    <description>Legacy RC1 supply retained for save compatibility. RC2 vanilla weapons do not consume or reload this item.</description>
+    <description>A spare heat sink for an earlier LAS-98 Laser Cannon. The current model cools automatically.</description>
     <thingClass>ThingWithComps</thingClass>
     <category>Item</category>
     <stackLimit>100</stackLimit>
@@ -1321,7 +1321,7 @@
   <ThingDef>
     <defName>SEAFHD2_Ammo_FLAM_40_Fuel</defName>
     <label>FLAM-40 fuel</label>
-    <description>Legacy RC1 supply retained for save compatibility. RC2 vanilla weapons do not consume or reload this item.</description>
+    <description>A reserve of FLAM-40 fuel from an earlier model. The current flamethrower needs no refills.</description>
     <graphicData>
       <texPath>Things/Weapons/FLAM_40</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1450,7 +1450,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>SEAFHD2_PlantedOneTrueFlag</defName>
     <label>planted One True Flag</label>
-    <description>A planted battle standard inspiring friendly and allied pawns within 12 cells, reducing perceived pain by 30%. Recover it to retrieve the original flag.</description>
+    <description>The battle standard of Super Earth inspires nearby allies and eases their pain.</description>
     <thingClass>SEAFHD2.CE.Building_FullPlantedFlag</thingClass>
     <category>Building</category>
     <altitudeLayer>Building</altitudeLayer>
@@ -1488,7 +1488,7 @@
   <HediffDef>
     <defName>SEAFHD2_OneTrueFlagAura</defName>
     <label>One True Flag inspiration</label>
-    <description>A nearby planted flag of this pawn's faction or an allied faction reduces perceived pain by 30%. Multiple flags grant one effect. The effect clears shortly after leaving the 12-cell radius.</description>
+    <description>Allies within 12 cells feel 30% less pain. Multiple flags do not stack.</description>
     <hediffClass>Hediff</hediffClass>
     <isBad>false</isBad>
     <initialSeverity>1</initialSeverity>
@@ -1501,7 +1501,7 @@
   </HediffDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_MG_206_Vanilla_FMJ</defName>
-    <label>MG-206 vanilla heavy projectile</label>
+    <label>SEAF 12.5×100 mm (FMJ) projectile</label>
     <thingClass>Bullet</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>

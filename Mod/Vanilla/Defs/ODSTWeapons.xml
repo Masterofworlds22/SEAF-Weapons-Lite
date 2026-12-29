@@ -256,7 +256,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_8gauge_Buck</defName>
-    <label>M90A blast</label>
+    <label>8 gauge buckshot</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Shotgun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -275,7 +275,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_9x30_caseless_FMJ</defName>
-    <label>M7S bullet</label>
+    <label>SEAF 9×30 mm caseless (FMJ) projectile</label>
     <thingClass>Bullet</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>

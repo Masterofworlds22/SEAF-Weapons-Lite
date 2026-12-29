@@ -205,7 +205,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_12gauge_Buck</defName>
-    <label>Breaker blast</label>
+    <label>12 gauge buckshot</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Shotgun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -224,7 +224,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
     <defName>SEAFHD2_Projectile_10g_shot_Slug</defName>
-    <label>Slugger slug</label>
+    <label>10 gauge slug</label>
     <projectile>
       <damageDef>Bullet</damageDef>
       <damageAmountBase>18</damageAmountBase>

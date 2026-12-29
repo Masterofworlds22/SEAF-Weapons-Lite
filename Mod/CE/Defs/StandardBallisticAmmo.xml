@@ -2,7 +2,7 @@
 <Defs>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_10g_shot</defName>
-    <label>10g shot SEAF chamber</label>
+    <label>10 gauge</label>
     <similarTo>AmmoSet_Shotgun</similarTo>
     <ammoTypes>
       <Ammo_10Gauge_Buck>Bullet_10Gauge_Buck</Ammo_10Gauge_Buck>
@@ -13,7 +13,7 @@
   </CombatExtended.AmmoSetDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_9x70</defName>
-    <label>9x70 SEAF chamber</label>
+    <label>SEAF 9×70 mm</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_9x70_FMJ>SEAFHD2_Projectile_9x70_FMJ</SEAFHD2_Ammo_9x70_FMJ>
@@ -29,10 +29,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x70_FMJ</defName>
-    <label>SEAF 9×70 mm FMJ</label>
-    <description>SEAF 9×70 mm FMJ. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 9×70 mm (FMJ)</label>
+    <description>A SEAF 9×70 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>FullMetalJacket</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x70</li>
+    </thingCategories>
     <statBases>
       <Mass>0.043</Mass>
       <Bulk>0.05</Bulk>
@@ -47,7 +50,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x70_FMJ</defName>
-    <label>SEAF 9×70 mm FMJ projectile</label>
+    <label>SEAF 9×70 mm (FMJ) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -74,10 +77,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x70_AP</defName>
-    <label>SEAF 9×70 mm AP</label>
-    <description>SEAF 9×70 mm AP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 9×70 mm (AP)</label>
+    <description>A SEAF 9×70 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>ArmorPiercing</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x70</li>
+    </thingCategories>
     <statBases>
       <Mass>0.043</Mass>
       <Bulk>0.05</Bulk>
@@ -92,7 +98,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x70_AP</defName>
-    <label>SEAF 9×70 mm AP projectile</label>
+    <label>SEAF 9×70 mm (AP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -119,10 +125,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x70_HP</defName>
-    <label>SEAF 9×70 mm HP</label>
-    <description>SEAF 9×70 mm HP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 9×70 mm (HP)</label>
+    <description>A SEAF 9×70 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>HollowPoint</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x70</li>
+    </thingCategories>
     <statBases>
       <Mass>0.043</Mass>
       <Bulk>0.05</Bulk>
@@ -137,7 +146,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x70_HP</defName>
-    <label>SEAF 9×70 mm HP projectile</label>
+    <label>SEAF 9×70 mm (HP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -164,10 +173,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x70_FMJI</defName>
-    <label>SEAF 9×70 mm FMJ-I</label>
-    <description>SEAF 9×70 mm FMJ-I. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 9×70 mm (FMJ-I)</label>
+    <description>A SEAF 9×70 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
-    <ammoClass>IncendiaryAP</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_FMJI</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x70</li>
+    </thingCategories>
     <statBases>
       <Mass>0.043</Mass>
       <Bulk>0.05</Bulk>
@@ -182,7 +194,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x70_FMJI</defName>
-    <label>SEAF 9×70 mm FMJ-I projectile</label>
+    <label>SEAF 9×70 mm (FMJ-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -216,10 +228,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_9x70_API</defName>
-    <label>SEAF 9×70 mm AP-I</label>
-    <description>SEAF 9×70 mm AP-I. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 9×70 mm (AP-I)</label>
+    <description>A SEAF 9×70 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>IncendiaryAP</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_9x70</li>
+    </thingCategories>
     <statBases>
       <Mass>0.043</Mass>
       <Bulk>0.05</Bulk>
@@ -234,7 +249,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_9x70_API</defName>
-    <label>SEAF 9×70 mm AP-I projectile</label>
+    <label>SEAF 9×70 mm (AP-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>

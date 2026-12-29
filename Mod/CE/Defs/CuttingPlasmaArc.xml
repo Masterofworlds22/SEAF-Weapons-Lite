@@ -2,7 +2,7 @@
 <Defs>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_EnergySet_SG_8P</defName>
-    <label>Punisher Plasma (Scorcher charges)</label>
+    <label>SEAF plasma charge</label>
     <ammoTypes>
       <SEAFHD2_Supply_PLAS_1_Charge>SEAFHD2_Projectile_SG_8P_Base_Shot</SEAFHD2_Supply_PLAS_1_Charge>
     </ammoTypes>

@@ -122,8 +122,8 @@
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>SEAFHD2_Supply_LAS_13_Sink</defName>
-    <label>Trident replacement sink</label>
-    <description>A complete spare LAS-13 heat sink. One successful replacement consumes one sink. Required even when CE ammunition is disabled.</description>
+    <label>LAS-13 Trident replacement sink</label>
+    <description>A spare heat sink for the LAS-13 Trident. Carry one to replace a burned-out sink.</description>
     <graphicData>
       <texPath>Things/Item/TridentSink</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -147,9 +147,9 @@
       <SEAFHD2_Supply_LAS_13_Sink>1</SEAFHD2_Supply_LAS_13_Sink>
     </products>
     <defName>MakeSEAFHD2_Supply_LAS_13_Sink</defName>
-    <label>make Trident replacement sink</label>
-    <description>Build one physical replacement heat sink for the LAS-13 Trident.</description>
-    <jobString>Making a Trident replacement sink.</jobString>
+    <label>make LAS-13 Trident replacement sink</label>
+    <description>Make a replacement heat sink for the LAS-13 Trident.</description>
+    <jobString>Making a LAS-13 Trident replacement sink.</jobString>
     <workAmount>2400</workAmount>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <workSkill>Crafting</workSkill>

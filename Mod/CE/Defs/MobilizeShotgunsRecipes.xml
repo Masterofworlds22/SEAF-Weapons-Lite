@@ -17,9 +17,9 @@
       </thingDefs>
     </fixedIngredientFilter>
     <defName>MakeSEAFHD2_Ammo_12Gauge_Flechette</defName>
-    <label>make 12 gauge Flechette x200</label>
-    <description>Make 200 flechette shells for the SEAF Breaker and Breaker Spray &amp; Pray.</description>
-    <jobString>Making 12 gauge Flechette.</jobString>
+    <label>make 12 gauge shell (Flechette) ×200</label>
+    <description>Make 200 flechette shells for the Breaker and Breaker Spray &amp; Pray.</description>
+    <jobString>Making 12 gauge shell (Flechette).</jobString>
     <products>
       <SEAFHD2_Ammo_12Gauge_Flechette>200</SEAFHD2_Ammo_12Gauge_Flechette>
     </products>

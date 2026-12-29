@@ -107,7 +107,7 @@
     </tools>
     <defName>SEAFHD2_Weapon_SG_8_Gun</defName>
     <label>SG-8 Punisher</label>
-    <description>A standard-issue SEAF pump shotgun. Uses Combat Extended shotgun shells and reloads one shell at a time.</description>
+    <description>A standard-issue SEAF pump shotgun. It fires 10 gauge shells and reloads one shell at a time.</description>
     <techLevel>Industrial</techLevel>
     <uiIconScale>0.8</uiIconScale>
     <soundInteract>Interact_Shotgun</soundInteract>

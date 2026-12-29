@@ -2,12 +2,12 @@
 <Defs>
   <ThingCategoryDef>
     <defName>SEAFHD2_AmmoCategory_15x100_jet</defName>
-    <label>SEAF 15x100 mm jet-assisted</label>
+    <label>SEAF 15×100 mm jet-assisted</label>
     <parent>AmmoRifles</parent>
   </ThingCategoryDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_15x100_jet</defName>
-    <label>SEAF 15x100 mm jet-assisted</label>
+    <label>SEAF 15×100 mm jet-assisted</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_15x100_jet_FMJ>SEAFHD2_Projectile_15x100_jet_FMJ</SEAFHD2_Ammo_15x100_jet_FMJ>
@@ -25,8 +25,8 @@
       <Bulk>0.06</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_15x100_jet_FMJ</defName>
-    <label>SEAF 15x100 mm jet-assisted (FMJ)</label>
-    <description>SEAF 15x100 mm jet-assisted (FMJ) ammunition for the JAR-5 Dominator.</description>
+    <label>SEAF 15×100 mm jet-assisted (FMJ)</label>
+    <description>A jet-assisted cartridge for the JAR-5 Dominator.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/FMJ</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -46,7 +46,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_15x100_jet_FMJ</defName>
-    <label>SEAF 15x100 mm jet-assisted (FMJ) projectile</label>
+    <label>SEAF 15×100 mm jet-assisted (FMJ) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -90,8 +90,8 @@
       <Bulk>0.06</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_15x100_jet_AP</defName>
-    <label>SEAF 15x100 mm jet-assisted (AP)</label>
-    <description>SEAF 15x100 mm jet-assisted (AP) ammunition for the JAR-5 Dominator.</description>
+    <label>SEAF 15×100 mm jet-assisted (AP)</label>
+    <description>A jet-assisted cartridge for the JAR-5 Dominator.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/AP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -111,7 +111,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_15x100_jet_AP</defName>
-    <label>SEAF 15x100 mm jet-assisted (AP) projectile</label>
+    <label>SEAF 15×100 mm jet-assisted (AP) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -155,8 +155,8 @@
       <Bulk>0.06</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_15x100_jet_HP</defName>
-    <label>SEAF 15x100 mm jet-assisted (HP)</label>
-    <description>SEAF 15x100 mm jet-assisted (HP) ammunition for the JAR-5 Dominator.</description>
+    <label>SEAF 15×100 mm jet-assisted (HP)</label>
+    <description>A jet-assisted cartridge for the JAR-5 Dominator.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/HP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -176,7 +176,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_15x100_jet_HP</defName>
-    <label>SEAF 15x100 mm jet-assisted (HP) projectile</label>
+    <label>SEAF 15×100 mm jet-assisted (HP) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -220,13 +220,13 @@
       <Bulk>0.06</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_15x100_jet_FMJI</defName>
-    <label>SEAF 15x100 mm jet-assisted (FMJ-I)</label>
-    <description>SEAF 15x100 mm jet-assisted (FMJ-I) ammunition for the JAR-5 Dominator.</description>
+    <label>SEAF 15×100 mm jet-assisted (FMJ-I)</label>
+    <description>A jet-assisted cartridge for the JAR-5 Dominator.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/Incendiary</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
-    <ammoClass>IncendiaryAP</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_FMJI</ammoClass>
     <cookOffProjectile>SEAFHD2_Projectile_15x100_jet_FMJI</cookOffProjectile>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories>
@@ -241,7 +241,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_15x100_jet_FMJI</defName>
-    <label>SEAF 15x100 mm jet-assisted (FMJ-I) projectile</label>
+    <label>SEAF 15×100 mm jet-assisted (FMJ-I) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -292,8 +292,8 @@
       <Bulk>0.06</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_15x100_jet_API</defName>
-    <label>SEAF 15x100 mm jet-assisted (AP-I)</label>
-    <description>SEAF 15x100 mm jet-assisted (AP-I) ammunition for the JAR-5 Dominator.</description>
+    <label>SEAF 15×100 mm jet-assisted (AP-I)</label>
+    <description>A jet-assisted cartridge for the JAR-5 Dominator.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/Incendiary</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -313,7 +313,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_15x100_jet_API</defName>
-    <label>SEAF 15x100 mm jet-assisted (AP-I) projectile</label>
+    <label>SEAF 15×100 mm jet-assisted (AP-I) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -364,8 +364,8 @@
       <Bulk>0.06</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_15x100_jet_APHE</defName>
-    <label>SEAF 15x100 mm jet-assisted (AP-HE)</label>
-    <description>SEAF 15x100 mm jet-assisted (AP-HE) ammunition for the JAR-5 Dominator.</description>
+    <label>SEAF 15×100 mm jet-assisted (AP-HE)</label>
+    <description>A jet-assisted cartridge for the JAR-5 Dominator.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/HE</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -385,7 +385,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_15x100_jet_APHE</defName>
-    <label>SEAF 15x100 mm jet-assisted (AP-HE) projectile</label>
+    <label>SEAF 15×100 mm jet-assisted (AP-HE) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -437,13 +437,13 @@
       <Bulk>0.06</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_15x100_jet_HE</defName>
-    <label>SEAF 15x100 mm jet-assisted (HE)</label>
-    <description>SEAF 15x100 mm jet-assisted (HE) ammunition for the JAR-5 Dominator.</description>
+    <label>SEAF 15×100 mm jet-assisted (HE)</label>
+    <description>A jet-assisted cartridge for the JAR-5 Dominator.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/HE</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
-    <ammoClass>ExplosiveAP</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_JetHE</ammoClass>
     <cookOffProjectile>SEAFHD2_Projectile_15x100_jet_HE</cookOffProjectile>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories>
@@ -458,7 +458,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_15x100_jet_HE</defName>
-    <label>SEAF 15x100 mm jet-assisted (HE) projectile</label>
+    <label>SEAF 15×100 mm jet-assisted (HE) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>

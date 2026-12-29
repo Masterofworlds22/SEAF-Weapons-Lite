@@ -1,28 +1,116 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Defs>
   <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_9x70</defName>
+    <label>SEAF 9×70 mm</label>
+    <parent>AmmoHighCaliber</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_12_5x100</defName>
+    <label>SEAF 12.5×100 mm</label>
+    <parent>AmmoHighCaliber</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_12x25</defName>
+    <label>SEAF 12×25 mm</label>
+    <parent>AmmoPistols</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_13x40</defName>
+    <label>SEAF 13×40 mm</label>
+    <parent>AmmoPistols</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>SEAFHD2_AmmoCategory_85mm_recoilless</defName>
+    <label>SEAF 85 mm recoilless</label>
+    <parent>AmmoRockets</parent>
+  </ThingCategoryDef>
+  <CombatExtended.AmmoCategoryDef>
+    <defName>SEAFHD2_AmmoClass_FMJI</defName>
+    <label>incendiary FMJ</label>
+    <labelShort>FMJ-I</labelShort>
+    <description>A jacketed round with an incendiary payload.</description>
+    <advanced>true</advanced>
+  </CombatExtended.AmmoCategoryDef>
+  <CombatExtended.AmmoCategoryDef>
+    <defName>SEAFHD2_AmmoClass_Subsonic</defName>
+    <label>subsonic FMJ</label>
+    <labelShort>Subsonic</labelShort>
+    <description>A jacketed round that travels below the speed of sound.</description>
+    <advanced>false</advanced>
+  </CombatExtended.AmmoCategoryDef>
+  <CombatExtended.AmmoCategoryDef>
+    <defName>SEAFHD2_AmmoClass_HVFMJ</defName>
+    <label>high-velocity FMJ</label>
+    <labelShort>HV-FMJ</labelShort>
+    <description>A faster version of the standard jacketed round.</description>
+    <advanced>false</advanced>
+  </CombatExtended.AmmoCategoryDef>
+  <CombatExtended.AmmoCategoryDef>
+    <defName>SEAFHD2_AmmoClass_Flak</defName>
+    <label>proximity flak</label>
+    <labelShort>Flak</labelShort>
+    <description>Once armed, the shell can burst near a target.</description>
+    <advanced>false</advanced>
+  </CombatExtended.AmmoCategoryDef>
+  <CombatExtended.AmmoCategoryDef>
+    <defName>SEAFHD2_AmmoClass_Arc</defName>
+    <label>arc grenade</label>
+    <labelShort>Arc</labelShort>
+    <description>Releases an electrical arc that can jump between nearby targets.</description>
+    <advanced>true</advanced>
+  </CombatExtended.AmmoCategoryDef>
+  <CombatExtended.AmmoCategoryDef>
+    <defName>SEAFHD2_AmmoClass_CAN</defName>
+    <label>canister</label>
+    <labelShort>Canister</labelShort>
+    <description>Fires a spread of pellets from the recoilless rifle.</description>
+    <advanced>false</advanced>
+  </CombatExtended.AmmoCategoryDef>
+  <CombatExtended.AmmoCategoryDef>
+    <defName>SEAFHD2_AmmoClass_JetHE</defName>
+    <label>high-explosive</label>
+    <labelShort>HE</labelShort>
+    <description>A jet-assisted round that trades armor penetration for a larger blast.</description>
+    <advanced>true</advanced>
+  </CombatExtended.AmmoCategoryDef>
+  <CombatExtended.AmmoCategoryDef>
+    <defName>SEAFHD2_AmmoClass_Plasma</defName>
+    <label>plasma charge</label>
+    <labelShort>Plasma</labelShort>
+    <description>Powers one plasma discharge.</description>
+    <advanced>false</advanced>
+  </CombatExtended.AmmoCategoryDef>
+  <CombatExtended.AmmoCategoryDef>
+    <defName>SEAFHD2_AmmoClass_Flechette</defName>
+    <label>flechette</label>
+    <labelShort>Flechette</labelShort>
+    <description>Fires a spread of small darts.</description>
+    <advanced>true</advanced>
+  </CombatExtended.AmmoCategoryDef>
+  <ThingCategoryDef>
     <defName>SEAFHD2_AmmoCategory_20mm_autocannon</defName>
     <label>SEAF 20 mm autocannon</label>
     <parent>AmmoHighCaliber</parent>
   </ThingCategoryDef>
   <ThingCategoryDef>
     <defName>SEAFHD2_AmmoCategory_40mm_heat</defName>
-    <label>40mm heat SEAF ammunition</label>
+    <label>SEAF 40 mm grenade</label>
     <parent>AmmoGrenades</parent>
   </ThingCategoryDef>
   <ThingCategoryDef>
     <defName>SEAFHD2_AmmoCategory_55x50</defName>
-    <label>SEAF 5.5x50 mm</label>
+    <label>SEAF 5.5×50 mm</label>
     <parent>AmmoRifles</parent>
   </ThingCategoryDef>
   <ThingCategoryDef>
     <defName>SEAFHD2_AmmoCategory_8x60</defName>
-    <label>SEAF 8x60 mm</label>
+    <label>SEAF 8×60 mm</label>
     <parent>AmmoRifles</parent>
   </ThingCategoryDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_12_5x100</defName>
-    <label>12 5x100 SEAF chamber</label>
+    <label>SEAF 12.5×100 mm</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_12_5x100_FMJ>SEAFHD2_Projectile_12_5x100_FMJ</SEAFHD2_Ammo_12_5x100_FMJ>
@@ -46,7 +134,7 @@
   </CombatExtended.AmmoSetDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_40mm_heat</defName>
-    <label>40mm heat SEAF chamber</label>
+    <label>SEAF 40 mm grenade</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_40mm_heat_HE>SEAFHD2_Projectile_40mm_heat_HE</SEAFHD2_Ammo_40mm_heat_HE>
@@ -59,7 +147,7 @@
   </CombatExtended.AmmoSetDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_55x50</defName>
-    <label>SEAF 5.5x50 mm</label>
+    <label>SEAF 5.5×50 mm</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_55x50_FMJ>SEAFHD2_Projectile_55x50_FMJ</SEAFHD2_Ammo_55x50_FMJ>
@@ -72,7 +160,7 @@
   </CombatExtended.AmmoSetDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_85mm_recoilless</defName>
-    <label>85mm recoilless SEAF chamber</label>
+    <label>SEAF 85 mm recoilless</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_85mm_recoilless_HEAT>SEAFHD2_Projectile_85mm_recoilless_HEAT</SEAFHD2_Ammo_85mm_recoilless_HEAT>
@@ -89,7 +177,7 @@
   </CombatExtended.AmmoSetDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_8x60</defName>
-    <label>SEAF 8x60 mm</label>
+    <label>SEAF 8×60 mm</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_8x60_FMJ>SEAFHD2_Projectile_8x60_FMJ</SEAFHD2_Ammo_8x60_FMJ>
@@ -103,7 +191,7 @@
   </CombatExtended.AmmoSetDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_flam40_fuel</defName>
-    <label>FLAM-40 fuel quantum</label>
+    <label>FLAM-40 fuel</label>
     <ammoTypes>
       <SEAFHD2_Ammo_FLAM_40_Fuel>SEAFHD2_Projectile_FLAM_40_Fuel</SEAFHD2_Ammo_FLAM_40_Fuel>
     </ammoTypes>
@@ -114,10 +202,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12_5x100_AP</defName>
-    <label>SEAF 12.5×100 mm AP</label>
-    <description>SEAF 12.5×100 mm AP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 12.5×100 mm (AP)</label>
+    <description>A heavy 12.5×100 mm cartridge shared by the APW-1 and MG-206.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>ArmorPiercing</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12_5x100</li>
+    </thingCategories>
     <statBases>
       <Mass>0.118</Mass>
       <Bulk>0.14</Bulk>
@@ -135,10 +226,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12_5x100_API</defName>
-    <label>SEAF 12.5×100 mm AP-I</label>
-    <description>SEAF 12.5×100 mm AP-I. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 12.5×100 mm (AP-I)</label>
+    <description>A heavy 12.5×100 mm cartridge shared by the APW-1 and MG-206.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>IncendiaryAP</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12_5x100</li>
+    </thingCategories>
     <statBases>
       <Mass>0.118</Mass>
       <Bulk>0.14</Bulk>
@@ -156,10 +250,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12_5x100_FMJ</defName>
-    <label>SEAF 12.5×100 mm FMJ</label>
-    <description>SEAF 12.5×100 mm FMJ. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 12.5×100 mm (FMJ)</label>
+    <description>A heavy 12.5×100 mm cartridge shared by the APW-1 and MG-206.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>FullMetalJacket</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12_5x100</li>
+    </thingCategories>
     <statBases>
       <Mass>0.118</Mass>
       <Bulk>0.14</Bulk>
@@ -177,10 +274,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12_5x100_FMJI</defName>
-    <label>SEAF 12.5×100 mm FMJ-I</label>
-    <description>SEAF 12.5×100 mm FMJ-I. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 12.5×100 mm (FMJ-I)</label>
+    <description>A heavy 12.5×100 mm cartridge shared by the APW-1 and MG-206.</description>
     <generateAllowChance>0</generateAllowChance>
-    <ammoClass>IncendiaryAP</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_FMJI</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12_5x100</li>
+    </thingCategories>
     <statBases>
       <Mass>0.118</Mass>
       <Bulk>0.14</Bulk>
@@ -198,10 +298,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12_5x100_HP</defName>
-    <label>SEAF 12.5×100 mm HP</label>
-    <description>SEAF 12.5×100 mm HP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 12.5×100 mm (HP)</label>
+    <description>A heavy 12.5×100 mm cartridge shared by the APW-1 and MG-206.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>HollowPoint</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12_5x100</li>
+    </thingCategories>
     <statBases>
       <Mass>0.118</Mass>
       <Bulk>0.14</Bulk>
@@ -220,7 +323,7 @@
     </statBases>
     <defName>SEAFHD2_Ammo_20mm_autocannon_AP</defName>
     <label>SEAF 20 mm autocannon (AP)</label>
-    <description>A complete SEAF 20 mm autocannon (AP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <description>A 20 mm shell for the AC-8 Autocannon.</description>
     <graphicData>
       <texPath>Things/Ammo/HighCaliber/AP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -244,7 +347,7 @@
     </statBases>
     <defName>SEAFHD2_Ammo_20mm_autocannon_AP_HE</defName>
     <label>SEAF 20 mm autocannon (AP-HE)</label>
-    <description>A complete SEAF 20 mm autocannon (AP-HE) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <description>A 20 mm shell for the AC-8 Autocannon.</description>
     <graphicData>
       <texPath>Things/Ammo/HighCaliber/HE</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -268,7 +371,7 @@
     </statBases>
     <defName>SEAFHD2_Ammo_20mm_autocannon_AP_I</defName>
     <label>SEAF 20 mm autocannon (AP-I)</label>
-    <description>A complete SEAF 20 mm autocannon (AP-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <description>A 20 mm shell for the AC-8 Autocannon.</description>
     <graphicData>
       <texPath>Things/Ammo/HighCaliber/Incendiary</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -291,9 +394,9 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_20mm_autocannon_Flak</defName>
-    <label>SEAF 20 mm autocannon Flak</label>
-    <description>SEAF 20 mm autocannon Flak. Qualified SEAF supply; physically distinct from its balance analogue.</description>
-    <ammoClass>GrenadeHE</ammoClass>
+    <label>SEAF 20 mm autocannon (Flak)</label>
+    <description>A 20 mm shell for the AC-8 Autocannon.</description>
+    <ammoClass>SEAFHD2_AmmoClass_Flak</ammoClass>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories Inherit="False">
       <li>SEAFHD2_AmmoCategory_20mm_autocannon</li>
@@ -317,7 +420,7 @@
     </statBases>
     <defName>SEAFHD2_Ammo_20mm_autocannon_Sabot</defName>
     <label>SEAF 20 mm autocannon (Sabot)</label>
-    <description>A complete SEAF 20 mm autocannon (Sabot) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <description>A 20 mm shell for the AC-8 Autocannon.</description>
     <graphicData>
       <texPath>Things/Ammo/HighCaliber/Sabot</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -340,9 +443,12 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <ammoClass>GrenadeHEDP</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_40mm_heat</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_40mm_HEAT</defName>
-    <label>SEAF 40 mm launcher grenade HEDP</label>
-    <description>SEAF 40 mm launcher grenade HEDP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 40 mm grenade (HEDP)</label>
+    <description>A 40 mm grenade for the GL-21 Grenade Launcher.</description>
     <generateAllowChance>0</generateAllowChance>
     <statBases>
       <Mass>0.239</Mass>
@@ -361,9 +467,9 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_40mm_heat_Arc</defName>
-    <label>40mm heat Arc</label>
-    <description>40mm heat Arc. Qualified SEAF supply; physically distinct from its balance analogue.</description>
-    <ammoClass>GrenadeEMP</ammoClass>
+    <label>SEAF 40 mm grenade (Arc)</label>
+    <description>A 40 mm grenade for the GL-21 Grenade Launcher.</description>
+    <ammoClass>SEAFHD2_AmmoClass_Arc</ammoClass>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories Inherit="False">
       <li>SEAFHD2_AmmoCategory_40mm_heat</li>
@@ -387,9 +493,12 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <ammoClass>GrenadeEMP</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_40mm_heat</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_40mm_heat_EMP</defName>
-    <label>SEAF 40 mm launcher grenade EMP</label>
-    <description>SEAF 40 mm launcher grenade EMP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 40 mm grenade (EMP)</label>
+    <description>A 40 mm grenade for the GL-21 Grenade Launcher.</description>
     <generateAllowChance>0</generateAllowChance>
     <statBases>
       <Mass>0.239</Mass>
@@ -408,9 +517,12 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <ammoClass>GrenadeHE</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_40mm_heat</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_40mm_heat_HE</defName>
-    <label>SEAF 40 mm launcher grenade HE</label>
-    <description>SEAF 40 mm launcher grenade HE. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 40 mm grenade (HE)</label>
+    <description>A 40 mm grenade for the GL-21 Grenade Launcher.</description>
     <generateAllowChance>0</generateAllowChance>
     <statBases>
       <Mass>0.239</Mass>
@@ -429,9 +541,12 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <ammoClass>Smoke</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_40mm_heat</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_40mm_heat_Smoke</defName>
-    <label>SEAF 40 mm launcher grenade Smoke</label>
-    <description>SEAF 40 mm launcher grenade Smoke. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 40 mm grenade (Smoke)</label>
+    <description>A 40 mm grenade for the GL-21 Grenade Launcher.</description>
     <generateAllowChance>0</generateAllowChance>
     <statBases>
       <Mass>0.239</Mass>
@@ -450,9 +565,12 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <ammoClass>GrenadeHETF</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_40mm_heat</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_40mm_heat_TFuzed</defName>
-    <label>SEAF 40 mm launcher grenade TFuzed</label>
-    <description>SEAF 40 mm launcher grenade TFuzed. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 40 mm grenade (Timed HE)</label>
+    <description>A 40 mm grenade for the GL-21 Grenade Launcher.</description>
     <generateAllowChance>0</generateAllowChance>
     <statBases>
       <Mass>0.239</Mass>
@@ -471,8 +589,8 @@
       <Bulk>0.02</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_55x50_AP</defName>
-    <label>SEAF 5.5x50 mm (AP)</label>
-    <description>A complete SEAF 5.5x50 mm (AP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 5.5×50 mm (AP)</label>
+    <description>A SEAF 5.5×50 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/AP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -495,8 +613,8 @@
       <Bulk>0.02</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_55x50_API</defName>
-    <label>SEAF 5.5x50 mm (AP-I)</label>
-    <description>A complete SEAF 5.5x50 mm (AP-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 5.5×50 mm (AP-I)</label>
+    <description>A SEAF 5.5×50 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/Incendiary</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -519,8 +637,8 @@
       <Bulk>0.02</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_55x50_FMJ</defName>
-    <label>SEAF 5.5x50 mm (FMJ)</label>
-    <description>A complete SEAF 5.5x50 mm (FMJ) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 5.5×50 mm (FMJ)</label>
+    <description>A SEAF 5.5×50 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/FMJ</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -543,13 +661,13 @@
       <Bulk>0.02</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_55x50_FMJI</defName>
-    <label>SEAF 5.5x50 mm (FMJ-I)</label>
-    <description>A complete SEAF 5.5x50 mm (FMJ-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 5.5×50 mm (FMJ-I)</label>
+    <description>A SEAF 5.5×50 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/Incendiary</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
-    <ammoClass>IncendiaryAP</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_FMJI</ammoClass>
     <cookOffProjectile>SEAFHD2_Projectile_55x50_FMJI</cookOffProjectile>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories>
@@ -567,8 +685,8 @@
       <Bulk>0.02</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_55x50_HP</defName>
-    <label>SEAF 5.5x50 mm (HP)</label>
-    <description>A complete SEAF 5.5x50 mm (HP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 5.5×50 mm (HP)</label>
+    <description>A SEAF 5.5×50 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/HP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -591,13 +709,13 @@
       <Bulk>0.02</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_55x50_Subsonic</defName>
-    <label>SEAF 5.5x50 mm (Subsonic)</label>
-    <description>A complete SEAF 5.5x50 mm (Subsonic) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 5.5×50 mm (Subsonic FMJ)</label>
+    <description>A SEAF 5.5×50 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/FMJ</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
-    <ammoClass>FullMetalJacket</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_Subsonic</ammoClass>
     <cookOffProjectile>SEAFHD2_Projectile_55x50_Subsonic</cookOffProjectile>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories>
@@ -618,7 +736,10 @@
       <Mass>1.9</Mass>
       <Bulk>7.31</Bulk>
     </statBases>
-    <ammoClass>BuckShot</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_CAN</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <comps>
       <li Class="CompProperties_Explosive">
         <damageAmountBase>20</damageAmountBase>
@@ -635,8 +756,8 @@
       </li>
     </comps>
     <defName>SEAFHD2_Ammo_85mm_recoilless_CAN</defName>
-    <label>SEAF 85 mm recoilless CAN</label>
-    <description>SEAF 85 mm recoilless CAN. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (Canister)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False">
@@ -654,9 +775,12 @@
       <Bulk>7.26</Bulk>
     </statBases>
     <ammoClass>GrenadeEMP</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_85mm_recoilless_EMP</defName>
-    <label>SEAF 85 mm recoilless EMP</label>
-    <description>SEAF 85 mm recoilless EMP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (EMP)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_EMP</detonateProjectile>
     <recipeMaker IsNull="True" />
@@ -675,9 +799,12 @@
       <Bulk>7.18</Bulk>
     </statBases>
     <ammoClass>RocketFrag</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_85mm_recoilless_Frag</defName>
-    <label>SEAF 85 mm recoilless Frag</label>
-    <description>SEAF 85 mm recoilless Frag. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (Frag)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_Frag</detonateProjectile>
     <recipeMaker IsNull="True" />
@@ -696,9 +823,12 @@
       <Bulk>7.26</Bulk>
     </statBases>
     <ammoClass>GrenadeHE</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_85mm_recoilless_HE</defName>
-    <label>SEAF 85 mm recoilless HE</label>
-    <description>SEAF 85 mm recoilless HE. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (HE)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_HE</detonateProjectile>
     <recipeMaker IsNull="True" />
@@ -717,9 +847,12 @@
       <Bulk>10.41</Bulk>
     </statBases>
     <ammoClass>RocketHEAT</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_85mm_recoilless_HEAT</defName>
-    <label>SEAF 85 mm recoilless HEAT</label>
-    <description>SEAF 85 mm recoilless HEAT. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (HEAT)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_HEAT</detonateProjectile>
     <recipeMaker IsNull="True" />
@@ -738,9 +871,12 @@
       <Bulk>8.35</Bulk>
     </statBases>
     <ammoClass>GrenadeHEDP</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_85mm_recoilless_HEDP</defName>
-    <label>SEAF 85 mm recoilless HEDP</label>
-    <description>SEAF 85 mm recoilless HEDP. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (HEDP)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_HEDP</detonateProjectile>
     <recipeMaker IsNull="True" />
@@ -759,9 +895,12 @@
       <Bulk>7.64</Bulk>
     </statBases>
     <ammoClass>GrenadeIncendiary</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_85mm_recoilless_Incendiary</defName>
-    <label>SEAF 85 mm recoilless Incendiary</label>
-    <description>SEAF 85 mm recoilless Incendiary. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (Incendiary)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_Incendiary</detonateProjectile>
     <recipeMaker IsNull="True" />
@@ -780,9 +919,12 @@
       <Bulk>8.35</Bulk>
     </statBases>
     <ammoClass>Smoke</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_85mm_recoilless_Smoke</defName>
-    <label>SEAF 85 mm recoilless Smoke</label>
-    <description>SEAF 85 mm recoilless Smoke. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (Smoke)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_Smoke</detonateProjectile>
     <recipeMaker IsNull="True" />
@@ -801,9 +943,12 @@
       <Bulk>7.26</Bulk>
     </statBases>
     <ammoClass>GrenadeHETF</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_85mm_recoilless_TFuzed</defName>
-    <label>SEAF 85 mm recoilless TFuzed</label>
-    <description>SEAF 85 mm recoilless TFuzed. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (Timed HE)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_TFuzed</detonateProjectile>
     <recipeMaker IsNull="True" />
@@ -822,9 +967,12 @@
       <Bulk>10.25</Bulk>
     </statBases>
     <ammoClass>RocketThermobaric</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_85mm_recoilless</li>
+    </thingCategories>
     <defName>SEAFHD2_Ammo_85mm_recoilless_Thermobaric</defName>
-    <label>SEAF 85 mm recoilless Thermobaric</label>
-    <description>SEAF 85 mm recoilless Thermobaric. Fits the declared SEAF chamber; not interchangeable with its CE balance analogue.</description>
+    <label>SEAF 85 mm recoilless (Thermobaric)</label>
+    <description>An 85 mm shell for the GR-8 Recoilless Rifle.</description>
     <generateAllowChance>0</generateAllowChance>
     <detonateProjectile>SEAFHD2_Projectile_85mm_recoilless_Thermobaric</detonateProjectile>
     <recipeMaker IsNull="True" />
@@ -839,8 +987,8 @@
       <Bulk>0.03</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_8x60_AP</defName>
-    <label>SEAF 8x60 mm (AP)</label>
-    <description>A complete SEAF 8x60 mm (AP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 8×60 mm (AP)</label>
+    <description>A SEAF 8×60 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/AP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -863,8 +1011,8 @@
       <Bulk>0.03</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_8x60_API</defName>
-    <label>SEAF 8x60 mm (AP-I)</label>
-    <description>A complete SEAF 8x60 mm (AP-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 8×60 mm (AP-I)</label>
+    <description>A SEAF 8×60 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/Incendiary</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -887,8 +1035,8 @@
       <Bulk>0.03</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_8x60_FMJ</defName>
-    <label>SEAF 8x60 mm (FMJ)</label>
-    <description>A complete SEAF 8x60 mm (FMJ) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 8×60 mm (FMJ)</label>
+    <description>A SEAF 8×60 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/FMJ</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -911,13 +1059,13 @@
       <Bulk>0.03</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_8x60_FMJI</defName>
-    <label>SEAF 8x60 mm (FMJ-I)</label>
-    <description>A complete SEAF 8x60 mm (FMJ-I) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 8×60 mm (FMJ-I)</label>
+    <description>A SEAF 8×60 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/Incendiary</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
-    <ammoClass>IncendiaryAP</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_FMJI</ammoClass>
     <cookOffProjectile>SEAFHD2_Projectile_8x60_FMJI</cookOffProjectile>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories>
@@ -935,8 +1083,8 @@
       <Bulk>0.03</Bulk>
     </statBases>
     <defName>SEAFHD2_Ammo_8x60_HP</defName>
-    <label>SEAF 8x60 mm (HP)</label>
-    <description>A complete SEAF 8x60 mm (HP) cartridge. Fits only the declared SEAF chamber; physically distinct from CE balance-reference calibers.</description>
+    <label>SEAF 8×60 mm (HP)</label>
+    <description>A SEAF 8×60 mm cartridge.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/HP</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -959,9 +1107,9 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_8x60_HVFMJ</defName>
-    <label>SEAF 8x60 mm HV-FMJ</label>
-    <description>SEAF 8x60 mm HV-FMJ. Qualified SEAF supply; physically distinct from its balance analogue.</description>
-    <ammoClass>FullMetalJacket</ammoClass>
+    <label>SEAF 8×60 mm (HV-FMJ)</label>
+    <description>A SEAF 8×60 mm cartridge.</description>
+    <ammoClass>SEAFHD2_AmmoClass_HVFMJ</ammoClass>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories Inherit="False">
       <li>SEAFHD2_AmmoCategory_8x60</li>
@@ -983,9 +1131,9 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_8x60_Subsonic</defName>
-    <label>SEAF 8x60 mm Subsonic-FMJ</label>
-    <description>SEAF 8x60 mm Subsonic-FMJ. Qualified SEAF supply; physically distinct from its balance analogue.</description>
-    <ammoClass>FullMetalJacket</ammoClass>
+    <label>SEAF 8×60 mm (Subsonic FMJ)</label>
+    <description>A SEAF 8×60 mm cartridge.</description>
+    <ammoClass>SEAFHD2_AmmoClass_Subsonic</ammoClass>
     <generateAllowChance>0</generateAllowChance>
     <thingCategories Inherit="False">
       <li>SEAFHD2_AmmoCategory_8x60</li>
@@ -1003,8 +1151,8 @@
   </ThingDef>
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="MediumAmmoBase">
     <defName>SEAFHD2_Ammo_FLAM_40_Fuel</defName>
-    <label>FLAM-40 fuel quantum</label>
-    <description>FLAM-40 fuel quantum. A complete, physically distinct SEAF supply item; no native real-world caliber alias.</description>
+    <label>FLAM-40 fuel</label>
+    <description>Fuel for the FLAM-40 Flamethrower. A full tank holds 100 units.</description>
     <graphicData>
       <texPath>Things/Ammo/FuelTank/Prometheum/Prometheum_a</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1017,7 +1165,7 @@
     <ammoClass>IncendiaryFuel</ammoClass>
     <detonateProjectile>SEAFHD2_Projectile_FLAM_40_Fuel</detonateProjectile>
     <thingCategories Inherit="False">
-      <li>AmmoGrenades</li>
+      <li>AmmoAdvanced</li>
     </thingCategories>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False">
@@ -1147,7 +1295,7 @@
   <HediffDef>
     <defName>SEAFHD2_OneTrueFlagAura</defName>
     <label>One True Flag inspiration</label>
-    <description>A nearby planted flag of this pawn's faction or an allied faction reduces Suppressability by 100%, preventing new suppression buildup, and reduces perceived pain by 30%. Multiple flags grant one effect. The effect clears shortly after leaving the 12-cell radius.</description>
+    <description>Allies within 12 cells feel 30% less pain and gain no new suppression. Multiple flags do not stack.</description>
     <hediffClass>Hediff</hediffClass>
     <isBad>false</isBad>
     <initialSeverity>1</initialSeverity>
@@ -1164,7 +1312,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>SEAFHD2_PlantedOneTrueFlag</defName>
     <label>planted One True Flag</label>
-    <description>The planted One True Flag inspires nearby friendly pawns within 12 cells, reducing Combat Extended Suppressability by 100% and perceived pain by 30%. Recovering returns the original flag with its quality and condition. It resists ordinary harm; mountain cave-ins and Hellpod impacts can destroy it and the held original.</description>
+    <description>The battle standard of Super Earth inspires nearby allies and eases their pain.</description>
     <thingClass>SEAFHD2.CE.Building_FullPlantedFlag</thingClass>
     <category>Building</category>
     <altitudeLayer>Building</altitudeLayer>
@@ -1207,7 +1355,7 @@
   </DamageDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12_5x100_AP</defName>
-    <label>SEAF 12.5×100 mm AP projectile</label>
+    <label>SEAF 12.5×100 mm (AP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -1230,7 +1378,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12_5x100_API</defName>
-    <label>SEAF 12.5×100 mm AP-I projectile</label>
+    <label>SEAF 12.5×100 mm (AP-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -1260,7 +1408,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12_5x100_FMJ</defName>
-    <label>SEAF 12.5×100 mm FMJ projectile</label>
+    <label>SEAF 12.5×100 mm (FMJ) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -1283,7 +1431,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12_5x100_FMJI</defName>
-    <label>SEAF 12.5×100 mm FMJ-I projectile</label>
+    <label>SEAF 12.5×100 mm (FMJ-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -1313,7 +1461,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12_5x100_HP</defName>
-    <label>SEAF 12.5×100 mm HP projectile</label>
+    <label>SEAF 12.5×100 mm (HP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -1413,7 +1561,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_20mm_autocannon_Flak</defName>
-    <label>SEAF 20 mm autocannon Flak projectile</label>
+    <label>SEAF 20 mm autocannon (Flak) projectile</label>
     <thingClass>SEAFHD2.CE.Projectile_ProximityFlakCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Big</texPath>
@@ -1504,14 +1652,14 @@
       </li>
     </comps>
     <defName>SEAFHD2_Projectile_40mm_HEAT</defName>
-    <label>SEAF 40 mm launcher grenade HEDP projectile</label>
+    <label>SEAF 40 mm grenade (HEDP) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_40mm_heat_Arc</defName>
-    <label>40mm heat Arc projectile</label>
+    <label>SEAF 40 mm grenade (Arc) projectile</label>
     <thingClass>SEAFHD2.CE.Projectile_SharedArcShellCE</thingClass>
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1554,7 +1702,7 @@
     </projectile>
     <defName>SEAFHD2_Projectile_40mm_heat_EMP</defName>
     <thingClass>SEAFHD2.CE.Projectile_LauncherShell</thingClass>
-    <label>SEAF 40 mm launcher grenade EMP projectile</label>
+    <label>SEAF 40 mm grenade (EMP) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1576,7 +1724,7 @@
     </comps>
     <defName>SEAFHD2_Projectile_40mm_heat_HE</defName>
     <thingClass>SEAFHD2.CE.Projectile_LauncherShell</thingClass>
-    <label>SEAF 40 mm launcher grenade HE projectile</label>
+    <label>SEAF 40 mm grenade (HE) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1593,7 +1741,7 @@
     </projectile>
     <defName>SEAFHD2_Projectile_40mm_heat_Smoke</defName>
     <thingClass>SEAFHD2.CE.Projectile_LauncherShell</thingClass>
-    <label>SEAF 40 mm launcher grenade Smoke projectile</label>
+    <label>SEAF 40 mm grenade (Smoke) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1620,14 +1768,14 @@
       </li>
     </comps>
     <defName>SEAFHD2_Projectile_40mm_heat_TFuzed</defName>
-    <label>SEAF 40 mm launcher grenade TFuzed projectile</label>
+    <label>SEAF 40 mm grenade (Timed HE) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_55x50_AP</defName>
-    <label>SEAF 5.5x50 mm (AP) projectile</label>
+    <label>SEAF 5.5×50 mm (AP) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1647,7 +1795,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_55x50_API</defName>
-    <label>SEAF 5.5x50 mm (AP-I) projectile</label>
+    <label>SEAF 5.5×50 mm (AP-I) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1674,7 +1822,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_55x50_FMJ</defName>
-    <label>SEAF 5.5x50 mm (FMJ) projectile</label>
+    <label>SEAF 5.5×50 mm (FMJ) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1694,7 +1842,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_55x50_FMJI</defName>
-    <label>SEAF 5.5x50 mm (FMJ-I) projectile</label>
+    <label>SEAF 5.5×50 mm (FMJ-I) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1721,7 +1869,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_55x50_HP</defName>
-    <label>SEAF 5.5x50 mm (HP) projectile</label>
+    <label>SEAF 5.5×50 mm (HP) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1741,7 +1889,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_55x50_Subsonic</defName>
-    <label>SEAF 5.5x50 mm (Subsonic) projectile</label>
+    <label>SEAF 5.5×50 mm (Subsonic FMJ) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -1775,7 +1923,7 @@
       <speed>73.0</speed>
     </projectile>
     <defName>SEAFHD2_Projectile_85mm_recoilless_CAN</defName>
-    <label>SEAF 85 mm recoilless CAN projectile</label>
+    <label>SEAF 85 mm recoilless (Canister) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1791,7 +1939,7 @@
       <speed>61.0</speed>
     </projectile>
     <defName>SEAFHD2_Projectile_85mm_recoilless_EMP</defName>
-    <label>SEAF 85 mm recoilless EMP projectile</label>
+    <label>SEAF 85 mm recoilless (EMP) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1816,7 +1964,7 @@
       </li>
     </comps>
     <defName>SEAFHD2_Projectile_85mm_recoilless_Frag</defName>
-    <label>SEAF 85 mm recoilless Frag projectile</label>
+    <label>SEAF 85 mm recoilless (Frag) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1843,7 +1991,7 @@
       </li>
     </comps>
     <defName>SEAFHD2_Projectile_85mm_recoilless_HE</defName>
-    <label>SEAF 85 mm recoilless HE projectile</label>
+    <label>SEAF 85 mm recoilless (HE) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1876,7 +2024,7 @@
       </li>
     </comps>
     <defName>SEAFHD2_Projectile_85mm_recoilless_HEAT</defName>
-    <label>SEAF 85 mm recoilless HEAT projectile</label>
+    <label>SEAF 85 mm recoilless (HEAT) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1907,7 +2055,7 @@
       </li>
     </comps>
     <defName>SEAFHD2_Projectile_85mm_recoilless_HEDP</defName>
-    <label>SEAF 85 mm recoilless HEDP projectile</label>
+    <label>SEAF 85 mm recoilless (HEDP) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1936,7 +2084,7 @@
       </li>
     </comps>
     <defName>SEAFHD2_Projectile_85mm_recoilless_Incendiary</defName>
-    <label>SEAF 85 mm recoilless Incendiary projectile</label>
+    <label>SEAF 85 mm recoilless (Incendiary) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1958,7 +2106,7 @@
       <speed>61.0</speed>
     </projectile>
     <defName>SEAFHD2_Projectile_85mm_recoilless_Smoke</defName>
-    <label>SEAF 85 mm recoilless Smoke projectile</label>
+    <label>SEAF 85 mm recoilless (Smoke) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -1990,7 +2138,7 @@
       </li>
     </comps>
     <defName>SEAFHD2_Projectile_85mm_recoilless_TFuzed</defName>
-    <label>SEAF 85 mm recoilless TFuzed projectile</label>
+    <label>SEAF 85 mm recoilless (Timed HE) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
@@ -2010,14 +2158,14 @@
       <speed>48.0</speed>
     </projectile>
     <defName>SEAFHD2_Projectile_85mm_recoilless_Thermobaric</defName>
-    <label>SEAF 85 mm recoilless Thermobaric projectile</label>
+    <label>SEAF 85 mm recoilless (Thermobaric) projectile</label>
     <recipeMaker IsNull="True" />
     <tradeTags Inherit="False" />
     <tradeability>None</tradeability>
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_8x60_AP</defName>
-    <label>SEAF 8x60 mm (AP) projectile</label>
+    <label>SEAF 8×60 mm (AP) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -2037,7 +2185,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_8x60_API</defName>
-    <label>SEAF 8x60 mm (AP-I) projectile</label>
+    <label>SEAF 8×60 mm (AP-I) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -2064,7 +2212,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_8x60_FMJ</defName>
-    <label>SEAF 8x60 mm (FMJ) projectile</label>
+    <label>SEAF 8×60 mm (FMJ) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -2084,7 +2232,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_8x60_FMJI</defName>
-    <label>SEAF 8x60 mm (FMJ-I) projectile</label>
+    <label>SEAF 8×60 mm (FMJ-I) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -2111,7 +2259,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_8x60_HP</defName>
-    <label>SEAF 8x60 mm (HP) projectile</label>
+    <label>SEAF 8×60 mm (HP) projectile</label>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -2131,7 +2279,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_8x60_HVFMJ</defName>
-    <label>SEAF 8x60 mm HV-FMJ projectile</label>
+    <label>SEAF 8×60 mm (HV-FMJ) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -2155,7 +2303,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_8x60_Subsonic</defName>
-    <label>SEAF 8x60 mm Subsonic-FMJ projectile</label>
+    <label>SEAF 8×60 mm (Subsonic FMJ) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -2185,7 +2333,7 @@
       <color>(130,190,255)</color>
     </graphicData>
     <defName>SEAFHD2_Projectile_ARC_3_Base_Beam</defName>
-    <label>ARC-3 Arc Thrower base emission</label>
+    <label>Arc Thrower discharge</label>
     <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
     <LightningBeam>true</LightningBeam>
     <projectile Class="CombatExtended.ProjectilePropertiesCE">
@@ -2318,7 +2466,7 @@
       <color>(255,239,85)</color>
     </graphicData>
     <defName>SEAFHD2_Projectile_LAS_98_Base_Beam</defName>
-    <label>LAS-98 Laser Cannon base emission</label>
+    <label>laser cannon beam</label>
     <thingClass>SEAFHD2.CE.EnergyBeamCE</thingClass>
     <projectile Class="CombatExtended.ProjectilePropertiesCE">
       <damageDef>SEAFHD2_EnergySharp</damageDef>
@@ -2344,7 +2492,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_LAS_99_Mode0_Def</defName>
-    <label>LAS-99 Quasar Cannon Mode0 emission</label>
+    <label>Quasar cannon blast</label>
     <thingClass>SEAFHD2.CE.Projectile_FullEnergyCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -2489,7 +2637,7 @@
   <ThingDef>
     <defName>SEAFHD2_Supply_LAS_98_Sink</defName>
     <label>LAS-98 Laser Cannon replacement sink</label>
-    <description>LAS-98 Laser Cannon replacement sink. Physical CE supply; not a conventional cartridge alias.</description>
+    <description>A spare heat sink for the LAS-98 Laser Cannon.</description>
     <thingClass>ThingWithComps</thingClass>
     <category>Item</category>
     <stackLimit>100</stackLimit>
@@ -2613,7 +2761,7 @@
     </tools>
     <defName>SEAFHD2_Weapon_APW_1_Gun</defName>
     <label>APW-1 Anti-Materiel Rifle</label>
-    <description>A heavy sniper rifle for striking armored targets at long range.</description>
+    <description>A heavy sniper rifle for striking armored targets at long range. It shares SEAF 12.5×100 mm ammunition with the MG-206.</description>
     <techLevel>Industrial</techLevel>
     <uiIconScale>0.6060606060606061</uiIconScale>
     <soundInteract>Interact_Rifle</soundInteract>
@@ -3319,7 +3467,7 @@
     </tools>
     <defName>SEAFHD2_Weapon_MG_206_Gun</defName>
     <label>MG-206 Heavy Machine Gun</label>
-    <description>A powerful machine gun with fierce recoil that demands careful control.</description>
+    <description>A powerful machine gun with fierce recoil. It shares SEAF 12.5×100 mm ammunition with the APW-1.</description>
     <techLevel>Industrial</techLevel>
     <uiIconScale>0.6060606060606061</uiIconScale>
     <soundInteract>Interact_Rifle</soundInteract>

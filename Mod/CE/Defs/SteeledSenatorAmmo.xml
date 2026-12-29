@@ -2,7 +2,7 @@
 <Defs>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_13x40</defName>
-    <label>13x40 SEAF chamber</label>
+    <label>SEAF 13×40 mm</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_13x40_FMJ>SEAFHD2_Projectile_13x40_FMJ</SEAFHD2_Ammo_13x40_FMJ>
@@ -18,10 +18,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_13x40_FMJ</defName>
-    <label>SEAF 13×40 mm FMJ</label>
-    <description>SEAF 13×40 mm FMJ ammunition for the P-4 Senator.</description>
+    <label>SEAF 13×40 mm (FMJ)</label>
+    <description>A SEAF 13×40 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>FullMetalJacket</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_13x40</li>
+    </thingCategories>
     <statBases>
       <Mass>0.035</Mass>
       <Bulk>0.03</Bulk>
@@ -36,7 +39,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_13x40_FMJ</defName>
-    <label>SEAF 13×40 mm FMJ projectile</label>
+    <label>SEAF 13×40 mm (FMJ) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -63,10 +66,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_13x40_AP</defName>
-    <label>SEAF 13×40 mm AP</label>
-    <description>SEAF 13×40 mm AP ammunition for the P-4 Senator.</description>
+    <label>SEAF 13×40 mm (AP)</label>
+    <description>A SEAF 13×40 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>ArmorPiercing</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_13x40</li>
+    </thingCategories>
     <statBases>
       <Mass>0.035</Mass>
       <Bulk>0.03</Bulk>
@@ -81,7 +87,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_13x40_AP</defName>
-    <label>SEAF 13×40 mm AP projectile</label>
+    <label>SEAF 13×40 mm (AP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -108,10 +114,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_13x40_HP</defName>
-    <label>SEAF 13×40 mm HP</label>
-    <description>SEAF 13×40 mm HP ammunition for the P-4 Senator.</description>
+    <label>SEAF 13×40 mm (HP)</label>
+    <description>A SEAF 13×40 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>HollowPoint</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_13x40</li>
+    </thingCategories>
     <statBases>
       <Mass>0.035</Mass>
       <Bulk>0.03</Bulk>
@@ -126,7 +135,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_13x40_HP</defName>
-    <label>SEAF 13×40 mm HP projectile</label>
+    <label>SEAF 13×40 mm (HP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -153,10 +162,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_13x40_FMJI</defName>
-    <label>SEAF 13×40 mm FMJ-I</label>
-    <description>SEAF 13×40 mm FMJ-I ammunition for the P-4 Senator.</description>
+    <label>SEAF 13×40 mm (FMJ-I)</label>
+    <description>A SEAF 13×40 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
-    <ammoClass>IncendiaryAP</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_FMJI</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_13x40</li>
+    </thingCategories>
     <statBases>
       <Mass>0.035</Mass>
       <Bulk>0.03</Bulk>
@@ -171,7 +183,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_13x40_FMJI</defName>
-    <label>SEAF 13×40 mm FMJ-I projectile</label>
+    <label>SEAF 13×40 mm (FMJ-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -205,10 +217,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_13x40_API</defName>
-    <label>SEAF 13×40 mm AP-I</label>
-    <description>SEAF 13×40 mm AP-I ammunition for the P-4 Senator.</description>
+    <label>SEAF 13×40 mm (AP-I)</label>
+    <description>A SEAF 13×40 mm cartridge.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>IncendiaryAP</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_13x40</li>
+    </thingCategories>
     <statBases>
       <Mass>0.035</Mass>
       <Bulk>0.03</Bulk>
@@ -223,7 +238,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_13x40_API</defName>
-    <label>SEAF 13×40 mm AP-I projectile</label>
+    <label>SEAF 13×40 mm (AP-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>

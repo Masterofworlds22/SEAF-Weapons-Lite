@@ -1,18 +1,20 @@
 # SEAF Weapons Lite
 
-**RimWorld 1.7 · 0.14.0 RC6 · Vanilla and Combat Extended**
+**RimWorld 1.7 · 0.14.0 RC7 · Vanilla and Combat Extended**
 
 [SEAF Weapons Lite](https://github.com/Masterofworlds22/SEAF-Weapons-Lite) by **Masterofworlds22** brings Helldivers equipment to RimWorld. Research and manufacture infantry weapons, manage laser heat, guide a Commando salvo or plant the One True Flag. The same mod selects a combat backend at load time.
 
 **Source checkout only.** This repository builds the shared library and both combat adapters. The textures and sound recordings needed to play are excluded. Keep this checkout and its build output outside the active Mods folder.
 
-RC6 removes duplicate sound events for the MA5C, M6C/SOCOM, M90A and M7S. The original audio clips and volume settings are unchanged. Combat Extended now initializes the [shotgun shadow tint](Source/Waylith0130/CE/ShotgunShadow.cs) at startup and reuses it for pellet shadows.
+RC7 gives each ammunition family a readable name in Combat Extended. The APW-1 and MG-206 share **SEAF 12.5×100 mm** ammunition. The reload menu distinguishes similar loads, including FMJ-I and AP-I. Check narrow stockpile filters after upgrading, especially those that used real-world caliber categories for SEAF rounds.
+
+The planted One True Flag has a shorter description. The **Plant flag** command shows the 12-cell radius and the benefits for the active combat backend.
 
 The optional [Cinematic Combat Effects handoff](Source/Waylith0140/Both/CinematicBlasts.cs) handles conventional ground explosions. A compatible provider can accept the actual detonation once and present its burst and eligible ground marks. If the provider is missing, incompatible or declines, RimWorld or Combat Extended shows its normal explosion. An error in the provider disables the handoff for the rest of the session.
 
 The Quasar, Scorcher and Punisher Plasma keep their own impact effects. Intercepted projectiles, expired time fuses, proximity bursts and CE shells that request an existing blast mark stay out of the handoff. Both adapters retain RC4's 46 weapon sprites, including the Trident trigger, and the fitted [barrel heat overlays](Source/Waylith0140/Both/VentedBarrel.cs) for the MG-43, M-105 and MG-206.
 
-## Workshop-ID candidate 0.14.0-rc6
+## Workshop-ID candidate 0.14.0-rc7
 
 The Workshop variant uses `mow.seafweapons.lite` for CE specialty supplies and vanilla cooling. Both variants share Core, gameplay definitions and the RC4 weapon art. Include the root license and third-party notices when distributing this variant.
 

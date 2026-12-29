@@ -2,7 +2,7 @@
 <Defs>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_12x25</defName>
-    <label>12x25 SEAF chamber</label>
+    <label>SEAF 12×25 mm</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <SEAFHD2_Ammo_12x25_FMJ>SEAFHD2_Projectile_12x25_FMJ</SEAFHD2_Ammo_12x25_FMJ>
@@ -18,10 +18,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12x25_FMJ</defName>
-    <label>SEAF 12×25 mm FMJ</label>
-    <description>SEAF 12×25 mm FMJ ammunition for the SMG-37 Defender.</description>
+    <label>SEAF 12×25 mm (FMJ)</label>
+    <description>A 12×25 mm cartridge shared by the SMG-37 Defender and M6C/SOCOM.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>FullMetalJacket</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12x25</li>
+    </thingCategories>
     <statBases>
       <Mass>0.02</Mass>
       <Bulk>0.02</Bulk>
@@ -36,7 +39,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12x25_FMJ</defName>
-    <label>SEAF 12×25 mm FMJ projectile</label>
+    <label>SEAF 12×25 mm (FMJ) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -63,10 +66,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12x25_AP</defName>
-    <label>SEAF 12×25 mm AP</label>
-    <description>SEAF 12×25 mm AP ammunition for the SMG-37 Defender.</description>
+    <label>SEAF 12×25 mm (AP)</label>
+    <description>A 12×25 mm cartridge shared by the SMG-37 Defender and M6C/SOCOM.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>ArmorPiercing</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12x25</li>
+    </thingCategories>
     <statBases>
       <Mass>0.02</Mass>
       <Bulk>0.02</Bulk>
@@ -81,7 +87,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12x25_AP</defName>
-    <label>SEAF 12×25 mm AP projectile</label>
+    <label>SEAF 12×25 mm (AP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -108,10 +114,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12x25_HP</defName>
-    <label>SEAF 12×25 mm HP</label>
-    <description>SEAF 12×25 mm HP ammunition for the SMG-37 Defender.</description>
+    <label>SEAF 12×25 mm (HP)</label>
+    <description>A 12×25 mm cartridge shared by the SMG-37 Defender and M6C/SOCOM.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>HollowPoint</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12x25</li>
+    </thingCategories>
     <statBases>
       <Mass>0.02</Mass>
       <Bulk>0.02</Bulk>
@@ -126,7 +135,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12x25_HP</defName>
-    <label>SEAF 12×25 mm HP projectile</label>
+    <label>SEAF 12×25 mm (HP) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -153,10 +162,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12x25_FMJI</defName>
-    <label>SEAF 12×25 mm FMJ-I</label>
-    <description>SEAF 12×25 mm FMJ-I ammunition for the SMG-37 Defender.</description>
+    <label>SEAF 12×25 mm (FMJ-I)</label>
+    <description>A 12×25 mm cartridge shared by the SMG-37 Defender and M6C/SOCOM.</description>
     <generateAllowChance>0</generateAllowChance>
-    <ammoClass>IncendiaryAP</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_FMJI</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12x25</li>
+    </thingCategories>
     <statBases>
       <Mass>0.02</Mass>
       <Bulk>0.02</Bulk>
@@ -171,7 +183,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12x25_FMJI</defName>
-    <label>SEAF 12×25 mm FMJ-I projectile</label>
+    <label>SEAF 12×25 mm (FMJ-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
@@ -205,10 +217,13 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12x25_API</defName>
-    <label>SEAF 12×25 mm AP-I</label>
-    <description>SEAF 12×25 mm AP-I ammunition for the SMG-37 Defender.</description>
+    <label>SEAF 12×25 mm (AP-I)</label>
+    <description>A 12×25 mm cartridge shared by the SMG-37 Defender and M6C/SOCOM.</description>
     <generateAllowChance>0</generateAllowChance>
     <ammoClass>IncendiaryAP</ammoClass>
+    <thingCategories Inherit="False">
+      <li>SEAFHD2_AmmoCategory_12x25</li>
+    </thingCategories>
     <statBases>
       <Mass>0.02</Mass>
       <Bulk>0.02</Bulk>
@@ -223,7 +238,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12x25_API</defName>
-    <label>SEAF 12×25 mm AP-I projectile</label>
+    <label>SEAF 12×25 mm (AP-I) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>

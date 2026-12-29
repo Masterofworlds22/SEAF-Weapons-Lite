@@ -116,7 +116,7 @@
   </ThingDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_Conversion_AR_23C</defName>
-    <label>AR-23C Liberator Concussive base ammunition only</label>
+    <label>SEAF 5.5×50 mm FMJ</label>
     <ammoTypes>
       <SEAFHD2_Ammo_55x50_FMJ>SEAFHD2_Projectile_Converted_AR_23C_Shot</SEAFHD2_Ammo_55x50_FMJ>
     </ammoTypes>
@@ -235,7 +235,7 @@
   </ThingDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_Conversion_SG_225IE</defName>
-    <label>SG-225IE Breaker Incendiary base ammunition only</label>
+    <label>12 gauge buckshot</label>
     <ammoTypes>
       <Ammo_12Gauge_Buck>SEAFHD2_Projectile_Converted_SG_225IE_Shot</Ammo_12Gauge_Buck>
     </ammoTypes>

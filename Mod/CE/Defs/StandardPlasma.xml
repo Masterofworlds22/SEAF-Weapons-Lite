@@ -41,15 +41,15 @@
   </ThingDef>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_EnergySet_PLAS_1</defName>
-    <label>PLAS-1 Scorcher firing charge</label>
+    <label>SEAF plasma charge</label>
     <ammoTypes>
       <SEAFHD2_Supply_PLAS_1_Charge>SEAFHD2_Projectile_PLAS_1_Base_Shot</SEAFHD2_Supply_PLAS_1_Charge>
     </ammoTypes>
   </CombatExtended.AmmoSetDef>
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="SmallAmmoBase">
     <defName>SEAFHD2_Supply_PLAS_1_Charge</defName>
-    <label>PLAS-1 Scorcher firing charge</label>
-    <description>A compact firing charge for the PLAS-1 Scorcher. Each shot uses one charge.</description>
+    <label>SEAF plasma charge</label>
+    <description>A firing charge shared by the PLAS-1 Scorcher and SG-8P Punisher Plasma.</description>
     <graphicData>
       <texPath>Things/Ammo/Rifle/FMJ</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -60,7 +60,10 @@
       <MaxHitPoints>80</MaxHitPoints>
       <MarketValue>3</MarketValue>
     </statBases>
-    <ammoClass>FullMetalJacket</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_Plasma</ammoClass>
+    <thingCategories Inherit="False">
+      <li>AmmoAdvanced</li>
+    </thingCategories>
     <tradeTags Inherit="False">
       <li>CE_AmmoInjector</li>
       <li>CE_AutoEnableCrafting</li>
@@ -164,9 +167,9 @@
   </ThingDef>
   <RecipeDef>
     <defName>MakeSEAFHD2_Supply_PLAS_1_Charge</defName>
-    <label>make PLAS-1 Scorcher firing charge</label>
-    <description>Manufacture PLAS-1 Scorcher firing charge.</description>
-    <jobString>Making PLAS-1 Scorcher firing charge.</jobString>
+    <label>make SEAF plasma charge ×100</label>
+    <description>Make 100 plasma charges for the Scorcher and Punisher Plasma.</description>
+    <jobString>Making SEAF plasma charge.</jobString>
     <workAmount>3000</workAmount>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <workSkill>Crafting</workSkill>

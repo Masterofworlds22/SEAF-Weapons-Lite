@@ -1,5 +1,12 @@
 # SEAF Weapons Lite changelog
 
+## 0.14.0 RC7 · RimWorld 1.7
+
+- Gave CE's weapon labels, caliber readouts, cartridges, projectiles and ammunition recipes consistent names and units. The APW-1 and MG-206 now show SEAF 12.5×100 mm.
+- Distinguished previously ambiguous reload choices such as FMJ-I and AP-I, subsonic and standard FMJ, and the Dominator's two explosive loads. Grouped SEAF rounds under their own calibers and grouped plasma charges and fuel under advanced ammunition. Restrictive filters or external patches keyed to the old categories may need adjustment.
+- Shortened the planted One True Flag description and corrected both planting tooltips. Corrected the vanilla Laser Cannon's cooling description.
+- Preserved weapon, projectile and supply identifiers, load mappings, ballistics, recipes' inputs and output counts, art and sound files. RC7 remains version 0.14.0 in game.
+
 ## 0.14.0 RC6 · RimWorld 1.7
 
 - Removed the redundant firing event names from four ODST SoundDefs. The MA5C, M6C/SOCOM, M90A and M7S retain their existing firing and handling sounds.

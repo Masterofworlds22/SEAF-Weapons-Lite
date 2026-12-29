@@ -2,7 +2,7 @@
 <Defs>
   <CombatExtended.AmmoSetDef>
     <defName>SEAFHD2_AmmoSet_12gauge</defName>
-    <label>12gauge SEAF chamber</label>
+    <label>12 gauge</label>
     <similarTo IsNull="True" />
     <ammoTypes>
       <Ammo_12Gauge_Buck>Bullet_12Gauge_Buck</Ammo_12Gauge_Buck>
@@ -18,10 +18,10 @@
       <graphicClass>Graphic_StackCount</graphicClass>
     </graphicData>
     <defName>SEAFHD2_Ammo_12Gauge_Flechette</defName>
-    <label>12 gauge Flechette</label>
-    <description>A flechette shell for the SEAF Breaker and Breaker Spray &amp; Pray.</description>
+    <label>12 gauge shell (Flechette)</label>
+    <description>A flechette shell for the Breaker and Breaker Spray &amp; Pray.</description>
     <generateAllowChance>0</generateAllowChance>
-    <ammoClass>Sabot</ammoClass>
+    <ammoClass>SEAFHD2_AmmoClass_Flechette</ammoClass>
     <statBases>
       <Mass>0.051</Mass>
       <Bulk>0.06</Bulk>
@@ -36,7 +36,7 @@
   </ThingDef>
   <ThingDef ParentName="BaseBulletCE">
     <defName>SEAFHD2_Projectile_12Gauge_Flechette</defName>
-    <label>12 gauge Flechette projectile</label>
+    <label>12 gauge shell (Flechette) projectile</label>
     <thingClass>CombatExtended.BulletCE</thingClass>
     <graphicData>
       <texPath>Things/Projectile/Bullet_Small</texPath>
