@@ -1,5 +1,5 @@
 {
-  "version": "0.14.0-rc5",
+  "version": "0.14.0-rc6",
   "modVersion": "0.14.0",
   "packageId": "seaf.helldivers2.lite",
   "game": "1.7.5041 rev1065",
@@ -12,9 +12,9 @@
     "0Harmony.dll": "14f05294c3d35ea3e45b15e73de5ada2e5ffe61c6a867dcefd07dadcea517981",
     "CombatExtended.dll": "7c2b02aaadba7b26ff6020a0ae2eee6e3d12d58dc8815625f91ccce8f4f2eb46"
   },
-  "playerSha256": "fa7da60bc5fe3d71acbd61e4b84a21f505416aa10d4a19c3c80ab47052349c17",
+  "playerSha256": "280b73576a463d89bf0d148d55b9ca3c7775607d718fff116ae9c672f5b1387a",
   "assemblies": {
-    "CE/Assemblies/SEAFHD2.CE.dll": "d369b09d3976bd921bc28c6a27f67c2a9a9bf6298c2b2b700fdf90563cba1bd5",
+    "CE/Assemblies/SEAFHD2.CE.dll": "330601833f5d3a85f1d9a8a4278e88dd2b76dcf25c4f6198baec68a2572f0178",
     "Common/Assemblies/SEAFHD2.Core.dll": "a37cde9a4791ca6b6b993a09c08a7afe7ddf124e2808f64a874d37d2deb53519",
     "Vanilla/Assemblies/SEAFHD2.CE.dll": "49534e763556646a576f8e8f92408c7b5d2e88f7f4794e4b19c20af1304d3785"
   },
@@ -63,7 +63,7 @@
     "Mod/Common/Defs/MobilizeGrenadeSounds.xml": "521a3a96b51c67db6f21eab962f709977cfbd0aaa22e43539f505cd9b2f5ece4",
     "Mod/Common/Defs/MobilizeRiflesSounds.xml": "9dd5d79feff0f74311d2102bbc376849417e3c118f5b4ecbbaed03a7e8c30fa3",
     "Mod/Common/Defs/MobilizeShotgunsSounds.xml": "c9b02f288dfe02177f9840d644c76915720d8769b990dd4c225c65cc41f36e00",
-    "Mod/Common/Defs/ODSTSounds.xml": "14b720a60dd1596a6236d3ade33f0e06c32cd45cac3b3bba4d3136bdfce90a49",
+    "Mod/Common/Defs/ODSTSounds.xml": "d4f898c37c922427bc1a8cf338035bc4de688c0bd5faa975cf40e6fd2fbed081",
     "Mod/Common/Defs/RedeemerSounds.xml": "5993494adec4172271c3dc6bf0a6f0ca93bf8c362bfb127b657b6f23854ba32c",
     "Mod/Common/Defs/SickleDaggerSounds.xml": "da72e06b11813475bc772efa44689789dfd59accf3d290d576a9bff6f02be219",
     "Mod/Common/Defs/Sounds.xml": "66235323a8e8952c4edb5eb28f327dd3d3a77e4a0195ccdb329db04f87a2a396",
@@ -198,7 +198,7 @@
     "Source/Waylith0130/Both/SupportFlight.cs": "5ad726d97e4c789a21fcd1ac7c04309a35852f39eb43531ba91f674498598fe1",
     "Source/Waylith0130/Both/ThrowArt.cs": "650117cd2f60830a5d0fa54604378f944bf4f9cc49d30602f0adbf5f292145d4",
     "Source/Waylith0130/CE/LaserRecoil.cs": "3a0939675ece127610e6dbe37771bc95c1c94f7afca4e3d5e1fb07c835a7b606",
-    "Source/Waylith0130/CE/ShotgunShadow.cs": "d9487a7c0034517cd33d915adf6120e2754135a2d3dbef22a32a63698a60f32c",
+    "Source/Waylith0130/CE/ShotgunShadow.cs": "f0e4a4035494fd1a3f60281afe08ac2170fea6bbd5adf1e8d5e37839940a01ca",
     "Source/Waylith0130Save/ControlRecords.cs": "1d81b50dabf425ed54788e93c7b2ce72de85333b7784cfa3ab95779af8b65bab",
     "Source/Waylith0140/Both/CinematicBlasts.cs": "f35f98f57e971159073510e38c8a5c7a3bdfba928af6b3cef48a80406bb025f5",
     "Source/Waylith0140/Both/HandBurst.cs": "c2ba6d96dcd7edfbd180a5650eef39de82541b4eacecbf7a2439146acb782d20",

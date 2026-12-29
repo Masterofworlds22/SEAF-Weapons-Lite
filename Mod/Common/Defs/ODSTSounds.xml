@@ -3,9 +3,6 @@
   <SoundDef>
     <defName>SEAFHD2_Shot_MA5C</defName>
     <context>MapOnly</context>
-    <eventNames>
-      <li>SEAFHD2_Shot_MA5C</li>
-    </eventNames>
     <maxVoices>6</maxVoices>
     <priorityMode>PrioritizeNewest</priorityMode>
     <sustain>false</sustain>
@@ -32,9 +29,6 @@
   <SoundDef>
     <defName>SEAFHD2_Shot_M6C_SOCOM</defName>
     <context>MapOnly</context>
-    <eventNames>
-      <li>SEAFHD2_Shot_M6C_SOCOM</li>
-    </eventNames>
     <maxVoices>6</maxVoices>
     <priorityMode>PrioritizeNewest</priorityMode>
     <sustain>false</sustain>
@@ -87,9 +81,6 @@
   <SoundDef>
     <defName>SEAFHD2_Shot_M90A</defName>
     <context>MapOnly</context>
-    <eventNames>
-      <li>SEAFHD2_Shot_M90A</li>
-    </eventNames>
     <maxVoices>6</maxVoices>
     <priorityMode>PrioritizeNewest</priorityMode>
     <sustain>false</sustain>
@@ -134,9 +125,6 @@
   <SoundDef>
     <defName>SEAFHD2_Shot_M7S</defName>
     <context>MapOnly</context>
-    <eventNames>
-      <li>SEAFHD2_Shot_M7S</li>
-    </eventNames>
     <maxVoices>6</maxVoices>
     <priorityMode>PrioritizeNewest</priorityMode>
     <sustain>false</sustain>

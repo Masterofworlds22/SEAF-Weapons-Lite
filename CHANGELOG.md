@@ -1,5 +1,11 @@
 # SEAF Weapons Lite changelog
 
+## 0.14.0 RC6 · RimWorld 1.7
+
+- Removed the redundant firing event names from four ODST SoundDefs. The MA5C, M6C/SOCOM, M90A and M7S retain their existing firing and handling sounds.
+- Moved CE's shotgun shadow tint allocation to RimWorld startup. Pellet opacity, projection, slug rendering and shared materials keep their existing behavior.
+- Preserved RC5's optional Cinematic Combat Effects handoff, all weapon assets, gameplay settings and save identifiers. The in-game version stays at 0.14.0. The two build manifests identify the RC6 archives.
+
 ## 0.14.0 RC5 · RimWorld 1.7
 
 - Added optional Cinematic Combat Effects support to the vanilla and CE adapters for both Lite package IDs. Confirmed conventional detonations can hand off their presentation once. Without support, standard RimWorld or CE explosion visuals remain visible.

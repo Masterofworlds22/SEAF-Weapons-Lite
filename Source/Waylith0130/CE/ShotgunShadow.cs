@@ -10,10 +10,11 @@ namespace SEAFHD2.CE
     // CE projects the body from drawLoc and the shadow separately from
     // ExactPosition. Carry over only the visual departure correction. The
     // original height projection, shadow material selection and RNG remain CE's.
+    [StaticConstructorOnStartup]
     [HarmonyPatch(typeof(ProjectileCE), nameof(ProjectileCE.DrawAt))]
     internal static class ShotgunShadow
     {
-        static MaterialPropertyBlock tint;
+        static readonly MaterialPropertyBlock tint = new MaterialPropertyBlock();
 
         static void Draw(Mesh mesh,Vector3 ground,Quaternion angle,Material mat,int layer,
                          ProjectileCE shot,Vector3 body)
@@ -26,7 +27,6 @@ namespace SEAFHD2.CE
                 {
                     // Keep the whole overlapping group near 30% opacity.
                     // Never change CE's shared material or the other pellets.
-                    tint??=new MaterialPropertyBlock();
                     tint.SetColor(ShaderPropertyIDs.Color,new Color(0,0,0,.34f/n));
                     Graphics.DrawMesh(mesh,Matrix4x4.TRS(ground,angle,Vector3.one),mat,layer,null,0,tint);
                     return;
