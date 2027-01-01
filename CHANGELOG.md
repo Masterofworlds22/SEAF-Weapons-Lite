@@ -1,5 +1,10 @@
 # SEAF Weapons Lite changelog
 
+## 0.14.0 RC8 · RimWorld 1.7
+
+- Replaced the standard and Experimental Infusion stim sprites with slimmer field injectors. The standard dose has teal markings. The experimental dose has gold markings and a second band.
+- Both combat backends keep the same item IDs, draw size, crafting costs, prices, sounds and effects. The in-game version remains 0.14.0. The Workshop variant retains the January 1 license and third-party notices.
+
 ## 0.14.0 RC7 · RimWorld 1.7
 
 - Updated the license to [CC BY-NC-ND 4.0 with additional permissions](LICENSE) on 1 January 2027. The game files are unchanged.

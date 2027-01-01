@@ -1,6 +1,6 @@
 {
-  "archive": "mow.seafweapons.lite-0.14.0-rc7-RW1.7.zip",
-  "archiveSha256": "47afafefdeb694abd92a5a8f8a58e159406a6368cec5dd232acf835b8706eb12",
+  "archive": "mow.seafweapons.lite-0.14.0-rc8-RW1.7.zip",
+  "archiveSha256": "4260f5b836314563ade9153eb5080ea1a7801997510e4e3f84d51301758c53d7",
   "files": {
     "About/About.xml": "182499e6ee73d7cb26f827704b2fa718acf7ca52bfabe9483f5e1dc7142b8bca",
     "About/ModIcon.png": "9488a9338f40d4615dd20ca9903a111d40f2c515376445acc3b9514dcc6ac0f7",
@@ -16,9 +16,9 @@
     "Vanilla/Assemblies/SEAFHD2.CE.dll": "out/Vanilla/Assemblies/SEAFHD2.CE.dll"
   },
   "packageId": "mow.seafweapons.lite",
-  "payload": "87b7c0fd7c395f76797fa76846ca7cddee23e11735e91de3074a820348de0920",
-  "player": "SEAF-Weapons-Lite-0.14.0-rc7-RimWorld-1.7.zip",
-  "playerSha256": "cb0d68afc175c699e4c98452708867f9a9f39d3b8659c1159007c3649ac5d0c0",
+  "payload": "df16213b019de00203847525b6f5cb02ad96d9626c753b5c22ba47b54bccc725",
+  "player": "SEAF-Weapons-Lite-0.14.0-rc8-RimWorld-1.7.zip",
+  "playerSha256": "91c958b71aa6d49690cb3f2e7b680b3fa68200961bdc6d20d8137ba82aa4a433",
   "sources": {
     "Source/Generated/VanillaCoolingOnly.cs": {
       "original": "7459f57ce88f4619b3ee9abebdccd5e1fc872ce51ab187b45c40671558a5b2fe",
@@ -43,5 +43,5 @@
       ]
     }
   },
-  "version": "0.14.0-rc7"
+  "version": "0.14.0-rc8"
 }
