@@ -2,6 +2,7 @@
 
 ## 0.14.0 RC7 · RimWorld 1.7
 
+- Updated the license to [CC BY-NC-ND 4.0 with additional permissions](LICENSE) on 1 January 2027. The game files are unchanged.
 - Gave CE's weapon labels, caliber readouts, cartridges, projectiles and ammunition recipes consistent names and units. The APW-1 and MG-206 now show SEAF 12.5×100 mm.
 - Distinguished previously ambiguous reload choices such as FMJ-I and AP-I, subsonic and standard FMJ, and the Dominator's two explosive loads. Grouped SEAF rounds under their own calibers and grouped plasma charges and fuel under advanced ammunition. Restrictive filters or external patches keyed to the old categories may need adjustment.
 - Shortened the planted One True Flag description and corrected both planting tooltips. Corrected the vanilla Laser Cannon's cooling description.

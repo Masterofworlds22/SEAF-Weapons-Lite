@@ -18,7 +18,7 @@ The Quasar, Scorcher and Punisher Plasma keep their own impact effects. Intercep
 
 The Workshop variant uses `mow.seafweapons.lite` for CE specialty supplies and vanilla cooling. Both variants share Core, gameplay definitions and the RC4 weapon art. Include the root license and third-party notices when distributing this variant.
 
-After configuring the build environment below, run `python Workshop/build.py ../workshop-overlay` to compile both backends in a temporary copy. Apply the files from that new folder to a clean copy of the pinned player package. The default build still reproduces the original developer package.
+After configuring the build environment below, run `python Workshop/build.py ../workshop-overlay` to compile both backends in a temporary copy. Apply the files from that new folder, including the current license and third-party notices, to a clean copy of the pinned player package. The default build still reproduces the original developer package.
 
 [Workshop inputs and hashes](Workshop/manifest.json) identify the player ZIP and the changed files, including the external native icon and preview. The artwork is distributed separately.
 
@@ -83,6 +83,8 @@ See the [changelog](CHANGELOG.md) and [bug report template](.github/ISSUE_TEMPLA
 
 ## Credit and license
 
-The original mod metadata credits **SEAF project**. Original contributions here use the [SEAF Weapons Lite Attribution License 1.0](LICENSE). Preserve the license and visibly credit **Masterofworlds22** with a link to [SEAF Weapons Lite](https://github.com/Masterofworlds22/SEAF-Weapons-Lite) when publicly redistributing substantial portions. This includes public repository READMEs, Steam Workshop descriptions and Nexus Mods listings.
+The original mod metadata credits **SEAF project**. [SEAF Weapons Lite](https://github.com/Masterofworlds22/SEAF-Weapons-Lite) by **Masterofworlds22** uses [CC BY-NC-ND 4.0 with additional permissions](LICENSE) for the original material covered by the license. You can share it unchanged for noncommercial purposes with credit and the required notices.
+
+You can publish free translations, compatibility patches and original add-ons that require this mod. Freely accessible monetized gameplay videos, livestreams and voluntary tips are welcome. Paid copies, paywalls and paid early access are outside these permissions.
 
 [Third-party notices](THIRD_PARTY_NOTICES.md) cover the game, dependencies, adapted descriptions, series references and media exclusions. [RimWorld’s terms](https://rimworldgame.com/eula/) also apply to mod distribution.

@@ -1,6 +1,6 @@
 # Third-party notices
 
-The [SEAF Weapons Lite Attribution License](LICENSE) applies only to original contributions that the author can license. Third-party rights, credits and applicable terms continue to apply. Using a package ID, class name, equipment name, graphic path or sound path grants no license to the referenced content.
+The [CC BY-NC-ND 4.0 license and additional permissions](LICENSE) apply only to original contributions that the author can license. Third-party rights, credits and applicable terms continue to apply. Using a package ID, class name, equipment name, graphic path or sound path grants no license to the referenced content.
 
 ## Project credits
 
